@@ -1,0 +1,11 @@
+# The notebooks run on the standard Kaggle image; these are the packages they use.
+torch
+torchvision
+timm
+scikit-learn
+numpy
+pandas
+pillow
+matplotlib
+scipy
+huggingface_hub
