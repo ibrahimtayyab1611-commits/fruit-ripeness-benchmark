@@ -5,7 +5,9 @@
 Muhammad Ibrahim Tayyab and Abdullah Khan
 National University of Sciences and Technology (NUST), Pakistan
 
-**Paper (preprint):** the DOI will be added here.
+**Paper (preprint):** M. I. Tayyab and A. Khan, "A Cross-Source, Leakage-Audited Benchmark: How Reliable Are Deep Learning Models for Grading Fruit Ripeness from Clean and Degraded Photographs?", Zenodo, 2026. https://doi.org/10.5281/zenodo.25691823 
+
+In the paper, the final model ("ours" in the result files of this repository) is called **RipeMLNet**.
 
 This repository holds the code, the split lists, every single prediction and the result tables of the study.
 
