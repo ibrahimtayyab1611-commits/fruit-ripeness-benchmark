@@ -1,0 +1,10 @@
+{
+  "rows_read": 8892,
+  "corrupt_or_small": 0,
+  "already_in_old_datasets": 0,
+  "banana_days_files_dropped_same_photo_on_two_days": 65,
+  "banana_days_photos_shared_by_several_bananas": 53,
+  "duplicate_label_conflict": 0,
+  "exact_duplicates_removed": 820,
+  "kept": 8007
+}

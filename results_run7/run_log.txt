@@ -1,0 +1,1648 @@
+SMOKE=False  ON_KAGGLE=True  FINAL_TEST=True
+CFG: {"seed": 42, "img_size": 224, "cache_size": 256, "batch_size": 64, "workers": 4, "epochs_head": 3, "epochs_finetune": 22, "patience": 5, "lr_head": 0.001, "lr_backbone": 0.0002, "weight_decay": 0.01, "dropout": 0.3, "fruit_loss_weight": 0.3, "pretrained": true}
+torch 2.11.0+cu130 | torchvision 0.26.0+cu130 | sklearn 1.6.1 | device cuda
+GPU: Tesla T4
+[banana_bd] Mendeley lists: ['Augmented Banana Classification Dataset.zip', 'Augmented Banana Ripeness Detection Dataset.zip', 'Banana Classification Dataset.zip', 'Banana Ripeness Detection Dataset.zip']
+[banana_bd] downloading Banana Ripeness Detection Dataset.zip
+   download attempt 1 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/ptfscwtnyz/files/6225da7a-83d0-4e03-803d-09a4aff65553/file_downloaded
+   download attempt 2 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/ptfscwtnyz/files/6225da7a-83d0-4e03-803d-09a4aff65553/file_downloaded
+   download attempt 3 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/ptfscwtnyz/files/6225da7a-83d0-4e03-803d-09a4aff65553/file_downloaded
+[banana_bd] Banana Ripeness Detection Dataset.zip skipped: could not download https://data.mendeley.com/public-files/datasets/ptfscwtnyz/files/6225da7a-83d0-4e03-803d-09a4aff65553/file_downloaded
+[banana_bd] nothing usable yet, trying the download-all address
+[banana_bd] 3291 image files on disk
+[banana_id] Mendeley lists: ['Augmented Banana Ripeness Dataset.zip', 'Augmented Banana Variety Dataset.zip', 'Banana Ripeness Dataset.zip', 'Banana Variety Dataset.zip']
+[banana_id] downloading Banana Ripeness Dataset.zip
+   download attempt 1 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/h6n5srjjyw/files/ba61311a-63f2-4005-8fe5-66434d659a07/file_downloaded
+   download attempt 2 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/h6n5srjjyw/files/ba61311a-63f2-4005-8fe5-66434d659a07/file_downloaded
+   download attempt 3 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/h6n5srjjyw/files/ba61311a-63f2-4005-8fe5-66434d659a07/file_downloaded
+[banana_id] Banana Ripeness Dataset.zip skipped: could not download https://data.mendeley.com/public-files/datasets/h6n5srjjyw/files/ba61311a-63f2-4005-8fe5-66434d659a07/file_downloaded
+[banana_id] nothing usable yet, trying the download-all address
+[banana_id] 3920 image files on disk
+[mango] Mendeley lists: ['Data.rar']
+[mango] downloading Data.rar
+   download attempt 1 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/tyghd6gxw2/files/04802ba5-6faf-41bb-8ea3-d6750a6c5ca1/file_downloaded
+   download attempt 2 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/tyghd6gxw2/files/04802ba5-6faf-41bb-8ea3-d6750a6c5ca1/file_downloaded
+   download attempt 3 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/tyghd6gxw2/files/04802ba5-6faf-41bb-8ea3-d6750a6c5ca1/file_downloaded
+[mango] Data.rar skipped: could not download https://data.mendeley.com/public-files/datasets/tyghd6gxw2/files/04802ba5-6faf-41bb-8ea3-d6750a6c5ca1/file_downloaded
+[mango] nothing usable yet, trying the download-all address
+[mango] 750 image files on disk
+[tomato] Mendeley lists: ['Dataset.rar']
+[tomato] downloading Dataset.rar
+   download attempt 1 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/x4s2jz55dx/files/10e9e9e3-267c-4be0-84e3-d530878f6e43/file_downloaded
+   download attempt 2 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/x4s2jz55dx/files/10e9e9e3-267c-4be0-84e3-d530878f6e43/file_downloaded
+   download attempt 3 failed: 403 Client Error: Forbidden for url: https://data.mendeley.com/public-files/datasets/x4s2jz55dx/files/10e9e9e3-267c-4be0-84e3-d530878f6e43/file_downloaded
+[tomato] Dataset.rar skipped: could not download https://data.mendeley.com/public-files/datasets/x4s2jz55dx/files/10e9e9e3-267c-4be0-84e3-d530878f6e43/file_downloaded
+[tomato] nothing usable yet, trying the download-all address
+[tomato] 4800 image files on disk
+datasets available: ['banana_bd', 'banana_id', 'mango', 'tomato'] | 451s
+
+--- banana_bd: folder tree ---
+   banana_bd/  (0 images directly inside)
+     banana_bd_all/  (0 images directly inside)
+       BananaImageBD A Comprehensive Image Dataset of Common Banana Varieties with Different Ripeness Stages in Bangladesh/  (0 images directly inside)
+         Banana Classification Dataset/  (0 images directly inside)
+           Banana Classification Dataset/  (0 images directly inside)
+         Banana Ripeness Detection Dataset/  (0 images directly inside)
+           Banana Ripeness Detection Dataset/  (0 images directly inside)
+[banana_bd] labelled images: 820 (dataset paper says about 820) | skipped: {'augmented': 0, 'binary_batch': 0, 'no_label': 2471}
+class_folder  stage
+Green         0        212
+Overripe      3        203
+Ripe          2        201
+Semi-ripe     1        204
+   sample file names in 'Green': ['Green_1.jpg', 'Green_10.jpg', 'Green_100.jpg', 'Green_101.jpg', 'Green_102.jpg', 'Green_103.jpg']
+   sample file names in 'Overripe': ['Overripe_1.jpg', 'Overripe_10.jpg', 'Overripe_100.jpg', 'Overripe_101.jpg', 'Overripe_102.jpg', 'Overripe_103.jpg']
+   sample file names in 'Ripe': ['Ripe_1.jpg', 'Ripe_10.jpg', 'Ripe_100.jpg', 'Ripe_101.jpg', 'Ripe_102.jpg', 'Ripe_103.jpg']
+   sample file names in 'Semi-ripe': ['Semi_ripe_1.jpeg', 'Semi_ripe_10.jpeg', 'Semi_ripe_100.jpg', 'Semi_ripe_101.jpg', 'Semi_ripe_102.jpg', 'Semi_ripe_103.jpg']
+
+--- banana_id: folder tree ---
+   banana_id/  (0 images directly inside)
+     banana_id_all/  (0 images directly inside)
+       BananaID An image dataset of banana varieties and/  (0 images directly inside)
+         Banana Ripeness Dataset/  (0 images directly inside)
+           Banana Ripeness Classification Dataset/  (0 images directly inside)
+         Banana Variety Dataset/  (0 images directly inside)
+           Banana Classification Dataset/  (0 images directly inside)
+[banana_id] labelled images: 1960 (dataset paper says about 1960) | skipped: {'augmented': 0, 'binary_batch': 0, 'no_label': 1960}
+class_folder  stage
+Half_Ripe     1        488
+Overripe      3        448
+Ripe          2        616
+Unripe        0        408
+   sample file names in 'Half_Ripe': ['Ambon_Half_Ripe_Bottom_0001.jpg', 'Ambon_Half_Ripe_Bottom_0002.jpg', 'Ambon_Half_Ripe_Bottom_0003.jpg', 'Ambon_Half_Ripe_Bottom_0004.jpg', 'Ambon_Half_Ripe_Bottom_0005.jpg', 'Ambon_Half_Ripe_Bottom_0006.jpg']
+   sample file names in 'Overripe': ['Ambon_Overripe_Bottom_0001.jpg', 'Ambon_Overripe_Bottom_0002.jpg', 'Ambon_Overripe_Bottom_0003.jpg', 'Ambon_Overripe_Bottom_0004.jpg', 'Ambon_Overripe_Bottom_0005.jpg', 'Ambon_Overripe_Bottom_0006.jpg']
+   sample file names in 'Ripe': ['Ambon_Ripe_Bottom_0001.jpg', 'Ambon_Ripe_Bottom_0002.jpg', 'Ambon_Ripe_Bottom_0003.jpg', 'Ambon_Ripe_Bottom_0004.jpg', 'Ambon_Ripe_Bottom_0005.jpg', 'Ambon_Ripe_Bottom_0006.jpg']
+   sample file names in 'Unripe': ['Ambon_Unripe_Bottom_0001.jpg', 'Ambon_Unripe_Bottom_0002.jpg', 'Ambon_Unripe_Bottom_0003.jpg', 'Ambon_Unripe_Bottom_0004.jpg', 'Ambon_Unripe_Bottom_0005.jpg', 'Ambon_Unripe_Bottom_0006.jpg']
+
+--- mango: folder tree ---
+   mango/  (0 images directly inside)
+     mango_all/  (0 images directly inside)
+       Alphonso Mango Ripening Stage Classification Dataset/  (0 images directly inside)
+         Data/  (0 images directly inside)
+           Data/  (0 images directly inside)
+[mango] labelled images: 750 (dataset paper says about 750) | skipped: {'augmented': 0, 'binary_batch': 0, 'no_label': 0}
+class_folder    stage
+pArtially_ripe  1        250
+ripe            2        250
+unripe          0        250
+   sample file names in 'pArtially_ripe': ['1058(4).JPG', '1058(6).JPG', '1061(3).JPG', '1061(6).JPG', '1061(8).JPG', '1062(7).JPG']
+   sample file names in 'ripe': ['288(7).JPG', '289(7).JPG', '289(8).JPG', '291(1).JPG', '291(7).JPG', '295(2).JPG']
+   sample file names in 'unripe': ['1004(7).JPG', '1004(8).JPG', '1010(2).JPG', '1039(2).JPG', '1039(5).JPG', '1039(6).JPG']
+
+--- tomato: folder tree ---
+   tomato/  (0 images directly inside)
+     tomato_all/  (0 images directly inside)
+       Tomato fruits dataset for binary and multiclass classification/  (0 images directly inside)
+         Dataset/  (0 images directly inside)
+           Dataset/  (0 images directly inside)
+[tomato] labelled images: 2400 (dataset paper says about 2400) | skipped: {'augmented': 0, 'binary_batch': 800, 'no_label': 1600}
+class_folder  stage
+Reject        3        800
+Ripe          2        800
+Unripe        0        800
+   sample file names in 'Reject': ['reject (1).jpg', 'reject (10).jpg', 'reject (100).jpg', 'reject (101).jpg', 'reject (102).jpg', 'reject (103).jpg']
+   sample file names in 'Ripe': ['healthy (10).jpg', 'healthy (1003).jpg', 'healthy (1007).jpg', 'healthy (1008).jpg', 'healthy (101).jpg', 'healthy (1010).jpg']
+   sample file names in 'Unripe': ['unripe (1).jpg', 'unripe (10).jpg', 'unripe (100).jpg', 'unripe (101).jpg', 'unripe (102).jpg', 'unripe (103).jpg']
+[banana_bd] near-duplicate threshold 0 bits -> 803 groups for 818 images (largest group 4, groups with >1 image: 12)
+[banana_id] near-duplicate threshold 1 bits -> 1897 groups for 1960 images (largest group 5, groups with >1 image: 50)
+[mango] near-duplicate threshold 0 bits -> 655 groups for 748 images (largest group 8, groups with >1 image: 47)
+[tomato] WARNING: fingerprint groups are unusable (largest 168 even at 0 bits). Every image starts as its own group.
+[tomato] near-duplicate threshold 0 bits -> 1556 groups for 1556 images (largest group 1, groups with >1 image: 0)
+same-fruit grouping applied: 1996 groups for 5082 images
+quality gate: {"indexed": 5930, "corrupt_or_small": 0, "duplicate_label_conflict": 12, "exact_duplicates_removed": 836, "kept": 5082} | 198s
+
+images per dataset and stage after the gate:
+stage        0    1    2    3
+dataset                      
+banana_bd  212  203  200  203
+banana_id  408  488  616  448
+mango      249  249  250    0
+tomato      93    0  797  666
+fruits: ['banana', 'mango', 'tomato']
+
+split sizes:
+split            test  train  val
+dataset   stage                  
+banana_bd 0        26    160   26
+          1        27    150   26
+          2        37    134   29
+          3        29    152   22
+banana_id 0        44    300   64
+          1        60    368   60
+          2        99    401  116
+          3        57    327   64
+mango     0        31    182   36
+          1        31    200   18
+          2        17    212   21
+tomato    0        13     68   12
+          2       142    546  109
+          3        67    547   52
+leak check passed: no group is shared between train, val and test
+largest groups: {'mango_0': 173, 'banana_id_236': 24, 'banana_id_1725': 20, 'banana_id_1444': 20, 'banana_id_580': 16}
+split check passed: every dataset has at least 5 % of its images in validation and in test
+saved sample grids
+[banana_annot] downloaded 4279 MB in 163s, unpacking
+[banana_annot] 1492 image files on disk
+[tomato_bd] downloaded 5454 MB in 197s, unpacking
+[tomato_bd] 12986 image files on disk
+[laboro] downloaded 1645 MB in 45s, unpacking
+[laboro] 804 image files on disk
+[agrifresh] downloaded 345 MB in 14s, unpacking
+[agrifresh] 14160 image files on disk
+[banana_days] downloaded 2183 MB in 82s, unpacking
+[banana_days] 288 image files on disk
+new datasets available: ['banana_annot', 'tomato_bd', 'laboro', 'agrifresh', 'banana_days'] | 22 min since start
+
+[banana_annot] rows read: 1486 | skipped: {'file name without a class': 0, 'name and box label disagree (dropped)': 6, 'name and box label disagree (kept, check not trusted)': 0}
+dataset       class_folder  stage  probe
+banana_annot  overripe      3               519
+              ripe          2               474
+              unripe        0               493
+   sample file names in 'overripe': ['overripe_003.jpg', 'overripe_013.jpg', 'overripe_025.jpg', 'overripe_037.jpg']
+   sample file names in 'ripe': ['ripe_027.jpg', 'ripe_037.jpg', 'ripe_038.jpg', 'ripe_090.jpg']
+   sample file names in 'unripe': ['unripe_002.jpg', 'unripe_006.jpg', 'unripe_012.jpg', 'unripe_020.jpg']
+
+[tomato_bd] rows read: 2986 | skipped: {'augmented': 10000, 'other folder': 0}
+dataset    class_folder  stage  probe        
+tomato_bd  fresh          2                      1350
+           immature       0                       500
+           mature        -1     tomato_mature     500
+           rotten         3                       636
+   sample file names in 'fresh': ['20230104_121423.jpg', '20230104_121429.jpg', '20230104_121441.jpg', '20230104_121500.jpg']
+   sample file names in 'immature': ['IMG_20230302_171052 - Copy.jpg', 'IMG_20230302_171052.jpg', 'IMG_20230302_171054 - Copy.jpg', 'IMG_20230302_171054.jpg']
+   sample file names in 'mature': ['IMG_20230108_105612.jpg', 'IMG_20230108_105616.jpg', 'IMG_20230108_105632.jpg', 'IMG_20230108_105700.jpg']
+   sample file names in 'rotten': ['IMG_20230120_221800.jpg', 'IMG_20230120_221806.jpg', 'IMG_20230122_024857.jpg', 'IMG_20230123_025800.jpg']
+
+[laboro] rows read: 2326 | skipped: {'box too small': 1760, 'more boxes than the limit': 5691, 'photo not found': 0, 'unknown class': 0}
+dataset  class_folder   stage  probe
+laboro   fully_ripened  2                555
+         green          0               1149
+         half_ripened   1                622
+   sample file names in 'fully_ripened': ['IMG_1142.jpg', 'IMG_20191215_111225.jpg', 'IMG_20191215_111523.jpg', 'IMG_20191215_112614.jpg']
+   sample file names in 'green': ['IMG_1122.jpg', 'IMG_1122.jpg', 'IMG_20191215_111341.jpg', 'IMG_20191215_111341.jpg']
+   sample file names in 'half_ripened': ['IMG_1122.jpg', 'IMG_1142.jpg', 'IMG_20191215_111225.jpg', 'IMG_20191215_112614.jpg']
+
+[agrifresh] rows read: 1807 | skipped: {'augmented copies': 1733, 'other produce': 10620, 'unknown class': 0}
+dataset      class_folder  stage  probe            
+agri_banana  fresh          2                          179
+             rotten         3                          301
+             semi          -1     semi_fresh_banana    197
+agri_tomato  fresh          2                          590
+             rotten         3                          248
+             semi          -1     semi_fresh_tomato    292
+   sample file names in 'fresh': ['Banana (1).jpeg', 'Banana (10).jpeg', 'Banana (11).jpeg', 'Banana (12).jpeg']
+   sample file names in 'rotten': ['IMG-20260207-WA0000.jpg', 'IMG-20260207-WA0001.jpg', 'IMG-20260207-WA0002.jpg', 'IMG-20260207-WA0003.jpg']
+   sample file names in 'semi': ['IMG_20251112_113508438_HDR_AE.jpg', 'IMG_20251112_113519273_HDR_AE.jpg', 'IMG_20251112_113526830_HDR_AE.jpg', 'IMG_20251112_113536454_HDR_AE.jpg']
+
+[banana_days] rows read: 287 | skipped: {'file name without a day': 1}
+dataset      class_folder   stage  probe      
+banana_days  Banana_ID_001  -1     banana_days    8
+             Banana_ID_002  -1     banana_days    8
+             Banana_ID_003  -1     banana_days    8
+             Banana_ID_004  -1     banana_days    8
+             Banana_ID_005  -1     banana_days    8
+             Banana_ID_006  -1     banana_days    8
+             Banana_ID_007  -1     banana_days    8
+             Banana_ID_008  -1     banana_days    8
+             Banana_ID_009  -1     banana_days    7
+             Banana_ID_010  -1     banana_days    8
+             Banana_ID_011  -1     banana_days    8
+             Banana_ID_012  -1     banana_days    8
+             Banana_ID_013  -1     banana_days    8
+             Banana_ID_014  -1     banana_days    8
+             Banana_ID_015  -1     banana_days    8
+             Banana_ID_016  -1     banana_days    8
+             Banana_ID_017  -1     banana_days    8
+             Banana_ID_018  -1     banana_days    8
+             Banana_ID_019  -1     banana_days    8
+             Banana_ID_020  -1     banana_days    8
+             Banana_ID_021  -1     banana_days    8
+             Banana_ID_022  -1     banana_days    8
+             Banana_ID_023  -1     banana_days    8
+             Banana_ID_024  -1     banana_days    8
+             Banana_ID_025  -1     banana_days    8
+             Banana_ID_026  -1     banana_days    8
+             Banana_ID_027  -1     banana_days    8
+             Banana_ID_028  -1     banana_days    8
+             Banana_ID_029  -1     banana_days    8
+             Banana_ID_030  -1     banana_days    8
+             Banana_ID_031  -1     banana_days    8
+             Banana_ID_032  -1     banana_days    8
+             Banana_ID_033  -1     banana_days    8
+             Banana_ID_034  -1     banana_days    8
+             Banana_ID_035  -1     banana_days    8
+             Banana_ID_036  -1     banana_days    8
+[agri_banana] 140 groups for 670 images (largest group 24, groups with >1 image: 91)
+[agri_tomato] 256 groups for 1128 images (largest group 73, groups with >1 image: 130)
+[banana_annot] 133 groups for 814 images (largest group 30, groups with >1 image: 131)
+[banana_days] 149 groups for 152 images (largest group 2, groups with >1 image: 3)
+[laboro] 101 groups for 2326 images (largest group 24, groups with >1 image: 101)
+[tomato_bd] 770 groups for 2917 images (largest group 112, groups with >1 image: 453)
+new datasets, quality gate: {"rows_read": 8892, "corrupt_or_small": 0, "already_in_old_datasets": 0, "banana_days_files_dropped_same_photo_on_two_days": 65, "banana_days_photos_shared_by_several_bananas": 53, "duplicate_label_conflict": 0, "exact_duplicates_removed": 820, "kept": 8007} | 263s
+
+pool: images per dataset and stage
+stage            0    1     2    3
+dataset                           
+agri_banana      0    0   173  301
+agri_tomato      0    0   590  248
+banana_annot   271    0   273  270
+banana_bd      212  203   200  203
+banana_id      408  488   616  448
+laboro        1149  622   555    0
+mango          249  249   250    0
+tomato          93    0   797  666
+tomato_bd      433    0  1350  636
+
+pool: images per dataset and split (the test column is graded once, in cell 21)
+split         test  train  val
+dataset                       
+agri_banana     57    327   90
+agri_tomato     90    575  173
+banana_annot   101    623   90
+banana_bd      119    596  103
+banana_id      260   1396  304
+laboro         411   1685  230
+mango           79    594   75
+tomato         222   1161  173
+tomato_bd      404   1576  439
+
+probes (never trained by any network):
+split              test  train  val
+probe                              
+banana_days          26    103   23
+semi_fresh_banana    35    122   39
+semi_fresh_tomato    59    216   15
+tomato_mature        38    400   60
+images found against the pre-runs: banana_annot 814 (expected about 817), tomato_bd 2419 (expected about 2419), agri_banana 474 (expected about 474), agri_tomato 838 (expected about 838), laboro 2326 (expected about 300), probe:tomato_mature 498 (expected about 498), probe:semi_fresh_banana 196 (expected about 196), probe:semi_fresh_tomato 290 (expected about 290), probe:banana_days 152 (expected about 152)
+old split, test: 680 photos (Run 4 had 680) -> identical to Run 4
+old split, val: 655 photos (Run 4 had 655) -> identical to Run 4
+old split, train: 3747 photos (Run 4 had 3747) -> identical to Run 4
+saved sample grids of the new datasets and probes
+shared memory for the data-loader workers: 15.0 GB free
+timm 1.0.30
+
+final run: train 8533, validation 1677 (early stopping only), test 1743 (graded once, numbers computed in cell 21)
+unchanged network : {"arch": "convnext_tiny", "res": 224, "hp": {}}
+combined config   : {"arch": "convnext_tiny_22k", "res": 224, "hp": {"lr_backbone": 0.0001}}
+weights of the unchanged configuration (convnext_tiny) are ready: 28.02M parameters
+weights of the combined configuration (convnext_tiny_22k) are ready: 28.02M parameters
+
+=== final_base_sigmoid_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_base_sigmoid_s42] head ep 01 | train loss 0.2531 | val loss 0.1582 | val acc 0.828 | val F1 0.778 | 55s
+[final_base_sigmoid_s42] head ep 02 | train loss 0.1872 | val loss 0.1468 | val acc 0.833 | val F1 0.801 | 45s
+[final_base_sigmoid_s42] head ep 03 | train loss 0.1673 | val loss 0.1278 | val acc 0.855 | val F1 0.818 | 45s
+[final_base_sigmoid_s42] finetune ep 01 | train loss 0.1676 | val loss 0.1125 | val acc 0.887 | val F1 0.863 | 67s
+[final_base_sigmoid_s42] finetune ep 02 | train loss 0.1240 | val loss 0.1083 | val acc 0.877 | val F1 0.847 | 50s
+[final_base_sigmoid_s42] finetune ep 03 | train loss 0.1151 | val loss 0.1281 | val acc 0.870 | val F1 0.845 | 50s
+[final_base_sigmoid_s42] finetune ep 04 | train loss 0.0971 | val loss 0.0922 | val acc 0.902 | val F1 0.881 | 50s
+[final_base_sigmoid_s42] finetune ep 05 | train loss 0.0902 | val loss 0.0830 | val acc 0.914 | val F1 0.897 | 50s
+[final_base_sigmoid_s42] finetune ep 06 | train loss 0.0866 | val loss 0.0821 | val acc 0.904 | val F1 0.882 | 50s
+[final_base_sigmoid_s42] finetune ep 07 | train loss 0.0812 | val loss 0.0845 | val acc 0.915 | val F1 0.898 | 50s
+[final_base_sigmoid_s42] finetune ep 08 | train loss 0.0696 | val loss 0.0911 | val acc 0.911 | val F1 0.886 | 50s
+[final_base_sigmoid_s42] finetune ep 09 | train loss 0.0656 | val loss 0.0732 | val acc 0.927 | val F1 0.913 | 50s
+[final_base_sigmoid_s42] finetune ep 10 | train loss 0.0597 | val loss 0.0822 | val acc 0.919 | val F1 0.903 | 49s
+[final_base_sigmoid_s42] finetune ep 11 | train loss 0.0590 | val loss 0.0785 | val acc 0.925 | val F1 0.911 | 49s
+[final_base_sigmoid_s42] finetune ep 12 | train loss 0.0507 | val loss 0.0806 | val acc 0.933 | val F1 0.919 | 50s
+[final_base_sigmoid_s42] finetune ep 13 | train loss 0.0469 | val loss 0.0774 | val acc 0.930 | val F1 0.915 | 50s
+[final_base_sigmoid_s42] finetune ep 14 | train loss 0.0421 | val loss 0.0743 | val acc 0.929 | val F1 0.919 | 49s
+[final_base_sigmoid_s42] early stopping (no improvement for 5 epochs)
+[final_base_sigmoid_s42] best epoch 12 with val loss 0.0732
+[final_base_sigmoid_s42] validation accuracy 0.927 | test photos graded and stored (numbers in cell 21) | 17.3 min | total 44 min
+
+=== final_combo_sigmoid_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_combo_sigmoid_s42] head ep 01 | train loss 0.2423 | val loss 0.1387 | val acc 0.857 | val F1 0.817 | 44s
+[final_combo_sigmoid_s42] head ep 02 | train loss 0.1724 | val loss 0.1271 | val acc 0.871 | val F1 0.836 | 45s
+[final_combo_sigmoid_s42] head ep 03 | train loss 0.1556 | val loss 0.1267 | val acc 0.865 | val F1 0.831 | 44s
+[final_combo_sigmoid_s42] finetune ep 01 | train loss 0.1800 | val loss 0.1091 | val acc 0.865 | val F1 0.827 | 49s
+[final_combo_sigmoid_s42] finetune ep 02 | train loss 0.1324 | val loss 0.0972 | val acc 0.899 | val F1 0.869 | 49s
+[final_combo_sigmoid_s42] finetune ep 03 | train loss 0.1182 | val loss 0.0885 | val acc 0.902 | val F1 0.881 | 48s
+[final_combo_sigmoid_s42] finetune ep 04 | train loss 0.1070 | val loss 0.1035 | val acc 0.894 | val F1 0.875 | 49s
+[final_combo_sigmoid_s42] finetune ep 05 | train loss 0.0960 | val loss 0.0912 | val acc 0.910 | val F1 0.884 | 49s
+[final_combo_sigmoid_s42] finetune ep 06 | train loss 0.0894 | val loss 0.0776 | val acc 0.919 | val F1 0.900 | 48s
+[final_combo_sigmoid_s42] finetune ep 07 | train loss 0.0860 | val loss 0.0867 | val acc 0.905 | val F1 0.889 | 49s
+[final_combo_sigmoid_s42] finetune ep 08 | train loss 0.0772 | val loss 0.0848 | val acc 0.921 | val F1 0.903 | 49s
+[final_combo_sigmoid_s42] finetune ep 09 | train loss 0.0712 | val loss 0.0729 | val acc 0.920 | val F1 0.901 | 49s
+[final_combo_sigmoid_s42] finetune ep 10 | train loss 0.0676 | val loss 0.0810 | val acc 0.922 | val F1 0.908 | 49s
+[final_combo_sigmoid_s42] finetune ep 11 | train loss 0.0642 | val loss 0.0759 | val acc 0.927 | val F1 0.912 | 49s
+[final_combo_sigmoid_s42] finetune ep 12 | train loss 0.0586 | val loss 0.0874 | val acc 0.925 | val F1 0.916 | 49s
+[final_combo_sigmoid_s42] finetune ep 13 | train loss 0.0581 | val loss 0.0834 | val acc 0.927 | val F1 0.914 | 49s
+[final_combo_sigmoid_s42] finetune ep 14 | train loss 0.0511 | val loss 0.0851 | val acc 0.926 | val F1 0.911 | 49s
+[final_combo_sigmoid_s42] early stopping (no improvement for 5 epochs)
+[final_combo_sigmoid_s42] best epoch 12 with val loss 0.0729
+[final_combo_sigmoid_s42] validation accuracy 0.920 | test photos graded and stored (numbers in cell 21) | 16.5 min | total 60 min
+
+=== final_base_sigmoid_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_base_sigmoid_s43] head ep 01 | train loss 0.2575 | val loss 0.1687 | val acc 0.817 | val F1 0.769 | 45s
+[final_base_sigmoid_s43] head ep 02 | train loss 0.1825 | val loss 0.1459 | val acc 0.842 | val F1 0.810 | 44s
+[final_base_sigmoid_s43] head ep 03 | train loss 0.1697 | val loss 0.1349 | val acc 0.839 | val F1 0.805 | 44s
+[final_base_sigmoid_s43] finetune ep 01 | train loss 0.1642 | val loss 0.1247 | val acc 0.856 | val F1 0.837 | 49s
+[final_base_sigmoid_s43] finetune ep 02 | train loss 0.1294 | val loss 0.1035 | val acc 0.886 | val F1 0.864 | 49s
+[final_base_sigmoid_s43] finetune ep 03 | train loss 0.1108 | val loss 0.0909 | val acc 0.901 | val F1 0.882 | 50s
+[final_base_sigmoid_s43] finetune ep 04 | train loss 0.0989 | val loss 0.1057 | val acc 0.882 | val F1 0.860 | 49s
+[final_base_sigmoid_s43] finetune ep 05 | train loss 0.0939 | val loss 0.0947 | val acc 0.892 | val F1 0.874 | 49s
+[final_base_sigmoid_s43] finetune ep 06 | train loss 0.0837 | val loss 0.0838 | val acc 0.912 | val F1 0.895 | 49s
+[final_base_sigmoid_s43] finetune ep 07 | train loss 0.0818 | val loss 0.0838 | val acc 0.903 | val F1 0.892 | 49s
+[final_base_sigmoid_s43] finetune ep 08 | train loss 0.0748 | val loss 0.0821 | val acc 0.913 | val F1 0.899 | 49s
+[final_base_sigmoid_s43] finetune ep 09 | train loss 0.0685 | val loss 0.0897 | val acc 0.915 | val F1 0.900 | 49s
+[final_base_sigmoid_s43] finetune ep 10 | train loss 0.0602 | val loss 0.0796 | val acc 0.925 | val F1 0.905 | 49s
+[final_base_sigmoid_s43] finetune ep 11 | train loss 0.0559 | val loss 0.0796 | val acc 0.921 | val F1 0.910 | 49s
+[final_base_sigmoid_s43] finetune ep 12 | train loss 0.0528 | val loss 0.0834 | val acc 0.915 | val F1 0.904 | 49s
+[final_base_sigmoid_s43] finetune ep 13 | train loss 0.0461 | val loss 0.0806 | val acc 0.928 | val F1 0.906 | 49s
+[final_base_sigmoid_s43] finetune ep 14 | train loss 0.0423 | val loss 0.0772 | val acc 0.927 | val F1 0.914 | 49s
+[final_base_sigmoid_s43] finetune ep 15 | train loss 0.0357 | val loss 0.0798 | val acc 0.925 | val F1 0.913 | 49s
+[final_base_sigmoid_s43] finetune ep 16 | train loss 0.0353 | val loss 0.0798 | val acc 0.932 | val F1 0.920 | 49s
+[final_base_sigmoid_s43] finetune ep 17 | train loss 0.0330 | val loss 0.0782 | val acc 0.934 | val F1 0.921 | 49s
+[final_base_sigmoid_s43] finetune ep 18 | train loss 0.0270 | val loss 0.0891 | val acc 0.929 | val F1 0.916 | 49s
+[final_base_sigmoid_s43] finetune ep 19 | train loss 0.0281 | val loss 0.0870 | val acc 0.927 | val F1 0.915 | 49s
+[final_base_sigmoid_s43] early stopping (no improvement for 5 epochs)
+[final_base_sigmoid_s43] best epoch 17 with val loss 0.0772
+[final_base_sigmoid_s43] validation accuracy 0.927 | test photos graded and stored (numbers in cell 21) | 20.6 min | total 81 min
+
+=== final_combo_sigmoid_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_combo_sigmoid_s43] head ep 01 | train loss 0.2354 | val loss 0.1424 | val acc 0.857 | val F1 0.805 | 44s
+[final_combo_sigmoid_s43] head ep 02 | train loss 0.1703 | val loss 0.1324 | val acc 0.854 | val F1 0.819 | 44s
+[final_combo_sigmoid_s43] head ep 03 | train loss 0.1573 | val loss 0.1261 | val acc 0.869 | val F1 0.833 | 45s
+[final_combo_sigmoid_s43] finetune ep 01 | train loss 0.1813 | val loss 0.1077 | val acc 0.884 | val F1 0.849 | 49s
+[final_combo_sigmoid_s43] finetune ep 02 | train loss 0.1330 | val loss 0.1009 | val acc 0.880 | val F1 0.853 | 49s
+[final_combo_sigmoid_s43] finetune ep 03 | train loss 0.1180 | val loss 0.1124 | val acc 0.887 | val F1 0.869 | 49s
+[final_combo_sigmoid_s43] finetune ep 04 | train loss 0.1075 | val loss 0.0983 | val acc 0.893 | val F1 0.866 | 49s
+[final_combo_sigmoid_s43] finetune ep 05 | train loss 0.0989 | val loss 0.0852 | val acc 0.911 | val F1 0.895 | 49s
+[final_combo_sigmoid_s43] finetune ep 06 | train loss 0.0886 | val loss 0.0975 | val acc 0.889 | val F1 0.871 | 50s
+[final_combo_sigmoid_s43] finetune ep 07 | train loss 0.0845 | val loss 0.0859 | val acc 0.911 | val F1 0.892 | 49s
+[final_combo_sigmoid_s43] finetune ep 08 | train loss 0.0823 | val loss 0.0821 | val acc 0.921 | val F1 0.902 | 49s
+[final_combo_sigmoid_s43] finetune ep 09 | train loss 0.0698 | val loss 0.0858 | val acc 0.921 | val F1 0.900 | 49s
+[final_combo_sigmoid_s43] finetune ep 10 | train loss 0.0662 | val loss 0.0804 | val acc 0.923 | val F1 0.909 | 49s
+[final_combo_sigmoid_s43] finetune ep 11 | train loss 0.0661 | val loss 0.0840 | val acc 0.913 | val F1 0.900 | 49s
+[final_combo_sigmoid_s43] finetune ep 12 | train loss 0.0613 | val loss 0.0858 | val acc 0.924 | val F1 0.908 | 49s
+[final_combo_sigmoid_s43] finetune ep 13 | train loss 0.0569 | val loss 0.0851 | val acc 0.921 | val F1 0.904 | 49s
+[final_combo_sigmoid_s43] finetune ep 14 | train loss 0.0529 | val loss 0.0839 | val acc 0.921 | val F1 0.908 | 49s
+[final_combo_sigmoid_s43] finetune ep 15 | train loss 0.0502 | val loss 0.0868 | val acc 0.925 | val F1 0.911 | 49s
+[final_combo_sigmoid_s43] early stopping (no improvement for 5 epochs)
+[final_combo_sigmoid_s43] best epoch 13 with val loss 0.0804
+[final_combo_sigmoid_s43] validation accuracy 0.923 | test photos graded and stored (numbers in cell 21) | 17.4 min | total 98 min
+
+=== final_base_sigmoid_s44: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_base_sigmoid_s44] head ep 01 | train loss 0.2571 | val loss 0.1571 | val acc 0.815 | val F1 0.766 | 45s
+[final_base_sigmoid_s44] head ep 02 | train loss 0.1832 | val loss 0.1519 | val acc 0.829 | val F1 0.777 | 44s
+[final_base_sigmoid_s44] head ep 03 | train loss 0.1669 | val loss 0.1302 | val acc 0.859 | val F1 0.823 | 44s
+[final_base_sigmoid_s44] finetune ep 01 | train loss 0.1677 | val loss 0.1270 | val acc 0.846 | val F1 0.816 | 49s
+[final_base_sigmoid_s44] finetune ep 02 | train loss 0.1315 | val loss 0.1050 | val acc 0.883 | val F1 0.859 | 49s
+[final_base_sigmoid_s44] finetune ep 03 | train loss 0.1140 | val loss 0.0934 | val acc 0.894 | val F1 0.872 | 49s
+[final_base_sigmoid_s44] finetune ep 04 | train loss 0.1008 | val loss 0.1198 | val acc 0.866 | val F1 0.849 | 49s
+[final_base_sigmoid_s44] finetune ep 05 | train loss 0.0912 | val loss 0.1023 | val acc 0.900 | val F1 0.877 | 49s
+[final_base_sigmoid_s44] finetune ep 06 | train loss 0.0847 | val loss 0.0811 | val acc 0.910 | val F1 0.891 | 49s
+[final_base_sigmoid_s44] finetune ep 07 | train loss 0.0783 | val loss 0.0887 | val acc 0.917 | val F1 0.900 | 49s
+[final_base_sigmoid_s44] finetune ep 08 | train loss 0.0760 | val loss 0.0782 | val acc 0.912 | val F1 0.892 | 49s
+[final_base_sigmoid_s44] finetune ep 09 | train loss 0.0644 | val loss 0.0837 | val acc 0.915 | val F1 0.898 | 49s
+[final_base_sigmoid_s44] finetune ep 10 | train loss 0.0609 | val loss 0.0889 | val acc 0.918 | val F1 0.905 | 49s
+[final_base_sigmoid_s44] finetune ep 11 | train loss 0.0565 | val loss 0.0876 | val acc 0.918 | val F1 0.900 | 49s
+[final_base_sigmoid_s44] finetune ep 12 | train loss 0.0528 | val loss 0.0864 | val acc 0.921 | val F1 0.904 | 49s
+[final_base_sigmoid_s44] finetune ep 13 | train loss 0.0467 | val loss 0.0943 | val acc 0.924 | val F1 0.907 | 49s
+[final_base_sigmoid_s44] early stopping (no improvement for 5 epochs)
+[final_base_sigmoid_s44] best epoch 11 with val loss 0.0782
+[final_base_sigmoid_s44] validation accuracy 0.912 | test photos graded and stored (numbers in cell 21) | 15.7 min | total 114 min
+
+=== final_combo_sigmoid_s44: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_combo_sigmoid_s44] head ep 01 | train loss 0.2401 | val loss 0.1393 | val acc 0.853 | val F1 0.800 | 44s
+[final_combo_sigmoid_s44] head ep 02 | train loss 0.1712 | val loss 0.1365 | val acc 0.857 | val F1 0.827 | 44s
+[final_combo_sigmoid_s44] head ep 03 | train loss 0.1566 | val loss 0.1191 | val acc 0.880 | val F1 0.846 | 44s
+[final_combo_sigmoid_s44] finetune ep 01 | train loss 0.1782 | val loss 0.1165 | val acc 0.877 | val F1 0.853 | 49s
+[final_combo_sigmoid_s44] finetune ep 02 | train loss 0.1351 | val loss 0.1120 | val acc 0.884 | val F1 0.844 | 49s
+[final_combo_sigmoid_s44] finetune ep 03 | train loss 0.1167 | val loss 0.0893 | val acc 0.912 | val F1 0.891 | 49s
+[final_combo_sigmoid_s44] finetune ep 04 | train loss 0.1063 | val loss 0.0868 | val acc 0.911 | val F1 0.890 | 50s
+[final_combo_sigmoid_s44] finetune ep 05 | train loss 0.0994 | val loss 0.1047 | val acc 0.891 | val F1 0.871 | 49s
+[final_combo_sigmoid_s44] finetune ep 06 | train loss 0.0870 | val loss 0.0911 | val acc 0.900 | val F1 0.884 | 49s
+[final_combo_sigmoid_s44] finetune ep 07 | train loss 0.0856 | val loss 0.0783 | val acc 0.916 | val F1 0.897 | 49s
+[final_combo_sigmoid_s44] finetune ep 08 | train loss 0.0785 | val loss 0.0827 | val acc 0.922 | val F1 0.907 | 49s
+[final_combo_sigmoid_s44] finetune ep 09 | train loss 0.0712 | val loss 0.0858 | val acc 0.919 | val F1 0.905 | 49s
+[final_combo_sigmoid_s44] finetune ep 10 | train loss 0.0684 | val loss 0.0825 | val acc 0.920 | val F1 0.905 | 49s
+[final_combo_sigmoid_s44] finetune ep 11 | train loss 0.0635 | val loss 0.0772 | val acc 0.917 | val F1 0.902 | 49s
+[final_combo_sigmoid_s44] finetune ep 12 | train loss 0.0588 | val loss 0.0795 | val acc 0.918 | val F1 0.901 | 49s
+[final_combo_sigmoid_s44] finetune ep 13 | train loss 0.0589 | val loss 0.0869 | val acc 0.924 | val F1 0.911 | 49s
+[final_combo_sigmoid_s44] finetune ep 14 | train loss 0.0533 | val loss 0.0899 | val acc 0.925 | val F1 0.911 | 49s
+[final_combo_sigmoid_s44] finetune ep 15 | train loss 0.0497 | val loss 0.0834 | val acc 0.926 | val F1 0.912 | 49s
+[final_combo_sigmoid_s44] finetune ep 16 | train loss 0.0442 | val loss 0.0837 | val acc 0.927 | val F1 0.912 | 49s
+[final_combo_sigmoid_s44] early stopping (no improvement for 5 epochs)
+[final_combo_sigmoid_s44] best epoch 14 with val loss 0.0772
+[final_combo_sigmoid_s44] validation accuracy 0.917 | test photos graded and stored (numbers in cell 21) | 18.1 min | total 132 min
+
+=== lodo_banana_bd_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7937, val=1574 ===
+[lodo_banana_bd_base_s42] head ep 01 | train loss 0.2539 | val loss 0.1600 | val acc 0.817 | val F1 0.764 | 44s
+[lodo_banana_bd_base_s42] head ep 02 | train loss 0.1853 | val loss 0.1509 | val acc 0.807 | val F1 0.764 | 41s
+[lodo_banana_bd_base_s42] head ep 03 | train loss 0.1680 | val loss 0.1343 | val acc 0.849 | val F1 0.811 | 41s
+[lodo_banana_bd_base_s42] finetune ep 01 | train loss 0.1720 | val loss 0.1173 | val acc 0.878 | val F1 0.843 | 52s
+[lodo_banana_bd_base_s42] finetune ep 02 | train loss 0.1265 | val loss 0.1247 | val acc 0.866 | val F1 0.836 | 46s
+[lodo_banana_bd_base_s42] finetune ep 03 | train loss 0.1243 | val loss 0.0970 | val acc 0.895 | val F1 0.871 | 46s
+[lodo_banana_bd_base_s42] finetune ep 04 | train loss 0.1015 | val loss 0.0934 | val acc 0.902 | val F1 0.872 | 46s
+[lodo_banana_bd_base_s42] finetune ep 05 | train loss 0.0994 | val loss 0.0945 | val acc 0.893 | val F1 0.866 | 46s
+[lodo_banana_bd_base_s42] finetune ep 06 | train loss 0.0892 | val loss 0.1038 | val acc 0.887 | val F1 0.853 | 45s
+[lodo_banana_bd_base_s42] finetune ep 07 | train loss 0.0893 | val loss 0.0880 | val acc 0.912 | val F1 0.878 | 46s
+[lodo_banana_bd_base_s42] finetune ep 08 | train loss 0.0756 | val loss 0.0826 | val acc 0.906 | val F1 0.887 | 46s
+[lodo_banana_bd_base_s42] finetune ep 09 | train loss 0.0694 | val loss 0.0697 | val acc 0.928 | val F1 0.907 | 46s
+[lodo_banana_bd_base_s42] finetune ep 10 | train loss 0.0644 | val loss 0.0805 | val acc 0.912 | val F1 0.893 | 46s
+[lodo_banana_bd_base_s42] finetune ep 11 | train loss 0.0630 | val loss 0.0804 | val acc 0.922 | val F1 0.906 | 46s
+[lodo_banana_bd_base_s42] finetune ep 12 | train loss 0.0545 | val loss 0.0803 | val acc 0.921 | val F1 0.904 | 46s
+[lodo_banana_bd_base_s42] finetune ep 13 | train loss 0.0476 | val loss 0.0974 | val acc 0.919 | val F1 0.903 | 46s
+[lodo_banana_bd_base_s42] finetune ep 14 | train loss 0.0453 | val loss 0.0809 | val acc 0.929 | val F1 0.908 | 46s
+[lodo_banana_bd_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_banana_bd_base_s42] best epoch 12 with val loss 0.0697
+[lodo_banana_bd_base_s42] left-out accuracy: banana_bd 0.727 | validation of the other sources 0.928 | 13.1 min | total 145 min
+
+=== lodo_banana_bd_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7937, val=1574 ===
+[lodo_banana_bd_combo_s42] head ep 01 | train loss 0.2381 | val loss 0.1418 | val acc 0.842 | val F1 0.800 | 41s
+[lodo_banana_bd_combo_s42] head ep 02 | train loss 0.1692 | val loss 0.1225 | val acc 0.872 | val F1 0.836 | 42s
+[lodo_banana_bd_combo_s42] head ep 03 | train loss 0.1540 | val loss 0.1218 | val acc 0.874 | val F1 0.839 | 41s
+[lodo_banana_bd_combo_s42] finetune ep 01 | train loss 0.1835 | val loss 0.1093 | val acc 0.882 | val F1 0.849 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 02 | train loss 0.1370 | val loss 0.1274 | val acc 0.865 | val F1 0.846 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 03 | train loss 0.1214 | val loss 0.1092 | val acc 0.884 | val F1 0.861 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 04 | train loss 0.1071 | val loss 0.0995 | val acc 0.888 | val F1 0.858 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 05 | train loss 0.1077 | val loss 0.1020 | val acc 0.899 | val F1 0.862 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 06 | train loss 0.0930 | val loss 0.0886 | val acc 0.900 | val F1 0.873 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 07 | train loss 0.0932 | val loss 0.0884 | val acc 0.903 | val F1 0.871 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 08 | train loss 0.0821 | val loss 0.0949 | val acc 0.906 | val F1 0.880 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 09 | train loss 0.0746 | val loss 0.0822 | val acc 0.924 | val F1 0.904 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 10 | train loss 0.0658 | val loss 0.0807 | val acc 0.923 | val F1 0.899 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 11 | train loss 0.0689 | val loss 0.0814 | val acc 0.924 | val F1 0.904 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 12 | train loss 0.0614 | val loss 0.0994 | val acc 0.903 | val F1 0.882 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 13 | train loss 0.0588 | val loss 0.0733 | val acc 0.928 | val F1 0.910 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 14 | train loss 0.0587 | val loss 0.0732 | val acc 0.929 | val F1 0.913 | 47s
+[lodo_banana_bd_combo_s42] finetune ep 15 | train loss 0.0549 | val loss 0.0769 | val acc 0.932 | val F1 0.914 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 16 | train loss 0.0518 | val loss 0.0830 | val acc 0.928 | val F1 0.910 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 17 | train loss 0.0477 | val loss 0.0767 | val acc 0.930 | val F1 0.912 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 18 | train loss 0.0472 | val loss 0.0752 | val acc 0.935 | val F1 0.921 | 46s
+[lodo_banana_bd_combo_s42] finetune ep 19 | train loss 0.0472 | val loss 0.0766 | val acc 0.931 | val F1 0.915 | 46s
+[lodo_banana_bd_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_banana_bd_combo_s42] best epoch 17 with val loss 0.0732
+[lodo_banana_bd_combo_s42] left-out accuracy: banana_bd 0.730 | validation of the other sources 0.929 | 16.7 min | total 162 min
+
+=== lodo_banana_id_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7137, val=1373 ===
+[lodo_banana_id_base_s42] head ep 01 | train loss 0.2380 | val loss 0.1285 | val acc 0.875 | val F1 0.829 | 40s
+[lodo_banana_id_base_s42] head ep 02 | train loss 0.1591 | val loss 0.1033 | val acc 0.893 | val F1 0.863 | 38s
+[lodo_banana_id_base_s42] head ep 03 | train loss 0.1394 | val loss 0.0982 | val acc 0.891 | val F1 0.854 | 37s
+[lodo_banana_id_base_s42] finetune ep 01 | train loss 0.1398 | val loss 0.0591 | val acc 0.937 | val F1 0.916 | 48s
+[lodo_banana_id_base_s42] finetune ep 02 | train loss 0.1002 | val loss 0.0637 | val acc 0.931 | val F1 0.913 | 42s
+[lodo_banana_id_base_s42] finetune ep 03 | train loss 0.0933 | val loss 0.0616 | val acc 0.942 | val F1 0.931 | 42s
+[lodo_banana_id_base_s42] finetune ep 04 | train loss 0.0806 | val loss 0.0694 | val acc 0.919 | val F1 0.897 | 42s
+[lodo_banana_id_base_s42] finetune ep 05 | train loss 0.0713 | val loss 0.0513 | val acc 0.948 | val F1 0.928 | 42s
+[lodo_banana_id_base_s42] finetune ep 06 | train loss 0.0673 | val loss 0.0454 | val acc 0.957 | val F1 0.946 | 42s
+[lodo_banana_id_base_s42] finetune ep 07 | train loss 0.0626 | val loss 0.0529 | val acc 0.949 | val F1 0.935 | 42s
+[lodo_banana_id_base_s42] finetune ep 08 | train loss 0.0622 | val loss 0.0472 | val acc 0.956 | val F1 0.948 | 42s
+[lodo_banana_id_base_s42] finetune ep 09 | train loss 0.0539 | val loss 0.0527 | val acc 0.949 | val F1 0.937 | 42s
+[lodo_banana_id_base_s42] finetune ep 10 | train loss 0.0494 | val loss 0.0601 | val acc 0.948 | val F1 0.930 | 42s
+[lodo_banana_id_base_s42] finetune ep 11 | train loss 0.0465 | val loss 0.0501 | val acc 0.953 | val F1 0.937 | 42s
+[lodo_banana_id_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_banana_id_base_s42] best epoch 9 with val loss 0.0454
+[lodo_banana_id_base_s42] left-out accuracy: banana_id 0.582 | validation of the other sources 0.957 | 9.9 min | total 172 min
+
+=== lodo_banana_id_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7137, val=1373 ===
+[lodo_banana_id_combo_s42] head ep 01 | train loss 0.2217 | val loss 0.1062 | val acc 0.897 | val F1 0.870 | 38s
+[lodo_banana_id_combo_s42] head ep 02 | train loss 0.1462 | val loss 0.0894 | val acc 0.910 | val F1 0.881 | 38s
+[lodo_banana_id_combo_s42] head ep 03 | train loss 0.1280 | val loss 0.0810 | val acc 0.918 | val F1 0.872 | 38s
+[lodo_banana_id_combo_s42] finetune ep 01 | train loss 0.1613 | val loss 0.0772 | val acc 0.911 | val F1 0.882 | 42s
+[lodo_banana_id_combo_s42] finetune ep 02 | train loss 0.1083 | val loss 0.0549 | val acc 0.939 | val F1 0.917 | 42s
+[lodo_banana_id_combo_s42] finetune ep 03 | train loss 0.0979 | val loss 0.0570 | val acc 0.940 | val F1 0.921 | 42s
+[lodo_banana_id_combo_s42] finetune ep 04 | train loss 0.0845 | val loss 0.0774 | val acc 0.917 | val F1 0.904 | 42s
+[lodo_banana_id_combo_s42] finetune ep 05 | train loss 0.0742 | val loss 0.0574 | val acc 0.944 | val F1 0.916 | 42s
+[lodo_banana_id_combo_s42] finetune ep 06 | train loss 0.0763 | val loss 0.0533 | val acc 0.950 | val F1 0.935 | 42s
+[lodo_banana_id_combo_s42] finetune ep 07 | train loss 0.0641 | val loss 0.0557 | val acc 0.951 | val F1 0.932 | 42s
+[lodo_banana_id_combo_s42] finetune ep 08 | train loss 0.0607 | val loss 0.0528 | val acc 0.956 | val F1 0.945 | 42s
+[lodo_banana_id_combo_s42] finetune ep 09 | train loss 0.0552 | val loss 0.0608 | val acc 0.948 | val F1 0.923 | 42s
+[lodo_banana_id_combo_s42] finetune ep 10 | train loss 0.0543 | val loss 0.0549 | val acc 0.953 | val F1 0.932 | 42s
+[lodo_banana_id_combo_s42] finetune ep 11 | train loss 0.0522 | val loss 0.0580 | val acc 0.955 | val F1 0.938 | 42s
+[lodo_banana_id_combo_s42] finetune ep 12 | train loss 0.0489 | val loss 0.0671 | val acc 0.939 | val F1 0.928 | 42s
+[lodo_banana_id_combo_s42] finetune ep 13 | train loss 0.0451 | val loss 0.0585 | val acc 0.954 | val F1 0.941 | 42s
+[lodo_banana_id_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_banana_id_combo_s42] best epoch 11 with val loss 0.0528
+[lodo_banana_id_combo_s42] left-out accuracy: banana_id 0.611 | validation of the other sources 0.956 | 11.2 min | total 183 min
+
+=== lodo_tomato_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7372, val=1504 ===
+[lodo_tomato_base_s42] head ep 01 | train loss 0.2443 | val loss 0.1446 | val acc 0.836 | val F1 0.799 | 41s
+[lodo_tomato_base_s42] head ep 02 | train loss 0.1716 | val loss 0.1364 | val acc 0.856 | val F1 0.813 | 39s
+[lodo_tomato_base_s42] head ep 03 | train loss 0.1541 | val loss 0.1243 | val acc 0.869 | val F1 0.837 | 39s
+[lodo_tomato_base_s42] finetune ep 01 | train loss 0.1538 | val loss 0.1187 | val acc 0.871 | val F1 0.846 | 48s
+[lodo_tomato_base_s42] finetune ep 02 | train loss 0.1139 | val loss 0.1175 | val acc 0.886 | val F1 0.844 | 43s
+[lodo_tomato_base_s42] finetune ep 03 | train loss 0.0985 | val loss 0.0821 | val acc 0.914 | val F1 0.894 | 43s
+[lodo_tomato_base_s42] finetune ep 04 | train loss 0.0928 | val loss 0.0820 | val acc 0.906 | val F1 0.889 | 42s
+[lodo_tomato_base_s42] finetune ep 05 | train loss 0.0829 | val loss 0.0792 | val acc 0.903 | val F1 0.887 | 43s
+[lodo_tomato_base_s42] finetune ep 06 | train loss 0.0739 | val loss 0.0995 | val acc 0.910 | val F1 0.893 | 43s
+[lodo_tomato_base_s42] finetune ep 07 | train loss 0.0684 | val loss 0.0953 | val acc 0.905 | val F1 0.892 | 42s
+[lodo_tomato_base_s42] finetune ep 08 | train loss 0.0597 | val loss 0.0802 | val acc 0.914 | val F1 0.897 | 43s
+[lodo_tomato_base_s42] finetune ep 09 | train loss 0.0579 | val loss 0.0796 | val acc 0.922 | val F1 0.908 | 43s
+[lodo_tomato_base_s42] finetune ep 10 | train loss 0.0541 | val loss 0.0689 | val acc 0.936 | val F1 0.924 | 42s
+[lodo_tomato_base_s42] finetune ep 11 | train loss 0.0474 | val loss 0.0940 | val acc 0.921 | val F1 0.901 | 42s
+[lodo_tomato_base_s42] finetune ep 12 | train loss 0.0443 | val loss 0.1088 | val acc 0.922 | val F1 0.903 | 43s
+[lodo_tomato_base_s42] finetune ep 13 | train loss 0.0408 | val loss 0.0842 | val acc 0.929 | val F1 0.910 | 43s
+[lodo_tomato_base_s42] finetune ep 14 | train loss 0.0348 | val loss 0.0716 | val acc 0.936 | val F1 0.918 | 43s
+[lodo_tomato_base_s42] finetune ep 15 | train loss 0.0303 | val loss 0.0759 | val acc 0.936 | val F1 0.920 | 43s
+[lodo_tomato_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_tomato_base_s42] best epoch 13 with val loss 0.0689
+[lodo_tomato_base_s42] left-out accuracy: tomato 0.511 | validation of the other sources 0.936 | 13.0 min | total 196 min
+
+=== lodo_tomato_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7372, val=1504 ===
+[lodo_tomato_combo_s42] head ep 01 | train loss 0.2284 | val loss 0.1257 | val acc 0.862 | val F1 0.813 | 39s
+[lodo_tomato_combo_s42] head ep 02 | train loss 0.1567 | val loss 0.1129 | val acc 0.879 | val F1 0.841 | 39s
+[lodo_tomato_combo_s42] head ep 03 | train loss 0.1474 | val loss 0.1102 | val acc 0.877 | val F1 0.837 | 39s
+[lodo_tomato_combo_s42] finetune ep 01 | train loss 0.1645 | val loss 0.1166 | val acc 0.899 | val F1 0.874 | 43s
+[lodo_tomato_combo_s42] finetune ep 02 | train loss 0.1234 | val loss 0.1279 | val acc 0.891 | val F1 0.861 | 43s
+[lodo_tomato_combo_s42] finetune ep 03 | train loss 0.1053 | val loss 0.1118 | val acc 0.891 | val F1 0.869 | 43s
+[lodo_tomato_combo_s42] finetune ep 04 | train loss 0.0948 | val loss 0.1136 | val acc 0.893 | val F1 0.872 | 43s
+[lodo_tomato_combo_s42] finetune ep 05 | train loss 0.0884 | val loss 0.0845 | val acc 0.906 | val F1 0.888 | 43s
+[lodo_tomato_combo_s42] finetune ep 06 | train loss 0.0807 | val loss 0.0841 | val acc 0.913 | val F1 0.894 | 43s
+[lodo_tomato_combo_s42] finetune ep 07 | train loss 0.0733 | val loss 0.0784 | val acc 0.921 | val F1 0.907 | 43s
+[lodo_tomato_combo_s42] finetune ep 08 | train loss 0.0677 | val loss 0.0734 | val acc 0.922 | val F1 0.905 | 43s
+[lodo_tomato_combo_s42] finetune ep 09 | train loss 0.0615 | val loss 0.0887 | val acc 0.911 | val F1 0.897 | 43s
+[lodo_tomato_combo_s42] finetune ep 10 | train loss 0.0579 | val loss 0.0823 | val acc 0.911 | val F1 0.894 | 43s
+[lodo_tomato_combo_s42] finetune ep 11 | train loss 0.0515 | val loss 0.0844 | val acc 0.926 | val F1 0.910 | 43s
+[lodo_tomato_combo_s42] finetune ep 12 | train loss 0.0497 | val loss 0.0706 | val acc 0.926 | val F1 0.910 | 43s
+[lodo_tomato_combo_s42] finetune ep 13 | train loss 0.0466 | val loss 0.0721 | val acc 0.929 | val F1 0.914 | 43s
+[lodo_tomato_combo_s42] finetune ep 14 | train loss 0.0434 | val loss 0.0822 | val acc 0.926 | val F1 0.911 | 43s
+[lodo_tomato_combo_s42] finetune ep 15 | train loss 0.0408 | val loss 0.0821 | val acc 0.922 | val F1 0.905 | 43s
+[lodo_tomato_combo_s42] finetune ep 16 | train loss 0.0410 | val loss 0.0740 | val acc 0.930 | val F1 0.914 | 43s
+[lodo_tomato_combo_s42] finetune ep 17 | train loss 0.0346 | val loss 0.0781 | val acc 0.930 | val F1 0.914 | 43s
+[lodo_tomato_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_tomato_combo_s42] best epoch 15 with val loss 0.0706
+[lodo_tomato_combo_s42] left-out accuracy: tomato 0.496 | validation of the other sources 0.926 | 14.2 min | total 210 min
+
+=== lodo_laboro_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6848, val=1447 ===
+[lodo_laboro_base_s42] head ep 01 | train loss 0.2649 | val loss 0.1539 | val acc 0.832 | val F1 0.770 | 38s
+[lodo_laboro_base_s42] head ep 02 | train loss 0.1817 | val loss 0.1305 | val acc 0.864 | val F1 0.807 | 36s
+[lodo_laboro_base_s42] head ep 03 | train loss 0.1734 | val loss 0.1356 | val acc 0.840 | val F1 0.776 | 36s
+[lodo_laboro_base_s42] finetune ep 01 | train loss 0.1813 | val loss 0.1007 | val acc 0.881 | val F1 0.832 | 40s
+[lodo_laboro_base_s42] finetune ep 02 | train loss 0.1261 | val loss 0.1081 | val acc 0.878 | val F1 0.843 | 40s
+[lodo_laboro_base_s42] finetune ep 03 | train loss 0.1142 | val loss 0.1011 | val acc 0.894 | val F1 0.862 | 40s
+[lodo_laboro_base_s42] finetune ep 04 | train loss 0.0980 | val loss 0.0859 | val acc 0.918 | val F1 0.902 | 40s
+[lodo_laboro_base_s42] finetune ep 05 | train loss 0.0891 | val loss 0.0769 | val acc 0.921 | val F1 0.892 | 40s
+[lodo_laboro_base_s42] finetune ep 06 | train loss 0.0805 | val loss 0.0789 | val acc 0.914 | val F1 0.889 | 40s
+[lodo_laboro_base_s42] finetune ep 07 | train loss 0.0847 | val loss 0.0862 | val acc 0.925 | val F1 0.905 | 40s
+[lodo_laboro_base_s42] finetune ep 08 | train loss 0.0729 | val loss 0.0745 | val acc 0.928 | val F1 0.907 | 40s
+[lodo_laboro_base_s42] finetune ep 09 | train loss 0.0620 | val loss 0.0864 | val acc 0.930 | val F1 0.910 | 40s
+[lodo_laboro_base_s42] finetune ep 10 | train loss 0.0602 | val loss 0.0605 | val acc 0.937 | val F1 0.917 | 40s
+[lodo_laboro_base_s42] finetune ep 11 | train loss 0.0556 | val loss 0.0654 | val acc 0.941 | val F1 0.916 | 40s
+[lodo_laboro_base_s42] finetune ep 12 | train loss 0.0513 | val loss 0.0778 | val acc 0.927 | val F1 0.908 | 40s
+[lodo_laboro_base_s42] finetune ep 13 | train loss 0.0486 | val loss 0.0670 | val acc 0.944 | val F1 0.928 | 40s
+[lodo_laboro_base_s42] finetune ep 14 | train loss 0.0435 | val loss 0.0687 | val acc 0.940 | val F1 0.918 | 40s
+[lodo_laboro_base_s42] finetune ep 15 | train loss 0.0392 | val loss 0.0806 | val acc 0.939 | val F1 0.922 | 39s
+[lodo_laboro_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_laboro_base_s42] best epoch 13 with val loss 0.0605
+[lodo_laboro_base_s42] left-out accuracy: laboro 0.577 | validation of the other sources 0.937 | 12.0 min | total 222 min
+
+=== lodo_laboro_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6848, val=1447 ===
+[lodo_laboro_combo_s42] head ep 01 | train loss 0.2517 | val loss 0.1323 | val acc 0.862 | val F1 0.800 | 36s
+[lodo_laboro_combo_s42] head ep 02 | train loss 0.1661 | val loss 0.1163 | val acc 0.869 | val F1 0.817 | 36s
+[lodo_laboro_combo_s42] head ep 03 | train loss 0.1511 | val loss 0.1152 | val acc 0.876 | val F1 0.830 | 36s
+[lodo_laboro_combo_s42] finetune ep 01 | train loss 0.1880 | val loss 0.1146 | val acc 0.887 | val F1 0.842 | 40s
+[lodo_laboro_combo_s42] finetune ep 02 | train loss 0.1371 | val loss 0.1228 | val acc 0.855 | val F1 0.811 | 40s
+[lodo_laboro_combo_s42] finetune ep 03 | train loss 0.1223 | val loss 0.0905 | val acc 0.909 | val F1 0.872 | 40s
+[lodo_laboro_combo_s42] finetune ep 04 | train loss 0.1096 | val loss 0.0881 | val acc 0.905 | val F1 0.866 | 40s
+[lodo_laboro_combo_s42] finetune ep 05 | train loss 0.0966 | val loss 0.0909 | val acc 0.907 | val F1 0.874 | 40s
+[lodo_laboro_combo_s42] finetune ep 06 | train loss 0.0900 | val loss 0.0896 | val acc 0.920 | val F1 0.891 | 40s
+[lodo_laboro_combo_s42] finetune ep 07 | train loss 0.0840 | val loss 0.0731 | val acc 0.925 | val F1 0.903 | 40s
+[lodo_laboro_combo_s42] finetune ep 08 | train loss 0.0787 | val loss 0.0800 | val acc 0.913 | val F1 0.889 | 40s
+[lodo_laboro_combo_s42] finetune ep 09 | train loss 0.0703 | val loss 0.0864 | val acc 0.932 | val F1 0.913 | 40s
+[lodo_laboro_combo_s42] finetune ep 10 | train loss 0.0722 | val loss 0.0747 | val acc 0.928 | val F1 0.907 | 40s
+[lodo_laboro_combo_s42] finetune ep 11 | train loss 0.0628 | val loss 0.0658 | val acc 0.940 | val F1 0.920 | 40s
+[lodo_laboro_combo_s42] finetune ep 12 | train loss 0.0578 | val loss 0.0688 | val acc 0.944 | val F1 0.927 | 40s
+[lodo_laboro_combo_s42] finetune ep 13 | train loss 0.0559 | val loss 0.0711 | val acc 0.938 | val F1 0.918 | 39s
+[lodo_laboro_combo_s42] finetune ep 14 | train loss 0.0545 | val loss 0.0698 | val acc 0.936 | val F1 0.915 | 40s
+[lodo_laboro_combo_s42] finetune ep 15 | train loss 0.0506 | val loss 0.0726 | val acc 0.939 | val F1 0.918 | 40s
+[lodo_laboro_combo_s42] finetune ep 16 | train loss 0.0476 | val loss 0.0684 | val acc 0.943 | val F1 0.928 | 40s
+[lodo_laboro_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_laboro_combo_s42] best epoch 14 with val loss 0.0658
+[lodo_laboro_combo_s42] left-out accuracy: laboro 0.585 | validation of the other sources 0.940 | 12.6 min | total 235 min
+
+=== lodo_tomato_bd_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6957, val=1238 ===
+[lodo_tomato_bd_base_s42] head ep 01 | train loss 0.2833 | val loss 0.1878 | val acc 0.796 | val F1 0.766 | 39s
+[lodo_tomato_bd_base_s42] head ep 02 | train loss 0.2043 | val loss 0.1667 | val acc 0.819 | val F1 0.794 | 36s
+[lodo_tomato_bd_base_s42] head ep 03 | train loss 0.1904 | val loss 0.1630 | val acc 0.813 | val F1 0.790 | 36s
+[lodo_tomato_bd_base_s42] finetune ep 01 | train loss 0.1798 | val loss 0.1462 | val acc 0.830 | val F1 0.808 | 47s
+[lodo_tomato_bd_base_s42] finetune ep 02 | train loss 0.1441 | val loss 0.1190 | val acc 0.856 | val F1 0.837 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 03 | train loss 0.1251 | val loss 0.1248 | val acc 0.860 | val F1 0.844 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 04 | train loss 0.1107 | val loss 0.0989 | val acc 0.887 | val F1 0.875 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 05 | train loss 0.1020 | val loss 0.1039 | val acc 0.895 | val F1 0.884 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 06 | train loss 0.0939 | val loss 0.0976 | val acc 0.886 | val F1 0.874 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 07 | train loss 0.0890 | val loss 0.1286 | val acc 0.893 | val F1 0.879 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 08 | train loss 0.0847 | val loss 0.0865 | val acc 0.912 | val F1 0.900 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 09 | train loss 0.0792 | val loss 0.1056 | val acc 0.897 | val F1 0.887 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 10 | train loss 0.0770 | val loss 0.0942 | val acc 0.904 | val F1 0.892 | 41s
+[lodo_tomato_bd_base_s42] finetune ep 11 | train loss 0.0666 | val loss 0.0907 | val acc 0.916 | val F1 0.904 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 12 | train loss 0.0570 | val loss 0.0980 | val acc 0.913 | val F1 0.901 | 40s
+[lodo_tomato_bd_base_s42] finetune ep 13 | train loss 0.0523 | val loss 0.0963 | val acc 0.917 | val F1 0.904 | 40s
+[lodo_tomato_bd_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_tomato_bd_base_s42] best epoch 11 with val loss 0.0865
+[lodo_tomato_bd_base_s42] left-out accuracy: tomato_bd 0.758 | validation of the other sources 0.912 | 10.9 min | total 246 min
+
+=== lodo_tomato_bd_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6957, val=1238 ===
+[lodo_tomato_bd_combo_s42] head ep 01 | train loss 0.2658 | val loss 0.1898 | val acc 0.790 | val F1 0.774 | 36s
+[lodo_tomato_bd_combo_s42] head ep 02 | train loss 0.1902 | val loss 0.1545 | val acc 0.838 | val F1 0.817 | 36s
+[lodo_tomato_bd_combo_s42] head ep 03 | train loss 0.1724 | val loss 0.1523 | val acc 0.851 | val F1 0.834 | 36s
+[lodo_tomato_bd_combo_s42] finetune ep 01 | train loss 0.2051 | val loss 0.1448 | val acc 0.838 | val F1 0.818 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 02 | train loss 0.1535 | val loss 0.1252 | val acc 0.853 | val F1 0.836 | 41s
+[lodo_tomato_bd_combo_s42] finetune ep 03 | train loss 0.1361 | val loss 0.1262 | val acc 0.857 | val F1 0.839 | 41s
+[lodo_tomato_bd_combo_s42] finetune ep 04 | train loss 0.1247 | val loss 0.1253 | val acc 0.855 | val F1 0.841 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 05 | train loss 0.1165 | val loss 0.1140 | val acc 0.883 | val F1 0.866 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 06 | train loss 0.1039 | val loss 0.1090 | val acc 0.877 | val F1 0.868 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 07 | train loss 0.1025 | val loss 0.1067 | val acc 0.888 | val F1 0.877 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 08 | train loss 0.0890 | val loss 0.1051 | val acc 0.896 | val F1 0.885 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 09 | train loss 0.0864 | val loss 0.0939 | val acc 0.897 | val F1 0.888 | 41s
+[lodo_tomato_bd_combo_s42] finetune ep 10 | train loss 0.0812 | val loss 0.1142 | val acc 0.900 | val F1 0.888 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 11 | train loss 0.0795 | val loss 0.0864 | val acc 0.916 | val F1 0.905 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 12 | train loss 0.0726 | val loss 0.1005 | val acc 0.905 | val F1 0.895 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 13 | train loss 0.0649 | val loss 0.1036 | val acc 0.900 | val F1 0.892 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 14 | train loss 0.0649 | val loss 0.1046 | val acc 0.911 | val F1 0.904 | 40s
+[lodo_tomato_bd_combo_s42] finetune ep 15 | train loss 0.0594 | val loss 0.0941 | val acc 0.913 | val F1 0.904 | 41s
+[lodo_tomato_bd_combo_s42] finetune ep 16 | train loss 0.0563 | val loss 0.0943 | val acc 0.908 | val F1 0.899 | 40s
+[lodo_tomato_bd_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_tomato_bd_combo_s42] best epoch 14 with val loss 0.0864
+[lodo_tomato_bd_combo_s42] left-out accuracy: tomato_bd 0.913 | validation of the other sources 0.916 | 12.8 min | total 259 min
+
+=== lodo_banana_annot_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7910, val=1587 ===
+[lodo_banana_annot_base_s42] head ep 01 | train loss 0.2559 | val loss 0.1606 | val acc 0.816 | val F1 0.777 | 43s
+[lodo_banana_annot_base_s42] head ep 02 | train loss 0.1871 | val loss 0.1438 | val acc 0.845 | val F1 0.812 | 42s
+[lodo_banana_annot_base_s42] head ep 03 | train loss 0.1740 | val loss 0.1394 | val acc 0.854 | val F1 0.825 | 42s
+[lodo_banana_annot_base_s42] finetune ep 01 | train loss 0.1728 | val loss 0.1174 | val acc 0.865 | val F1 0.837 | 53s
+[lodo_banana_annot_base_s42] finetune ep 02 | train loss 0.1334 | val loss 0.1083 | val acc 0.875 | val F1 0.846 | 46s
+[lodo_banana_annot_base_s42] finetune ep 03 | train loss 0.1171 | val loss 0.0955 | val acc 0.888 | val F1 0.875 | 46s
+[lodo_banana_annot_base_s42] finetune ep 04 | train loss 0.1050 | val loss 0.1028 | val acc 0.905 | val F1 0.890 | 46s
+[lodo_banana_annot_base_s42] finetune ep 05 | train loss 0.0932 | val loss 0.0898 | val acc 0.899 | val F1 0.884 | 46s
+[lodo_banana_annot_base_s42] finetune ep 06 | train loss 0.0898 | val loss 0.0924 | val acc 0.894 | val F1 0.878 | 46s
+[lodo_banana_annot_base_s42] finetune ep 07 | train loss 0.0810 | val loss 0.0950 | val acc 0.897 | val F1 0.877 | 46s
+[lodo_banana_annot_base_s42] finetune ep 08 | train loss 0.0743 | val loss 0.0871 | val acc 0.914 | val F1 0.894 | 46s
+[lodo_banana_annot_base_s42] finetune ep 09 | train loss 0.0709 | val loss 0.0797 | val acc 0.919 | val F1 0.906 | 46s
+[lodo_banana_annot_base_s42] finetune ep 10 | train loss 0.0647 | val loss 0.0860 | val acc 0.917 | val F1 0.908 | 46s
+[lodo_banana_annot_base_s42] finetune ep 11 | train loss 0.0578 | val loss 0.0813 | val acc 0.929 | val F1 0.915 | 45s
+[lodo_banana_annot_base_s42] finetune ep 12 | train loss 0.0542 | val loss 0.1059 | val acc 0.917 | val F1 0.903 | 46s
+[lodo_banana_annot_base_s42] finetune ep 13 | train loss 0.0473 | val loss 0.0934 | val acc 0.912 | val F1 0.900 | 46s
+[lodo_banana_annot_base_s42] finetune ep 14 | train loss 0.0446 | val loss 0.0968 | val acc 0.919 | val F1 0.901 | 45s
+[lodo_banana_annot_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_banana_annot_base_s42] best epoch 12 with val loss 0.0797
+[lodo_banana_annot_base_s42] left-out accuracy: banana_annot 0.763 | validation of the other sources 0.919 | 13.1 min | total 272 min
+
+=== lodo_banana_annot_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7910, val=1587 ===
+[lodo_banana_annot_combo_s42] head ep 01 | train loss 0.2478 | val loss 0.1457 | val acc 0.848 | val F1 0.799 | 41s
+[lodo_banana_annot_combo_s42] head ep 02 | train loss 0.1690 | val loss 0.1292 | val acc 0.865 | val F1 0.837 | 41s
+[lodo_banana_annot_combo_s42] head ep 03 | train loss 0.1608 | val loss 0.1180 | val acc 0.878 | val F1 0.847 | 42s
+[lodo_banana_annot_combo_s42] finetune ep 01 | train loss 0.1860 | val loss 0.1178 | val acc 0.858 | val F1 0.837 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 02 | train loss 0.1411 | val loss 0.1126 | val acc 0.883 | val F1 0.867 | 47s
+[lodo_banana_annot_combo_s42] finetune ep 03 | train loss 0.1227 | val loss 0.1031 | val acc 0.887 | val F1 0.865 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 04 | train loss 0.1119 | val loss 0.0969 | val acc 0.892 | val F1 0.865 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 05 | train loss 0.1009 | val loss 0.0855 | val acc 0.907 | val F1 0.879 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 06 | train loss 0.0945 | val loss 0.0782 | val acc 0.918 | val F1 0.903 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 07 | train loss 0.0872 | val loss 0.0834 | val acc 0.911 | val F1 0.891 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 08 | train loss 0.0823 | val loss 0.0778 | val acc 0.915 | val F1 0.897 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 09 | train loss 0.0807 | val loss 0.0787 | val acc 0.922 | val F1 0.908 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 10 | train loss 0.0730 | val loss 0.0864 | val acc 0.922 | val F1 0.903 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 11 | train loss 0.0709 | val loss 0.0858 | val acc 0.927 | val F1 0.909 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 12 | train loss 0.0638 | val loss 0.0884 | val acc 0.928 | val F1 0.913 | 46s
+[lodo_banana_annot_combo_s42] finetune ep 13 | train loss 0.0602 | val loss 0.0848 | val acc 0.924 | val F1 0.907 | 45s
+[lodo_banana_annot_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_banana_annot_combo_s42] best epoch 11 with val loss 0.0778
+[lodo_banana_annot_combo_s42] left-out accuracy: banana_annot 0.861 | validation of the other sources 0.915 | 12.2 min | total 284 min
+
+=== lodo_agrifresh_base_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7631, val=1414 ===
+[lodo_agrifresh_base_s42] head ep 01 | train loss 0.2638 | val loss 0.1843 | val acc 0.798 | val F1 0.767 | 41s
+[lodo_agrifresh_base_s42] head ep 02 | train loss 0.2010 | val loss 0.1616 | val acc 0.824 | val F1 0.787 | 40s
+[lodo_agrifresh_base_s42] head ep 03 | train loss 0.1841 | val loss 0.1476 | val acc 0.831 | val F1 0.802 | 40s
+[lodo_agrifresh_base_s42] finetune ep 01 | train loss 0.1746 | val loss 0.1359 | val acc 0.843 | val F1 0.827 | 49s
+[lodo_agrifresh_base_s42] finetune ep 02 | train loss 0.1322 | val loss 0.1200 | val acc 0.856 | val F1 0.837 | 44s
+[lodo_agrifresh_base_s42] finetune ep 03 | train loss 0.1162 | val loss 0.1138 | val acc 0.866 | val F1 0.849 | 44s
+[lodo_agrifresh_base_s42] finetune ep 04 | train loss 0.1063 | val loss 0.0947 | val acc 0.892 | val F1 0.877 | 44s
+[lodo_agrifresh_base_s42] finetune ep 05 | train loss 0.1007 | val loss 0.1111 | val acc 0.888 | val F1 0.875 | 44s
+[lodo_agrifresh_base_s42] finetune ep 06 | train loss 0.0933 | val loss 0.0990 | val acc 0.906 | val F1 0.896 | 44s
+[lodo_agrifresh_base_s42] finetune ep 07 | train loss 0.0867 | val loss 0.0917 | val acc 0.900 | val F1 0.890 | 44s
+[lodo_agrifresh_base_s42] finetune ep 08 | train loss 0.0785 | val loss 0.0798 | val acc 0.915 | val F1 0.903 | 44s
+[lodo_agrifresh_base_s42] finetune ep 09 | train loss 0.0691 | val loss 0.0833 | val acc 0.911 | val F1 0.898 | 44s
+[lodo_agrifresh_base_s42] finetune ep 10 | train loss 0.0677 | val loss 0.0850 | val acc 0.917 | val F1 0.903 | 44s
+[lodo_agrifresh_base_s42] finetune ep 11 | train loss 0.0637 | val loss 0.0782 | val acc 0.925 | val F1 0.915 | 44s
+[lodo_agrifresh_base_s42] finetune ep 12 | train loss 0.0592 | val loss 0.0776 | val acc 0.926 | val F1 0.916 | 44s
+[lodo_agrifresh_base_s42] finetune ep 13 | train loss 0.0506 | val loss 0.0855 | val acc 0.921 | val F1 0.910 | 44s
+[lodo_agrifresh_base_s42] finetune ep 14 | train loss 0.0475 | val loss 0.0948 | val acc 0.919 | val F1 0.906 | 44s
+[lodo_agrifresh_base_s42] finetune ep 15 | train loss 0.0406 | val loss 0.0978 | val acc 0.921 | val F1 0.908 | 44s
+[lodo_agrifresh_base_s42] finetune ep 16 | train loss 0.0368 | val loss 0.0894 | val acc 0.927 | val F1 0.918 | 44s
+[lodo_agrifresh_base_s42] finetune ep 17 | train loss 0.0343 | val loss 0.1034 | val acc 0.919 | val F1 0.907 | 44s
+[lodo_agrifresh_base_s42] early stopping (no improvement for 5 epochs)
+[lodo_agrifresh_base_s42] best epoch 15 with val loss 0.0776
+[lodo_agrifresh_base_s42] left-out accuracy: agri_banana 0.787 | agri_tomato 0.909 | validation of the other sources 0.926 | 14.8 min | total 299 min
+
+=== lodo_agrifresh_combo_s42: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7631, val=1414 ===
+[lodo_agrifresh_combo_s42] head ep 01 | train loss 0.2528 | val loss 0.1542 | val acc 0.837 | val F1 0.808 | 39s
+[lodo_agrifresh_combo_s42] head ep 02 | train loss 0.1792 | val loss 0.1443 | val acc 0.840 | val F1 0.805 | 40s
+[lodo_agrifresh_combo_s42] head ep 03 | train loss 0.1630 | val loss 0.1404 | val acc 0.840 | val F1 0.817 | 40s
+[lodo_agrifresh_combo_s42] finetune ep 01 | train loss 0.1923 | val loss 0.1397 | val acc 0.866 | val F1 0.844 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 02 | train loss 0.1429 | val loss 0.1139 | val acc 0.881 | val F1 0.862 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 03 | train loss 0.1322 | val loss 0.1037 | val acc 0.887 | val F1 0.866 | 45s
+[lodo_agrifresh_combo_s42] finetune ep 04 | train loss 0.1172 | val loss 0.1014 | val acc 0.900 | val F1 0.886 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 05 | train loss 0.1062 | val loss 0.1007 | val acc 0.891 | val F1 0.875 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 06 | train loss 0.0957 | val loss 0.1032 | val acc 0.894 | val F1 0.882 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 07 | train loss 0.0930 | val loss 0.1116 | val acc 0.891 | val F1 0.879 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 08 | train loss 0.0901 | val loss 0.0927 | val acc 0.914 | val F1 0.904 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 09 | train loss 0.0802 | val loss 0.0877 | val acc 0.907 | val F1 0.889 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 10 | train loss 0.0755 | val loss 0.0868 | val acc 0.912 | val F1 0.901 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 11 | train loss 0.0721 | val loss 0.1079 | val acc 0.911 | val F1 0.900 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 12 | train loss 0.0666 | val loss 0.0999 | val acc 0.912 | val F1 0.901 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 13 | train loss 0.0632 | val loss 0.0814 | val acc 0.928 | val F1 0.914 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 14 | train loss 0.0582 | val loss 0.0865 | val acc 0.921 | val F1 0.909 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 15 | train loss 0.0564 | val loss 0.0881 | val acc 0.918 | val F1 0.906 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 16 | train loss 0.0504 | val loss 0.0984 | val acc 0.914 | val F1 0.900 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 17 | train loss 0.0504 | val loss 0.0967 | val acc 0.921 | val F1 0.910 | 44s
+[lodo_agrifresh_combo_s42] finetune ep 18 | train loss 0.0483 | val loss 0.0955 | val acc 0.914 | val F1 0.900 | 44s
+[lodo_agrifresh_combo_s42] early stopping (no improvement for 5 epochs)
+[lodo_agrifresh_combo_s42] best epoch 16 with val loss 0.0814
+[lodo_agrifresh_combo_s42] left-out accuracy: agri_banana 0.818 | agri_tomato 0.890 | validation of the other sources 0.928 | 15.4 min | total 314 min
+
+=== lodo_banana_bd_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7937, val=1574 ===
+[lodo_banana_bd_base_s43] head ep 01 | train loss 0.2599 | val loss 0.1620 | val acc 0.821 | val F1 0.775 | 41s
+[lodo_banana_bd_base_s43] head ep 02 | train loss 0.1850 | val loss 0.1489 | val acc 0.830 | val F1 0.786 | 41s
+[lodo_banana_bd_base_s43] head ep 03 | train loss 0.1709 | val loss 0.1315 | val acc 0.852 | val F1 0.808 | 42s
+[lodo_banana_bd_base_s43] finetune ep 01 | train loss 0.1671 | val loss 0.1116 | val acc 0.863 | val F1 0.835 | 46s
+[lodo_banana_bd_base_s43] finetune ep 02 | train loss 0.1265 | val loss 0.1206 | val acc 0.865 | val F1 0.840 | 46s
+[lodo_banana_bd_base_s43] finetune ep 03 | train loss 0.1125 | val loss 0.1075 | val acc 0.886 | val F1 0.863 | 46s
+[lodo_banana_bd_base_s43] finetune ep 04 | train loss 0.1049 | val loss 0.0828 | val acc 0.904 | val F1 0.870 | 46s
+[lodo_banana_bd_base_s43] finetune ep 05 | train loss 0.0897 | val loss 0.1140 | val acc 0.879 | val F1 0.861 | 46s
+[lodo_banana_bd_base_s43] finetune ep 06 | train loss 0.0846 | val loss 0.0945 | val acc 0.904 | val F1 0.886 | 46s
+[lodo_banana_bd_base_s43] finetune ep 07 | train loss 0.0737 | val loss 0.0950 | val acc 0.907 | val F1 0.882 | 46s
+[lodo_banana_bd_base_s43] finetune ep 08 | train loss 0.0766 | val loss 0.0938 | val acc 0.911 | val F1 0.895 | 46s
+[lodo_banana_bd_base_s43] finetune ep 09 | train loss 0.0690 | val loss 0.0861 | val acc 0.918 | val F1 0.898 | 46s
+[lodo_banana_bd_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_banana_bd_base_s43] best epoch 7 with val loss 0.0828
+[lodo_banana_bd_base_s43] left-out accuracy: banana_bd 0.765 | validation of the other sources 0.904 | 9.1 min | total 323 min
+
+=== lodo_banana_bd_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7937, val=1574 ===
+[lodo_banana_bd_combo_s43] head ep 01 | train loss 0.2403 | val loss 0.1344 | val acc 0.862 | val F1 0.814 | 41s
+[lodo_banana_bd_combo_s43] head ep 02 | train loss 0.1700 | val loss 0.1325 | val acc 0.850 | val F1 0.805 | 41s
+[lodo_banana_bd_combo_s43] head ep 03 | train loss 0.1598 | val loss 0.1228 | val acc 0.881 | val F1 0.848 | 42s
+[lodo_banana_bd_combo_s43] finetune ep 01 | train loss 0.1727 | val loss 0.1064 | val acc 0.884 | val F1 0.841 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 02 | train loss 0.1373 | val loss 0.1073 | val acc 0.893 | val F1 0.868 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 03 | train loss 0.1126 | val loss 0.0922 | val acc 0.895 | val F1 0.864 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 04 | train loss 0.1084 | val loss 0.0979 | val acc 0.893 | val F1 0.868 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 05 | train loss 0.0969 | val loss 0.0983 | val acc 0.898 | val F1 0.869 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 06 | train loss 0.0947 | val loss 0.0967 | val acc 0.898 | val F1 0.865 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 07 | train loss 0.1057 | val loss 0.0970 | val acc 0.907 | val F1 0.879 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 08 | train loss 0.0861 | val loss 0.0733 | val acc 0.923 | val F1 0.902 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 09 | train loss 0.0783 | val loss 0.0769 | val acc 0.919 | val F1 0.893 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 10 | train loss 0.0701 | val loss 0.0784 | val acc 0.916 | val F1 0.900 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 11 | train loss 0.0642 | val loss 0.0673 | val acc 0.929 | val F1 0.907 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 12 | train loss 0.0637 | val loss 0.0776 | val acc 0.930 | val F1 0.910 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 13 | train loss 0.0598 | val loss 0.0741 | val acc 0.927 | val F1 0.908 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 14 | train loss 0.0530 | val loss 0.0687 | val acc 0.933 | val F1 0.912 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 15 | train loss 0.0541 | val loss 0.0795 | val acc 0.929 | val F1 0.909 | 46s
+[lodo_banana_bd_combo_s43] finetune ep 16 | train loss 0.0528 | val loss 0.0846 | val acc 0.933 | val F1 0.910 | 46s
+[lodo_banana_bd_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_banana_bd_combo_s43] best epoch 14 with val loss 0.0673
+[lodo_banana_bd_combo_s43] left-out accuracy: banana_bd 0.763 | validation of the other sources 0.929 | 14.5 min | total 338 min
+
+=== lodo_banana_id_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7137, val=1373 ===
+[lodo_banana_id_base_s43] head ep 01 | train loss 0.2391 | val loss 0.1187 | val acc 0.883 | val F1 0.841 | 38s
+[lodo_banana_id_base_s43] head ep 02 | train loss 0.1569 | val loss 0.1055 | val acc 0.900 | val F1 0.870 | 38s
+[lodo_banana_id_base_s43] head ep 03 | train loss 0.1432 | val loss 0.0953 | val acc 0.899 | val F1 0.861 | 38s
+[lodo_banana_id_base_s43] finetune ep 01 | train loss 0.1414 | val loss 0.0711 | val acc 0.919 | val F1 0.889 | 42s
+[lodo_banana_id_base_s43] finetune ep 02 | train loss 0.1007 | val loss 0.0614 | val acc 0.937 | val F1 0.916 | 42s
+[lodo_banana_id_base_s43] finetune ep 03 | train loss 0.0895 | val loss 0.0516 | val acc 0.950 | val F1 0.933 | 42s
+[lodo_banana_id_base_s43] finetune ep 04 | train loss 0.0804 | val loss 0.0822 | val acc 0.928 | val F1 0.899 | 42s
+[lodo_banana_id_base_s43] finetune ep 05 | train loss 0.0766 | val loss 0.0531 | val acc 0.944 | val F1 0.928 | 42s
+[lodo_banana_id_base_s43] finetune ep 06 | train loss 0.0678 | val loss 0.0646 | val acc 0.928 | val F1 0.912 | 42s
+[lodo_banana_id_base_s43] finetune ep 07 | train loss 0.0596 | val loss 0.0700 | val acc 0.934 | val F1 0.912 | 42s
+[lodo_banana_id_base_s43] finetune ep 08 | train loss 0.0569 | val loss 0.0651 | val acc 0.934 | val F1 0.923 | 42s
+[lodo_banana_id_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_banana_id_base_s43] best epoch 6 with val loss 0.0516
+[lodo_banana_id_base_s43] left-out accuracy: banana_id 0.595 | validation of the other sources 0.950 | 7.7 min | total 345 min
+
+=== lodo_banana_id_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7137, val=1373 ===
+[lodo_banana_id_combo_s43] head ep 01 | train loss 0.2204 | val loss 0.1044 | val acc 0.905 | val F1 0.876 | 38s
+[lodo_banana_id_combo_s43] head ep 02 | train loss 0.1446 | val loss 0.0872 | val acc 0.914 | val F1 0.875 | 38s
+[lodo_banana_id_combo_s43] head ep 03 | train loss 0.1321 | val loss 0.0754 | val acc 0.938 | val F1 0.910 | 38s
+[lodo_banana_id_combo_s43] finetune ep 01 | train loss 0.1515 | val loss 0.0836 | val acc 0.905 | val F1 0.895 | 42s
+[lodo_banana_id_combo_s43] finetune ep 02 | train loss 0.1140 | val loss 0.0610 | val acc 0.932 | val F1 0.916 | 42s
+[lodo_banana_id_combo_s43] finetune ep 03 | train loss 0.0926 | val loss 0.0666 | val acc 0.924 | val F1 0.906 | 42s
+[lodo_banana_id_combo_s43] finetune ep 04 | train loss 0.0799 | val loss 0.0505 | val acc 0.948 | val F1 0.932 | 42s
+[lodo_banana_id_combo_s43] finetune ep 05 | train loss 0.0773 | val loss 0.0491 | val acc 0.950 | val F1 0.934 | 42s
+[lodo_banana_id_combo_s43] finetune ep 06 | train loss 0.0715 | val loss 0.0523 | val acc 0.948 | val F1 0.937 | 42s
+[lodo_banana_id_combo_s43] finetune ep 07 | train loss 0.0661 | val loss 0.0465 | val acc 0.951 | val F1 0.935 | 42s
+[lodo_banana_id_combo_s43] finetune ep 08 | train loss 0.0633 | val loss 0.0500 | val acc 0.953 | val F1 0.937 | 42s
+[lodo_banana_id_combo_s43] finetune ep 09 | train loss 0.0604 | val loss 0.0542 | val acc 0.957 | val F1 0.944 | 42s
+[lodo_banana_id_combo_s43] finetune ep 10 | train loss 0.0565 | val loss 0.0498 | val acc 0.954 | val F1 0.939 | 42s
+[lodo_banana_id_combo_s43] finetune ep 11 | train loss 0.0487 | val loss 0.0691 | val acc 0.928 | val F1 0.915 | 42s
+[lodo_banana_id_combo_s43] finetune ep 12 | train loss 0.0481 | val loss 0.0617 | val acc 0.945 | val F1 0.926 | 42s
+[lodo_banana_id_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_banana_id_combo_s43] best epoch 10 with val loss 0.0465
+[lodo_banana_id_combo_s43] left-out accuracy: banana_id 0.594 | validation of the other sources 0.951 | 10.5 min | total 356 min
+
+=== lodo_tomato_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7372, val=1504 ===
+[lodo_tomato_base_s43] head ep 01 | train loss 0.2437 | val loss 0.1540 | val acc 0.815 | val F1 0.784 | 39s
+[lodo_tomato_base_s43] head ep 02 | train loss 0.1704 | val loss 0.1299 | val acc 0.845 | val F1 0.806 | 39s
+[lodo_tomato_base_s43] head ep 03 | train loss 0.1552 | val loss 0.1236 | val acc 0.861 | val F1 0.831 | 39s
+[lodo_tomato_base_s43] finetune ep 01 | train loss 0.1522 | val loss 0.1035 | val acc 0.888 | val F1 0.862 | 43s
+[lodo_tomato_base_s43] finetune ep 02 | train loss 0.1096 | val loss 0.1016 | val acc 0.889 | val F1 0.869 | 43s
+[lodo_tomato_base_s43] finetune ep 03 | train loss 0.1067 | val loss 0.0994 | val acc 0.888 | val F1 0.853 | 43s
+[lodo_tomato_base_s43] finetune ep 04 | train loss 0.0904 | val loss 0.1184 | val acc 0.900 | val F1 0.882 | 43s
+[lodo_tomato_base_s43] finetune ep 05 | train loss 0.0819 | val loss 0.0894 | val acc 0.910 | val F1 0.891 | 44s
+[lodo_tomato_base_s43] finetune ep 06 | train loss 0.0732 | val loss 0.0853 | val acc 0.909 | val F1 0.887 | 43s
+[lodo_tomato_base_s43] finetune ep 07 | train loss 0.0658 | val loss 0.0710 | val acc 0.924 | val F1 0.909 | 43s
+[lodo_tomato_base_s43] finetune ep 08 | train loss 0.0653 | val loss 0.0674 | val acc 0.926 | val F1 0.907 | 43s
+[lodo_tomato_base_s43] finetune ep 09 | train loss 0.0577 | val loss 0.0922 | val acc 0.920 | val F1 0.902 | 43s
+[lodo_tomato_base_s43] finetune ep 10 | train loss 0.0510 | val loss 0.0681 | val acc 0.930 | val F1 0.914 | 43s
+[lodo_tomato_base_s43] finetune ep 11 | train loss 0.0497 | val loss 0.0736 | val acc 0.928 | val F1 0.911 | 43s
+[lodo_tomato_base_s43] finetune ep 12 | train loss 0.0434 | val loss 0.0721 | val acc 0.932 | val F1 0.916 | 43s
+[lodo_tomato_base_s43] finetune ep 13 | train loss 0.0380 | val loss 0.0785 | val acc 0.927 | val F1 0.913 | 43s
+[lodo_tomato_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_tomato_base_s43] best epoch 11 with val loss 0.0674
+[lodo_tomato_base_s43] left-out accuracy: tomato 0.531 | validation of the other sources 0.926 | 11.4 min | total 367 min
+
+=== lodo_tomato_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7372, val=1504 ===
+[lodo_tomato_combo_s43] head ep 01 | train loss 0.2276 | val loss 0.1353 | val acc 0.856 | val F1 0.824 | 39s
+[lodo_tomato_combo_s43] head ep 02 | train loss 0.1555 | val loss 0.1193 | val acc 0.858 | val F1 0.828 | 39s
+[lodo_tomato_combo_s43] head ep 03 | train loss 0.1436 | val loss 0.1149 | val acc 0.872 | val F1 0.837 | 39s
+[lodo_tomato_combo_s43] finetune ep 01 | train loss 0.1671 | val loss 0.1026 | val acc 0.880 | val F1 0.852 | 43s
+[lodo_tomato_combo_s43] finetune ep 02 | train loss 0.1273 | val loss 0.1036 | val acc 0.890 | val F1 0.856 | 43s
+[lodo_tomato_combo_s43] finetune ep 03 | train loss 0.1025 | val loss 0.0988 | val acc 0.890 | val F1 0.870 | 43s
+[lodo_tomato_combo_s43] finetune ep 04 | train loss 0.0991 | val loss 0.0948 | val acc 0.882 | val F1 0.865 | 43s
+[lodo_tomato_combo_s43] finetune ep 05 | train loss 0.0882 | val loss 0.0895 | val acc 0.898 | val F1 0.881 | 43s
+[lodo_tomato_combo_s43] finetune ep 06 | train loss 0.0775 | val loss 0.0902 | val acc 0.911 | val F1 0.893 | 43s
+[lodo_tomato_combo_s43] finetune ep 07 | train loss 0.0724 | val loss 0.0790 | val acc 0.918 | val F1 0.902 | 43s
+[lodo_tomato_combo_s43] finetune ep 08 | train loss 0.0641 | val loss 0.0868 | val acc 0.904 | val F1 0.883 | 43s
+[lodo_tomato_combo_s43] finetune ep 09 | train loss 0.0652 | val loss 0.0738 | val acc 0.921 | val F1 0.906 | 43s
+[lodo_tomato_combo_s43] finetune ep 10 | train loss 0.0620 | val loss 0.0847 | val acc 0.919 | val F1 0.904 | 43s
+[lodo_tomato_combo_s43] finetune ep 11 | train loss 0.0553 | val loss 0.0645 | val acc 0.933 | val F1 0.919 | 43s
+[lodo_tomato_combo_s43] finetune ep 12 | train loss 0.0510 | val loss 0.0834 | val acc 0.924 | val F1 0.905 | 43s
+[lodo_tomato_combo_s43] finetune ep 13 | train loss 0.0483 | val loss 0.0697 | val acc 0.930 | val F1 0.910 | 43s
+[lodo_tomato_combo_s43] finetune ep 14 | train loss 0.0402 | val loss 0.0781 | val acc 0.929 | val F1 0.915 | 43s
+[lodo_tomato_combo_s43] finetune ep 15 | train loss 0.0404 | val loss 0.0789 | val acc 0.929 | val F1 0.912 | 43s
+[lodo_tomato_combo_s43] finetune ep 16 | train loss 0.0383 | val loss 0.0767 | val acc 0.934 | val F1 0.918 | 43s
+[lodo_tomato_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_tomato_combo_s43] best epoch 14 with val loss 0.0645
+[lodo_tomato_combo_s43] left-out accuracy: tomato 0.517 | validation of the other sources 0.933 | 13.6 min | total 381 min
+
+=== lodo_laboro_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6848, val=1447 ===
+[lodo_laboro_base_s43] head ep 01 | train loss 0.2641 | val loss 0.1597 | val acc 0.815 | val F1 0.756 | 35s
+[lodo_laboro_base_s43] head ep 02 | train loss 0.1849 | val loss 0.1442 | val acc 0.835 | val F1 0.774 | 36s
+[lodo_laboro_base_s43] head ep 03 | train loss 0.1626 | val loss 0.1281 | val acc 0.851 | val F1 0.797 | 36s
+[lodo_laboro_base_s43] finetune ep 01 | train loss 0.1771 | val loss 0.1123 | val acc 0.884 | val F1 0.823 | 40s
+[lodo_laboro_base_s43] finetune ep 02 | train loss 0.1273 | val loss 0.1004 | val acc 0.880 | val F1 0.827 | 40s
+[lodo_laboro_base_s43] finetune ep 03 | train loss 0.1117 | val loss 0.0886 | val acc 0.902 | val F1 0.851 | 40s
+[lodo_laboro_base_s43] finetune ep 04 | train loss 0.1051 | val loss 0.0782 | val acc 0.918 | val F1 0.878 | 40s
+[lodo_laboro_base_s43] finetune ep 05 | train loss 0.0941 | val loss 0.0896 | val acc 0.896 | val F1 0.866 | 40s
+[lodo_laboro_base_s43] finetune ep 06 | train loss 0.0856 | val loss 0.0655 | val acc 0.929 | val F1 0.907 | 40s
+[lodo_laboro_base_s43] finetune ep 07 | train loss 0.0789 | val loss 0.0787 | val acc 0.930 | val F1 0.916 | 40s
+[lodo_laboro_base_s43] finetune ep 08 | train loss 0.0746 | val loss 0.0713 | val acc 0.930 | val F1 0.909 | 40s
+[lodo_laboro_base_s43] finetune ep 09 | train loss 0.0662 | val loss 0.0675 | val acc 0.925 | val F1 0.903 | 40s
+[lodo_laboro_base_s43] finetune ep 10 | train loss 0.0647 | val loss 0.0760 | val acc 0.925 | val F1 0.896 | 40s
+[lodo_laboro_base_s43] finetune ep 11 | train loss 0.0544 | val loss 0.0761 | val acc 0.930 | val F1 0.910 | 40s
+[lodo_laboro_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_laboro_base_s43] best epoch 9 with val loss 0.0655
+[lodo_laboro_base_s43] left-out accuracy: laboro 0.599 | validation of the other sources 0.929 | 9.3 min | total 390 min
+
+=== lodo_laboro_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6848, val=1447 ===
+[lodo_laboro_combo_s43] head ep 01 | train loss 0.2487 | val loss 0.1357 | val acc 0.841 | val F1 0.776 | 36s
+[lodo_laboro_combo_s43] head ep 02 | train loss 0.1677 | val loss 0.1187 | val acc 0.878 | val F1 0.829 | 36s
+[lodo_laboro_combo_s43] head ep 03 | train loss 0.1509 | val loss 0.1144 | val acc 0.885 | val F1 0.828 | 36s
+[lodo_laboro_combo_s43] finetune ep 01 | train loss 0.1807 | val loss 0.1386 | val acc 0.873 | val F1 0.827 | 40s
+[lodo_laboro_combo_s43] finetune ep 02 | train loss 0.1347 | val loss 0.1188 | val acc 0.891 | val F1 0.844 | 40s
+[lodo_laboro_combo_s43] finetune ep 03 | train loss 0.1192 | val loss 0.0843 | val acc 0.904 | val F1 0.855 | 40s
+[lodo_laboro_combo_s43] finetune ep 04 | train loss 0.1078 | val loss 0.0815 | val acc 0.914 | val F1 0.888 | 40s
+[lodo_laboro_combo_s43] finetune ep 05 | train loss 0.0989 | val loss 0.0930 | val acc 0.900 | val F1 0.875 | 40s
+[lodo_laboro_combo_s43] finetune ep 06 | train loss 0.0897 | val loss 0.0828 | val acc 0.921 | val F1 0.894 | 40s
+[lodo_laboro_combo_s43] finetune ep 07 | train loss 0.0837 | val loss 0.0873 | val acc 0.905 | val F1 0.866 | 40s
+[lodo_laboro_combo_s43] finetune ep 08 | train loss 0.0825 | val loss 0.0712 | val acc 0.931 | val F1 0.909 | 40s
+[lodo_laboro_combo_s43] finetune ep 09 | train loss 0.0704 | val loss 0.0658 | val acc 0.934 | val F1 0.914 | 40s
+[lodo_laboro_combo_s43] finetune ep 10 | train loss 0.0708 | val loss 0.0774 | val acc 0.930 | val F1 0.904 | 40s
+[lodo_laboro_combo_s43] finetune ep 11 | train loss 0.0679 | val loss 0.0586 | val acc 0.938 | val F1 0.915 | 40s
+[lodo_laboro_combo_s43] finetune ep 12 | train loss 0.0593 | val loss 0.0704 | val acc 0.936 | val F1 0.914 | 40s
+[lodo_laboro_combo_s43] finetune ep 13 | train loss 0.0593 | val loss 0.0669 | val acc 0.943 | val F1 0.922 | 40s
+[lodo_laboro_combo_s43] finetune ep 14 | train loss 0.0537 | val loss 0.0668 | val acc 0.943 | val F1 0.921 | 40s
+[lodo_laboro_combo_s43] finetune ep 15 | train loss 0.0515 | val loss 0.0689 | val acc 0.938 | val F1 0.919 | 40s
+[lodo_laboro_combo_s43] finetune ep 16 | train loss 0.0489 | val loss 0.0794 | val acc 0.936 | val F1 0.914 | 40s
+[lodo_laboro_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_laboro_combo_s43] best epoch 14 with val loss 0.0586
+[lodo_laboro_combo_s43] left-out accuracy: laboro 0.630 | validation of the other sources 0.938 | 12.7 min | total 403 min
+
+=== lodo_tomato_bd_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6957, val=1238 ===
+[lodo_tomato_bd_base_s43] head ep 01 | train loss 0.2858 | val loss 0.1920 | val acc 0.780 | val F1 0.752 | 37s
+[lodo_tomato_bd_base_s43] head ep 02 | train loss 0.2056 | val loss 0.1827 | val acc 0.797 | val F1 0.768 | 36s
+[lodo_tomato_bd_base_s43] head ep 03 | train loss 0.1864 | val loss 0.1614 | val acc 0.812 | val F1 0.781 | 36s
+[lodo_tomato_bd_base_s43] finetune ep 01 | train loss 0.1890 | val loss 0.1372 | val acc 0.844 | val F1 0.830 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 02 | train loss 0.1390 | val loss 0.1249 | val acc 0.851 | val F1 0.834 | 41s
+[lodo_tomato_bd_base_s43] finetune ep 03 | train loss 0.1285 | val loss 0.1121 | val acc 0.878 | val F1 0.865 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 04 | train loss 0.1208 | val loss 0.1366 | val acc 0.855 | val F1 0.851 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 05 | train loss 0.1070 | val loss 0.0979 | val acc 0.897 | val F1 0.883 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 06 | train loss 0.1001 | val loss 0.1005 | val acc 0.899 | val F1 0.883 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 07 | train loss 0.0897 | val loss 0.0947 | val acc 0.892 | val F1 0.884 | 41s
+[lodo_tomato_bd_base_s43] finetune ep 08 | train loss 0.0854 | val loss 0.1190 | val acc 0.885 | val F1 0.871 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 09 | train loss 0.0801 | val loss 0.0890 | val acc 0.900 | val F1 0.890 | 41s
+[lodo_tomato_bd_base_s43] finetune ep 10 | train loss 0.0703 | val loss 0.0884 | val acc 0.903 | val F1 0.896 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 11 | train loss 0.0699 | val loss 0.0834 | val acc 0.919 | val F1 0.908 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 12 | train loss 0.0610 | val loss 0.0909 | val acc 0.904 | val F1 0.892 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 13 | train loss 0.0576 | val loss 0.0848 | val acc 0.910 | val F1 0.900 | 41s
+[lodo_tomato_bd_base_s43] finetune ep 14 | train loss 0.0518 | val loss 0.0981 | val acc 0.918 | val F1 0.907 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 15 | train loss 0.0437 | val loss 0.0859 | val acc 0.919 | val F1 0.912 | 40s
+[lodo_tomato_bd_base_s43] finetune ep 16 | train loss 0.0407 | val loss 0.0935 | val acc 0.921 | val F1 0.913 | 40s
+[lodo_tomato_bd_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_tomato_bd_base_s43] best epoch 14 with val loss 0.0834
+[lodo_tomato_bd_base_s43] left-out accuracy: tomato_bd 0.745 | validation of the other sources 0.919 | 12.8 min | total 416 min
+
+=== lodo_tomato_bd_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=6957, val=1238 ===
+[lodo_tomato_bd_combo_s43] head ep 01 | train loss 0.2682 | val loss 0.1783 | val acc 0.803 | val F1 0.784 | 36s
+[lodo_tomato_bd_combo_s43] head ep 02 | train loss 0.1932 | val loss 0.1735 | val acc 0.811 | val F1 0.788 | 36s
+[lodo_tomato_bd_combo_s43] head ep 03 | train loss 0.1782 | val loss 0.1577 | val acc 0.830 | val F1 0.808 | 36s
+[lodo_tomato_bd_combo_s43] finetune ep 01 | train loss 0.2018 | val loss 0.1376 | val acc 0.842 | val F1 0.826 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 02 | train loss 0.1533 | val loss 0.1200 | val acc 0.864 | val F1 0.847 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 03 | train loss 0.1399 | val loss 0.1222 | val acc 0.855 | val F1 0.844 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 04 | train loss 0.1235 | val loss 0.1189 | val acc 0.872 | val F1 0.854 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 05 | train loss 0.1142 | val loss 0.1025 | val acc 0.887 | val F1 0.875 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 06 | train loss 0.1034 | val loss 0.1287 | val acc 0.878 | val F1 0.864 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 07 | train loss 0.0952 | val loss 0.1039 | val acc 0.887 | val F1 0.872 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 08 | train loss 0.0890 | val loss 0.0902 | val acc 0.906 | val F1 0.895 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 09 | train loss 0.0841 | val loss 0.1052 | val acc 0.908 | val F1 0.900 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 10 | train loss 0.0811 | val loss 0.1003 | val acc 0.901 | val F1 0.893 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 11 | train loss 0.0743 | val loss 0.0937 | val acc 0.896 | val F1 0.885 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 12 | train loss 0.0738 | val loss 0.1016 | val acc 0.904 | val F1 0.889 | 40s
+[lodo_tomato_bd_combo_s43] finetune ep 13 | train loss 0.0645 | val loss 0.1070 | val acc 0.911 | val F1 0.898 | 40s
+[lodo_tomato_bd_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_tomato_bd_combo_s43] best epoch 11 with val loss 0.0902
+[lodo_tomato_bd_combo_s43] left-out accuracy: tomato_bd 0.873 | validation of the other sources 0.906 | 10.7 min | total 426 min
+
+=== lodo_banana_annot_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7910, val=1587 ===
+[lodo_banana_annot_base_s43] head ep 01 | train loss 0.2561 | val loss 0.1724 | val acc 0.803 | val F1 0.766 | 41s
+[lodo_banana_annot_base_s43] head ep 02 | train loss 0.1832 | val loss 0.1419 | val acc 0.841 | val F1 0.803 | 41s
+[lodo_banana_annot_base_s43] head ep 03 | train loss 0.1737 | val loss 0.1381 | val acc 0.841 | val F1 0.813 | 41s
+[lodo_banana_annot_base_s43] finetune ep 01 | train loss 0.1726 | val loss 0.1158 | val acc 0.863 | val F1 0.832 | 46s
+[lodo_banana_annot_base_s43] finetune ep 02 | train loss 0.1302 | val loss 0.0973 | val acc 0.889 | val F1 0.865 | 46s
+[lodo_banana_annot_base_s43] finetune ep 03 | train loss 0.1157 | val loss 0.0937 | val acc 0.892 | val F1 0.870 | 46s
+[lodo_banana_annot_base_s43] finetune ep 04 | train loss 0.1027 | val loss 0.0964 | val acc 0.912 | val F1 0.895 | 46s
+[lodo_banana_annot_base_s43] finetune ep 05 | train loss 0.0920 | val loss 0.0825 | val acc 0.915 | val F1 0.902 | 46s
+[lodo_banana_annot_base_s43] finetune ep 06 | train loss 0.0868 | val loss 0.0935 | val acc 0.891 | val F1 0.877 | 46s
+[lodo_banana_annot_base_s43] finetune ep 07 | train loss 0.0838 | val loss 0.0825 | val acc 0.913 | val F1 0.896 | 46s
+[lodo_banana_annot_base_s43] finetune ep 08 | train loss 0.0765 | val loss 0.0828 | val acc 0.912 | val F1 0.899 | 46s
+[lodo_banana_annot_base_s43] finetune ep 09 | train loss 0.0701 | val loss 0.0787 | val acc 0.918 | val F1 0.902 | 46s
+[lodo_banana_annot_base_s43] finetune ep 10 | train loss 0.0663 | val loss 0.0834 | val acc 0.922 | val F1 0.908 | 46s
+[lodo_banana_annot_base_s43] finetune ep 11 | train loss 0.0602 | val loss 0.0825 | val acc 0.923 | val F1 0.911 | 46s
+[lodo_banana_annot_base_s43] finetune ep 12 | train loss 0.0559 | val loss 0.0779 | val acc 0.922 | val F1 0.912 | 46s
+[lodo_banana_annot_base_s43] finetune ep 13 | train loss 0.0489 | val loss 0.0955 | val acc 0.917 | val F1 0.907 | 46s
+[lodo_banana_annot_base_s43] finetune ep 14 | train loss 0.0443 | val loss 0.0869 | val acc 0.926 | val F1 0.909 | 46s
+[lodo_banana_annot_base_s43] finetune ep 15 | train loss 0.0407 | val loss 0.0957 | val acc 0.920 | val F1 0.906 | 46s
+[lodo_banana_annot_base_s43] finetune ep 16 | train loss 0.0379 | val loss 0.0929 | val acc 0.929 | val F1 0.917 | 46s
+[lodo_banana_annot_base_s43] finetune ep 17 | train loss 0.0329 | val loss 0.1009 | val acc 0.923 | val F1 0.909 | 46s
+[lodo_banana_annot_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_banana_annot_base_s43] best epoch 15 with val loss 0.0779
+[lodo_banana_annot_base_s43] left-out accuracy: banana_annot 0.727 | validation of the other sources 0.922 | 15.2 min | total 442 min
+
+=== lodo_banana_annot_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7910, val=1587 ===
+[lodo_banana_annot_combo_s43] head ep 01 | train loss 0.2464 | val loss 0.1421 | val acc 0.842 | val F1 0.809 | 41s
+[lodo_banana_annot_combo_s43] head ep 02 | train loss 0.1739 | val loss 0.1305 | val acc 0.862 | val F1 0.828 | 42s
+[lodo_banana_annot_combo_s43] head ep 03 | train loss 0.1658 | val loss 0.1176 | val acc 0.871 | val F1 0.834 | 42s
+[lodo_banana_annot_combo_s43] finetune ep 01 | train loss 0.1850 | val loss 0.1116 | val acc 0.878 | val F1 0.844 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 02 | train loss 0.1388 | val loss 0.1210 | val acc 0.876 | val F1 0.848 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 03 | train loss 0.1226 | val loss 0.1080 | val acc 0.890 | val F1 0.863 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 04 | train loss 0.1139 | val loss 0.0911 | val acc 0.900 | val F1 0.882 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 05 | train loss 0.1011 | val loss 0.0875 | val acc 0.904 | val F1 0.884 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 06 | train loss 0.0908 | val loss 0.1203 | val acc 0.885 | val F1 0.866 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 07 | train loss 0.0870 | val loss 0.0813 | val acc 0.919 | val F1 0.901 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 08 | train loss 0.0824 | val loss 0.1136 | val acc 0.900 | val F1 0.887 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 09 | train loss 0.0787 | val loss 0.0869 | val acc 0.919 | val F1 0.907 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 10 | train loss 0.0708 | val loss 0.0940 | val acc 0.917 | val F1 0.904 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 11 | train loss 0.0677 | val loss 0.1013 | val acc 0.909 | val F1 0.888 | 46s
+[lodo_banana_annot_combo_s43] finetune ep 12 | train loss 0.0640 | val loss 0.0906 | val acc 0.920 | val F1 0.903 | 46s
+[lodo_banana_annot_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_banana_annot_combo_s43] best epoch 10 with val loss 0.0813
+[lodo_banana_annot_combo_s43] left-out accuracy: banana_annot 0.879 | validation of the other sources 0.919 | 11.4 min | total 453 min
+
+=== lodo_agrifresh_base_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7631, val=1414 ===
+[lodo_agrifresh_base_s43] head ep 01 | train loss 0.2703 | val loss 0.1703 | val acc 0.815 | val F1 0.779 | 40s
+[lodo_agrifresh_base_s43] head ep 02 | train loss 0.1962 | val loss 0.1666 | val acc 0.813 | val F1 0.775 | 40s
+[lodo_agrifresh_base_s43] head ep 03 | train loss 0.1802 | val loss 0.1599 | val acc 0.825 | val F1 0.802 | 40s
+[lodo_agrifresh_base_s43] finetune ep 01 | train loss 0.1847 | val loss 0.1153 | val acc 0.864 | val F1 0.837 | 44s
+[lodo_agrifresh_base_s43] finetune ep 02 | train loss 0.1425 | val loss 0.1377 | val acc 0.851 | val F1 0.832 | 44s
+[lodo_agrifresh_base_s43] finetune ep 03 | train loss 0.1162 | val loss 0.1038 | val acc 0.872 | val F1 0.852 | 44s
+[lodo_agrifresh_base_s43] finetune ep 04 | train loss 0.1143 | val loss 0.0981 | val acc 0.890 | val F1 0.880 | 43s
+[lodo_agrifresh_base_s43] finetune ep 05 | train loss 0.0988 | val loss 0.1090 | val acc 0.893 | val F1 0.880 | 44s
+[lodo_agrifresh_base_s43] finetune ep 06 | train loss 0.0899 | val loss 0.1210 | val acc 0.883 | val F1 0.873 | 44s
+[lodo_agrifresh_base_s43] finetune ep 07 | train loss 0.0857 | val loss 0.1096 | val acc 0.883 | val F1 0.871 | 44s
+[lodo_agrifresh_base_s43] finetune ep 08 | train loss 0.0824 | val loss 0.0878 | val acc 0.902 | val F1 0.893 | 44s
+[lodo_agrifresh_base_s43] finetune ep 09 | train loss 0.0762 | val loss 0.1210 | val acc 0.890 | val F1 0.881 | 44s
+[lodo_agrifresh_base_s43] finetune ep 10 | train loss 0.0668 | val loss 0.0986 | val acc 0.909 | val F1 0.895 | 44s
+[lodo_agrifresh_base_s43] finetune ep 11 | train loss 0.0622 | val loss 0.0913 | val acc 0.908 | val F1 0.897 | 44s
+[lodo_agrifresh_base_s43] finetune ep 12 | train loss 0.0580 | val loss 0.0974 | val acc 0.910 | val F1 0.900 | 44s
+[lodo_agrifresh_base_s43] finetune ep 13 | train loss 0.0497 | val loss 0.1080 | val acc 0.910 | val F1 0.902 | 44s
+[lodo_agrifresh_base_s43] early stopping (no improvement for 5 epochs)
+[lodo_agrifresh_base_s43] best epoch 11 with val loss 0.0878
+[lodo_agrifresh_base_s43] left-out accuracy: agri_banana 0.775 | agri_tomato 0.889 | validation of the other sources 0.902 | 11.7 min | total 465 min
+
+=== lodo_agrifresh_combo_s43: convnext_tiny_22k, head=ordinal, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=7631, val=1414 ===
+[lodo_agrifresh_combo_s43] head ep 01 | train loss 0.2501 | val loss 0.1615 | val acc 0.835 | val F1 0.807 | 40s
+[lodo_agrifresh_combo_s43] head ep 02 | train loss 0.1848 | val loss 0.1504 | val acc 0.833 | val F1 0.803 | 40s
+[lodo_agrifresh_combo_s43] head ep 03 | train loss 0.1661 | val loss 0.1389 | val acc 0.850 | val F1 0.829 | 40s
+[lodo_agrifresh_combo_s43] finetune ep 01 | train loss 0.1892 | val loss 0.1158 | val acc 0.858 | val F1 0.835 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 02 | train loss 0.1430 | val loss 0.1124 | val acc 0.880 | val F1 0.866 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 03 | train loss 0.1204 | val loss 0.1062 | val acc 0.876 | val F1 0.862 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 04 | train loss 0.1118 | val loss 0.1032 | val acc 0.891 | val F1 0.867 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 05 | train loss 0.1053 | val loss 0.1085 | val acc 0.892 | val F1 0.873 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 06 | train loss 0.0948 | val loss 0.1273 | val acc 0.886 | val F1 0.863 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 07 | train loss 0.0909 | val loss 0.0940 | val acc 0.906 | val F1 0.894 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 08 | train loss 0.0815 | val loss 0.0981 | val acc 0.902 | val F1 0.889 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 09 | train loss 0.0779 | val loss 0.0995 | val acc 0.904 | val F1 0.890 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 10 | train loss 0.0755 | val loss 0.0925 | val acc 0.904 | val F1 0.892 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 11 | train loss 0.0673 | val loss 0.0880 | val acc 0.915 | val F1 0.901 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 12 | train loss 0.0662 | val loss 0.0843 | val acc 0.921 | val F1 0.910 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 13 | train loss 0.0610 | val loss 0.0925 | val acc 0.919 | val F1 0.906 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 14 | train loss 0.0588 | val loss 0.0935 | val acc 0.906 | val F1 0.895 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 15 | train loss 0.0545 | val loss 0.0937 | val acc 0.925 | val F1 0.910 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 16 | train loss 0.0533 | val loss 0.0863 | val acc 0.918 | val F1 0.909 | 44s
+[lodo_agrifresh_combo_s43] finetune ep 17 | train loss 0.0505 | val loss 0.0953 | val acc 0.919 | val F1 0.906 | 44s
+[lodo_agrifresh_combo_s43] early stopping (no improvement for 5 epochs)
+[lodo_agrifresh_combo_s43] best epoch 15 with val loss 0.0843
+[lodo_agrifresh_combo_s43] left-out accuracy: agri_banana 0.815 | agri_tomato 0.947 | validation of the other sources 0.921 | 14.7 min | total 480 min
+
+leave one source out, mean accuracy per left-out dataset (seeds both configurations finished):
+              base  combo
+dataset                  
+agri_banana   78.1   81.7
+agri_tomato   89.9   91.8
+banana_annot  74.5   87.0
+banana_bd     74.6   74.6
+banana_id     58.9   60.2
+laboro        58.8   60.8
+tomato        52.1   50.6
+tomato_bd     75.2   89.3
+
+RULE: mean accuracy on left-out sources: unchanged 70.2 %, combined 74.5 % (8 datasets, 16 pairs) -> PRIMARY CONFIGURATION: Combined configuration (ImageNet-22k weights, backbone learning rate 1e-4)
+
+=== final_combo_softmax_s42: convnext_tiny_22k, head=softmax, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_combo_softmax_s42] head ep 01 | train loss 0.5773 | val loss 0.3607 | val acc 0.861 | val F1 0.832 | 45s
+[final_combo_softmax_s42] head ep 02 | train loss 0.4400 | val loss 0.3523 | val acc 0.853 | val F1 0.823 | 44s
+[final_combo_softmax_s42] head ep 03 | train loss 0.4088 | val loss 0.3150 | val acc 0.871 | val F1 0.830 | 44s
+[final_combo_softmax_s42] finetune ep 01 | train loss 0.4758 | val loss 0.3147 | val acc 0.871 | val F1 0.845 | 49s
+[final_combo_softmax_s42] finetune ep 02 | train loss 0.3486 | val loss 0.2808 | val acc 0.891 | val F1 0.871 | 49s
+[final_combo_softmax_s42] finetune ep 03 | train loss 0.3049 | val loss 0.2492 | val acc 0.897 | val F1 0.875 | 49s
+[final_combo_softmax_s42] finetune ep 04 | train loss 0.2807 | val loss 0.2372 | val acc 0.899 | val F1 0.880 | 49s
+[final_combo_softmax_s42] finetune ep 05 | train loss 0.2585 | val loss 0.2312 | val acc 0.915 | val F1 0.900 | 49s
+[final_combo_softmax_s42] finetune ep 06 | train loss 0.2318 | val loss 0.2236 | val acc 0.919 | val F1 0.902 | 49s
+[final_combo_softmax_s42] finetune ep 07 | train loss 0.2235 | val loss 0.2573 | val acc 0.914 | val F1 0.899 | 50s
+[final_combo_softmax_s42] finetune ep 08 | train loss 0.1975 | val loss 0.2310 | val acc 0.909 | val F1 0.892 | 49s
+[final_combo_softmax_s42] finetune ep 09 | train loss 0.1910 | val loss 0.2415 | val acc 0.913 | val F1 0.895 | 49s
+[final_combo_softmax_s42] finetune ep 10 | train loss 0.1735 | val loss 0.2390 | val acc 0.923 | val F1 0.909 | 49s
+[final_combo_softmax_s42] finetune ep 11 | train loss 0.1577 | val loss 0.2352 | val acc 0.922 | val F1 0.901 | 49s
+[final_combo_softmax_s42] early stopping (no improvement for 5 epochs)
+[final_combo_softmax_s42] best epoch 9 with val loss 0.2236
+[final_combo_softmax_s42] validation accuracy 0.919 | test photos graded and stored (numbers in cell 21) | 14.1 min | total 494 min
+
+=== final_combo_softmax_s43: convnext_tiny_22k, head=softmax, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_combo_softmax_s43] head ep 01 | train loss 0.5911 | val loss 0.4052 | val acc 0.832 | val F1 0.799 | 44s
+[final_combo_softmax_s43] head ep 02 | train loss 0.4532 | val loss 0.3315 | val acc 0.862 | val F1 0.833 | 45s
+[final_combo_softmax_s43] head ep 03 | train loss 0.4003 | val loss 0.3066 | val acc 0.883 | val F1 0.851 | 44s
+[final_combo_softmax_s43] finetune ep 01 | train loss 0.4759 | val loss 0.2987 | val acc 0.864 | val F1 0.835 | 49s
+[final_combo_softmax_s43] finetune ep 02 | train loss 0.3535 | val loss 0.2928 | val acc 0.880 | val F1 0.853 | 49s
+[final_combo_softmax_s43] finetune ep 03 | train loss 0.3197 | val loss 0.3155 | val acc 0.886 | val F1 0.870 | 49s
+[final_combo_softmax_s43] finetune ep 04 | train loss 0.2845 | val loss 0.2558 | val acc 0.900 | val F1 0.881 | 49s
+[final_combo_softmax_s43] finetune ep 05 | train loss 0.2593 | val loss 0.2321 | val acc 0.911 | val F1 0.893 | 49s
+[final_combo_softmax_s43] finetune ep 06 | train loss 0.2336 | val loss 0.2433 | val acc 0.903 | val F1 0.886 | 49s
+[final_combo_softmax_s43] finetune ep 07 | train loss 0.2171 | val loss 0.2256 | val acc 0.922 | val F1 0.899 | 49s
+[final_combo_softmax_s43] finetune ep 08 | train loss 0.2099 | val loss 0.2321 | val acc 0.924 | val F1 0.906 | 49s
+[final_combo_softmax_s43] finetune ep 09 | train loss 0.1947 | val loss 0.2295 | val acc 0.922 | val F1 0.903 | 49s
+[final_combo_softmax_s43] finetune ep 10 | train loss 0.1804 | val loss 0.2432 | val acc 0.918 | val F1 0.897 | 49s
+[final_combo_softmax_s43] finetune ep 11 | train loss 0.1631 | val loss 0.2063 | val acc 0.928 | val F1 0.911 | 50s
+[final_combo_softmax_s43] finetune ep 12 | train loss 0.1517 | val loss 0.2326 | val acc 0.933 | val F1 0.917 | 49s
+[final_combo_softmax_s43] finetune ep 13 | train loss 0.1440 | val loss 0.2585 | val acc 0.927 | val F1 0.906 | 49s
+[final_combo_softmax_s43] finetune ep 14 | train loss 0.1363 | val loss 0.2453 | val acc 0.927 | val F1 0.911 | 50s
+[final_combo_softmax_s43] finetune ep 15 | train loss 0.1251 | val loss 0.2436 | val acc 0.929 | val F1 0.915 | 49s
+[final_combo_softmax_s43] finetune ep 16 | train loss 0.1185 | val loss 0.2426 | val acc 0.932 | val F1 0.917 | 49s
+[final_combo_softmax_s43] early stopping (no improvement for 5 epochs)
+[final_combo_softmax_s43] best epoch 14 with val loss 0.2063
+[final_combo_softmax_s43] validation accuracy 0.928 | test photos graded and stored (numbers in cell 21) | 18.3 min | total 512 min
+
+=== final_combo_softmax_s44: convnext_tiny_22k, head=softmax, input 224 px, lr 0.0001, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=8533, val=1677 ===
+[final_combo_softmax_s44] head ep 01 | train loss 0.5720 | val loss 0.3666 | val acc 0.858 | val F1 0.806 | 44s
+[final_combo_softmax_s44] head ep 02 | train loss 0.4334 | val loss 0.3183 | val acc 0.880 | val F1 0.852 | 44s
+[final_combo_softmax_s44] head ep 03 | train loss 0.4045 | val loss 0.3201 | val acc 0.883 | val F1 0.853 | 44s
+[final_combo_softmax_s44] finetune ep 01 | train loss 0.4763 | val loss 0.3072 | val acc 0.883 | val F1 0.850 | 49s
+[final_combo_softmax_s44] finetune ep 02 | train loss 0.3494 | val loss 0.2750 | val acc 0.891 | val F1 0.872 | 49s
+[final_combo_softmax_s44] finetune ep 03 | train loss 0.3093 | val loss 0.2717 | val acc 0.895 | val F1 0.873 | 49s
+[final_combo_softmax_s44] finetune ep 04 | train loss 0.2773 | val loss 0.2740 | val acc 0.900 | val F1 0.878 | 49s
+[final_combo_softmax_s44] finetune ep 05 | train loss 0.2686 | val loss 0.2822 | val acc 0.902 | val F1 0.876 | 49s
+[final_combo_softmax_s44] finetune ep 06 | train loss 0.2379 | val loss 0.2374 | val acc 0.911 | val F1 0.900 | 49s
+[final_combo_softmax_s44] finetune ep 07 | train loss 0.2186 | val loss 0.2256 | val acc 0.927 | val F1 0.911 | 50s
+[final_combo_softmax_s44] finetune ep 08 | train loss 0.2073 | val loss 0.2124 | val acc 0.925 | val F1 0.908 | 49s
+[final_combo_softmax_s44] finetune ep 09 | train loss 0.1946 | val loss 0.2395 | val acc 0.916 | val F1 0.897 | 49s
+[final_combo_softmax_s44] finetune ep 10 | train loss 0.1778 | val loss 0.2406 | val acc 0.922 | val F1 0.906 | 49s
+[final_combo_softmax_s44] finetune ep 11 | train loss 0.1639 | val loss 0.2254 | val acc 0.928 | val F1 0.917 | 50s
+[final_combo_softmax_s44] finetune ep 12 | train loss 0.1605 | val loss 0.2389 | val acc 0.936 | val F1 0.922 | 50s
+[final_combo_softmax_s44] finetune ep 13 | train loss 0.1435 | val loss 0.2110 | val acc 0.942 | val F1 0.928 | 49s
+[final_combo_softmax_s44] finetune ep 14 | train loss 0.1319 | val loss 0.2576 | val acc 0.931 | val F1 0.917 | 50s
+[final_combo_softmax_s44] finetune ep 15 | train loss 0.1261 | val loss 0.2690 | val acc 0.926 | val F1 0.908 | 49s
+[final_combo_softmax_s44] finetune ep 16 | train loss 0.1109 | val loss 0.2491 | val acc 0.930 | val F1 0.912 | 49s
+[final_combo_softmax_s44] finetune ep 17 | train loss 0.1106 | val loss 0.2459 | val acc 0.936 | val F1 0.919 | 49s
+[final_combo_softmax_s44] finetune ep 18 | train loss 0.1091 | val loss 0.2450 | val acc 0.937 | val F1 0.920 | 49s
+[final_combo_softmax_s44] early stopping (no improvement for 5 epochs)
+[final_combo_softmax_s44] best epoch 16 with val loss 0.2110
+[final_combo_softmax_s44] validation accuracy 0.942 | test photos graded and stored (numbers in cell 21) | 19.9 min | total 532 min
+[colour SVM banana  clean] C=10 chosen (macro-F1 0.869 on held-back training photos)
+[colour SVM banana  aug  ] C=30 chosen (macro-F1 0.851 on held-back training photos)
+[colour SVM mango   clean] C=30 chosen (macro-F1 0.943 on held-back training photos)
+[colour SVM mango   aug  ] C=1 chosen (macro-F1 0.937 on held-back training photos)
+[colour SVM tomato  clean] C=30 chosen (macro-F1 0.858 on held-back training photos)
+[colour SVM tomato  aug  ] C=10 chosen (macro-F1 0.869 on held-back training photos)
+colour SVM graded on the clean and damaged test photos (numbers in cell 21) | 352s
+
+=== lit_tomato_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=1680, val=240 ===
+[lit_tomato_s42] head ep 01 | train loss 0.4235 | val loss 0.2595 | val acc 0.779 | val F1 0.786 | 11s
+[lit_tomato_s42] head ep 02 | train loss 0.3056 | val loss 0.2158 | val acc 0.858 | val F1 0.862 | 10s
+[lit_tomato_s42] head ep 03 | train loss 0.2498 | val loss 0.1972 | val acc 0.879 | val F1 0.882 | 10s
+[lit_tomato_s42] finetune ep 01 | train loss 0.8867 | val loss 0.2278 | val acc 0.800 | val F1 0.783 | 17s
+[lit_tomato_s42] finetune ep 02 | train loss 0.2492 | val loss 0.1650 | val acc 0.887 | val F1 0.889 | 11s
+[lit_tomato_s42] finetune ep 03 | train loss 0.1807 | val loss 0.1782 | val acc 0.875 | val F1 0.875 | 12s
+[lit_tomato_s42] finetune ep 04 | train loss 0.1664 | val loss 0.1734 | val acc 0.871 | val F1 0.878 | 11s
+[lit_tomato_s42] finetune ep 05 | train loss 0.1862 | val loss 0.2069 | val acc 0.846 | val F1 0.850 | 11s
+[lit_tomato_s42] finetune ep 06 | train loss 0.1645 | val loss 0.1295 | val acc 0.900 | val F1 0.899 | 12s
+[lit_tomato_s42] finetune ep 07 | train loss 0.1349 | val loss 0.1343 | val acc 0.896 | val F1 0.894 | 12s
+[lit_tomato_s42] finetune ep 08 | train loss 0.1288 | val loss 0.1249 | val acc 0.912 | val F1 0.912 | 11s
+[lit_tomato_s42] finetune ep 09 | train loss 0.1257 | val loss 0.1333 | val acc 0.896 | val F1 0.896 | 12s
+[lit_tomato_s42] finetune ep 10 | train loss 0.1395 | val loss 0.1318 | val acc 0.887 | val F1 0.887 | 11s
+[lit_tomato_s42] finetune ep 11 | train loss 0.1186 | val loss 0.0959 | val acc 0.925 | val F1 0.924 | 11s
+[lit_tomato_s42] finetune ep 12 | train loss 0.0924 | val loss 0.1178 | val acc 0.896 | val F1 0.896 | 12s
+[lit_tomato_s42] finetune ep 13 | train loss 0.1004 | val loss 0.0912 | val acc 0.917 | val F1 0.916 | 11s
+[lit_tomato_s42] finetune ep 14 | train loss 0.0806 | val loss 0.0965 | val acc 0.917 | val F1 0.916 | 12s
+[lit_tomato_s42] finetune ep 15 | train loss 0.0759 | val loss 0.0981 | val acc 0.912 | val F1 0.912 | 11s
+[lit_tomato_s42] finetune ep 16 | train loss 0.0759 | val loss 0.0925 | val acc 0.908 | val F1 0.908 | 12s
+[lit_tomato_s42] finetune ep 17 | train loss 0.0675 | val loss 0.0936 | val acc 0.921 | val F1 0.920 | 12s
+[lit_tomato_s42] finetune ep 18 | train loss 0.0661 | val loss 0.0972 | val acc 0.921 | val F1 0.920 | 12s
+[lit_tomato_s42] early stopping (no improvement for 5 epochs)
+[lit_tomato_s42] best epoch 16 with val loss 0.0912
+[lit_tomato_s42] held-out accuracy 0.927 | exact copy also in training: 41 % | same fruit also in training: 98 % | total 542 min
+
+=== lit_banana_bd_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=574, val=82 ===
+[lit_banana_bd_s42] head ep 01 | train loss 0.4960 | val loss 0.3297 | val acc 0.780 | val F1 0.781 | 7s
+[lit_banana_bd_s42] head ep 02 | train loss 0.2590 | val loss 0.2170 | val acc 0.817 | val F1 0.821 | 4s
+[lit_banana_bd_s42] head ep 03 | train loss 0.1892 | val loss 0.1997 | val acc 0.841 | val F1 0.840 | 5s
+[lit_banana_bd_s42] finetune ep 01 | train loss 0.4626 | val loss 0.1656 | val acc 0.841 | val F1 0.845 | 14s
+[lit_banana_bd_s42] finetune ep 02 | train loss 0.1557 | val loss 0.0782 | val acc 0.927 | val F1 0.927 | 5s
+[lit_banana_bd_s42] finetune ep 03 | train loss 0.1071 | val loss 0.0912 | val acc 0.890 | val F1 0.890 | 5s
+[lit_banana_bd_s42] finetune ep 04 | train loss 0.0823 | val loss 0.0620 | val acc 0.915 | val F1 0.914 | 5s
+[lit_banana_bd_s42] finetune ep 05 | train loss 0.0669 | val loss 0.0398 | val acc 0.939 | val F1 0.939 | 5s
+[lit_banana_bd_s42] finetune ep 06 | train loss 0.0566 | val loss 0.0513 | val acc 0.951 | val F1 0.951 | 5s
+[lit_banana_bd_s42] finetune ep 07 | train loss 0.0469 | val loss 0.0320 | val acc 0.951 | val F1 0.951 | 5s
+[lit_banana_bd_s42] finetune ep 08 | train loss 0.0571 | val loss 0.0874 | val acc 0.927 | val F1 0.925 | 5s
+[lit_banana_bd_s42] finetune ep 09 | train loss 0.0734 | val loss 0.0796 | val acc 0.939 | val F1 0.939 | 5s
+[lit_banana_bd_s42] finetune ep 10 | train loss 0.0526 | val loss 0.0790 | val acc 0.927 | val F1 0.926 | 5s
+[lit_banana_bd_s42] finetune ep 11 | train loss 0.0436 | val loss 0.0294 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s42] finetune ep 12 | train loss 0.0308 | val loss 0.0597 | val acc 0.939 | val F1 0.938 | 5s
+[lit_banana_bd_s42] finetune ep 13 | train loss 0.0323 | val loss 0.0725 | val acc 0.939 | val F1 0.938 | 5s
+[lit_banana_bd_s42] finetune ep 14 | train loss 0.0257 | val loss 0.0587 | val acc 0.951 | val F1 0.951 | 5s
+[lit_banana_bd_s42] finetune ep 15 | train loss 0.0246 | val loss 0.0462 | val acc 0.951 | val F1 0.950 | 5s
+[lit_banana_bd_s42] finetune ep 16 | train loss 0.0184 | val loss 0.0411 | val acc 0.939 | val F1 0.938 | 5s
+[lit_banana_bd_s42] early stopping (no improvement for 5 epochs)
+[lit_banana_bd_s42] best epoch 14 with val loss 0.0294
+[lit_banana_bd_s42] held-out accuracy 0.957 | exact copy also in training: 1 % | same fruit also in training: 1 % | total 544 min
+
+=== lit_banana_id_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=1372, val=196 ===
+[lit_banana_id_s42] head ep 01 | train loss 0.4451 | val loss 0.3005 | val acc 0.597 | val F1 0.565 | 9s
+[lit_banana_id_s42] head ep 02 | train loss 0.3199 | val loss 0.2877 | val acc 0.648 | val F1 0.638 | 8s
+[lit_banana_id_s42] head ep 03 | train loss 0.2918 | val loss 0.2647 | val acc 0.663 | val F1 0.652 | 8s
+[lit_banana_id_s42] finetune ep 01 | train loss 0.4007 | val loss 0.2422 | val acc 0.663 | val F1 0.657 | 15s
+[lit_banana_id_s42] finetune ep 02 | train loss 0.2564 | val loss 0.2050 | val acc 0.735 | val F1 0.727 | 9s
+[lit_banana_id_s42] finetune ep 03 | train loss 0.2131 | val loss 0.1744 | val acc 0.781 | val F1 0.776 | 9s
+[lit_banana_id_s42] finetune ep 04 | train loss 0.2046 | val loss 0.1688 | val acc 0.770 | val F1 0.770 | 9s
+[lit_banana_id_s42] finetune ep 05 | train loss 0.1773 | val loss 0.1516 | val acc 0.781 | val F1 0.780 | 9s
+[lit_banana_id_s42] finetune ep 06 | train loss 0.1522 | val loss 0.1879 | val acc 0.770 | val F1 0.771 | 9s
+[lit_banana_id_s42] finetune ep 07 | train loss 0.1546 | val loss 0.1444 | val acc 0.770 | val F1 0.771 | 9s
+[lit_banana_id_s42] finetune ep 08 | train loss 0.1328 | val loss 0.1095 | val acc 0.862 | val F1 0.862 | 10s
+[lit_banana_id_s42] finetune ep 09 | train loss 0.1134 | val loss 0.1096 | val acc 0.862 | val F1 0.864 | 9s
+[lit_banana_id_s42] finetune ep 10 | train loss 0.1076 | val loss 0.1270 | val acc 0.842 | val F1 0.839 | 9s
+[lit_banana_id_s42] finetune ep 11 | train loss 0.0934 | val loss 0.1291 | val acc 0.837 | val F1 0.837 | 9s
+[lit_banana_id_s42] finetune ep 12 | train loss 0.0855 | val loss 0.1409 | val acc 0.837 | val F1 0.839 | 9s
+[lit_banana_id_s42] finetune ep 13 | train loss 0.0726 | val loss 0.1108 | val acc 0.883 | val F1 0.884 | 9s
+[lit_banana_id_s42] early stopping (no improvement for 5 epochs)
+[lit_banana_id_s42] best epoch 11 with val loss 0.1095
+[lit_banana_id_s42] held-out accuracy 0.883 | exact copy also in training: 0 % | same fruit also in training: 98 % | total 546 min
+
+=== lit_mango_s42: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=525, val=75 ===
+[lit_mango_s42] head ep 01 | train loss 0.4386 | val loss 0.2522 | val acc 0.787 | val F1 0.779 | 5s
+[lit_mango_s42] head ep 02 | train loss 0.2043 | val loss 0.1684 | val acc 0.827 | val F1 0.824 | 4s
+[lit_mango_s42] head ep 03 | train loss 0.2234 | val loss 0.1545 | val acc 0.867 | val F1 0.866 | 4s
+[lit_mango_s42] finetune ep 01 | train loss 0.7922 | val loss 0.1448 | val acc 0.907 | val F1 0.903 | 10s
+[lit_mango_s42] finetune ep 02 | train loss 0.1975 | val loss 0.0738 | val acc 0.960 | val F1 0.960 | 5s
+[lit_mango_s42] finetune ep 03 | train loss 0.1898 | val loss 0.0646 | val acc 0.960 | val F1 0.960 | 5s
+[lit_mango_s42] finetune ep 04 | train loss 0.1734 | val loss 0.0943 | val acc 0.920 | val F1 0.919 | 5s
+[lit_mango_s42] finetune ep 05 | train loss 0.1251 | val loss 0.1148 | val acc 0.907 | val F1 0.906 | 5s
+[lit_mango_s42] finetune ep 06 | train loss 0.1223 | val loss 0.2268 | val acc 0.773 | val F1 0.754 | 5s
+[lit_mango_s42] finetune ep 07 | train loss 0.1448 | val loss 0.2095 | val acc 0.773 | val F1 0.744 | 5s
+[lit_mango_s42] finetune ep 08 | train loss 0.1645 | val loss 0.0730 | val acc 0.880 | val F1 0.879 | 5s
+[lit_mango_s42] early stopping (no improvement for 5 epochs)
+[lit_mango_s42] best epoch 6 with val loss 0.0646
+[lit_mango_s42] held-out accuracy 0.953 | exact copy also in training: 0 % | same fruit also in training: 48 % | total 547 min
+
+=== lit_tomato_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=1680, val=240 ===
+[lit_tomato_s43] head ep 01 | train loss 0.4369 | val loss 0.2432 | val acc 0.838 | val F1 0.832 | 10s
+[lit_tomato_s43] head ep 02 | train loss 0.2913 | val loss 0.1955 | val acc 0.838 | val F1 0.844 | 10s
+[lit_tomato_s43] head ep 03 | train loss 0.2763 | val loss 0.1848 | val acc 0.838 | val F1 0.835 | 10s
+[lit_tomato_s43] finetune ep 01 | train loss 0.5981 | val loss 0.1978 | val acc 0.858 | val F1 0.857 | 11s
+[lit_tomato_s43] finetune ep 02 | train loss 0.2243 | val loss 0.1502 | val acc 0.875 | val F1 0.873 | 12s
+[lit_tomato_s43] finetune ep 03 | train loss 0.1875 | val loss 0.1522 | val acc 0.887 | val F1 0.890 | 12s
+[lit_tomato_s43] finetune ep 04 | train loss 0.1671 | val loss 0.1211 | val acc 0.896 | val F1 0.895 | 11s
+[lit_tomato_s43] finetune ep 05 | train loss 0.1726 | val loss 0.1528 | val acc 0.875 | val F1 0.876 | 11s
+[lit_tomato_s43] finetune ep 06 | train loss 0.1430 | val loss 0.1126 | val acc 0.896 | val F1 0.894 | 12s
+[lit_tomato_s43] finetune ep 07 | train loss 0.1487 | val loss 0.1394 | val acc 0.883 | val F1 0.880 | 12s
+[lit_tomato_s43] finetune ep 08 | train loss 0.1206 | val loss 0.1197 | val acc 0.908 | val F1 0.907 | 11s
+[lit_tomato_s43] finetune ep 09 | train loss 0.1114 | val loss 0.1119 | val acc 0.904 | val F1 0.903 | 11s
+[lit_tomato_s43] finetune ep 10 | train loss 0.1167 | val loss 0.1047 | val acc 0.904 | val F1 0.905 | 12s
+[lit_tomato_s43] finetune ep 11 | train loss 0.1231 | val loss 0.1815 | val acc 0.871 | val F1 0.867 | 12s
+[lit_tomato_s43] finetune ep 12 | train loss 0.1096 | val loss 0.1056 | val acc 0.908 | val F1 0.908 | 11s
+[lit_tomato_s43] finetune ep 13 | train loss 0.0964 | val loss 0.0990 | val acc 0.904 | val F1 0.903 | 11s
+[lit_tomato_s43] finetune ep 14 | train loss 0.0938 | val loss 0.0966 | val acc 0.896 | val F1 0.895 | 11s
+[lit_tomato_s43] finetune ep 15 | train loss 0.0797 | val loss 0.1083 | val acc 0.887 | val F1 0.885 | 12s
+[lit_tomato_s43] finetune ep 16 | train loss 0.0763 | val loss 0.0971 | val acc 0.912 | val F1 0.911 | 12s
+[lit_tomato_s43] finetune ep 17 | train loss 0.0740 | val loss 0.0887 | val acc 0.904 | val F1 0.903 | 11s
+[lit_tomato_s43] finetune ep 18 | train loss 0.0791 | val loss 0.0913 | val acc 0.904 | val F1 0.903 | 12s
+[lit_tomato_s43] finetune ep 19 | train loss 0.0657 | val loss 0.0833 | val acc 0.900 | val F1 0.899 | 11s
+[lit_tomato_s43] finetune ep 20 | train loss 0.0551 | val loss 0.0830 | val acc 0.908 | val F1 0.907 | 12s
+[lit_tomato_s43] finetune ep 21 | train loss 0.0657 | val loss 0.0843 | val acc 0.908 | val F1 0.907 | 12s
+[lit_tomato_s43] finetune ep 22 | train loss 0.0600 | val loss 0.0847 | val acc 0.908 | val F1 0.907 | 11s
+[lit_tomato_s43] best epoch 23 with val loss 0.0830
+[lit_tomato_s43] held-out accuracy 0.929 | exact copy also in training: 41 % | same fruit also in training: 99 % | total 552 min
+
+=== lit_banana_bd_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=574, val=82 ===
+[lit_banana_bd_s43] head ep 01 | train loss 0.5020 | val loss 0.3094 | val acc 0.695 | val F1 0.704 | 5s
+[lit_banana_bd_s43] head ep 02 | train loss 0.2596 | val loss 0.1834 | val acc 0.768 | val F1 0.779 | 4s
+[lit_banana_bd_s43] head ep 03 | train loss 0.1836 | val loss 0.1502 | val acc 0.817 | val F1 0.824 | 5s
+[lit_banana_bd_s43] finetune ep 01 | train loss 0.3555 | val loss 0.1172 | val acc 0.866 | val F1 0.865 | 5s
+[lit_banana_bd_s43] finetune ep 02 | train loss 0.1411 | val loss 0.0725 | val acc 0.927 | val F1 0.928 | 5s
+[lit_banana_bd_s43] finetune ep 03 | train loss 0.0911 | val loss 0.0788 | val acc 0.902 | val F1 0.901 | 5s
+[lit_banana_bd_s43] finetune ep 04 | train loss 0.0785 | val loss 0.0489 | val acc 0.927 | val F1 0.926 | 5s
+[lit_banana_bd_s43] finetune ep 05 | train loss 0.0637 | val loss 0.0325 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s43] finetune ep 06 | train loss 0.0599 | val loss 0.0331 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s43] finetune ep 07 | train loss 0.0453 | val loss 0.0369 | val acc 0.951 | val F1 0.952 | 5s
+[lit_banana_bd_s43] finetune ep 08 | train loss 0.0536 | val loss 0.0350 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s43] finetune ep 09 | train loss 0.0496 | val loss 0.0529 | val acc 0.939 | val F1 0.939 | 5s
+[lit_banana_bd_s43] finetune ep 10 | train loss 0.0318 | val loss 0.0346 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s43] early stopping (no improvement for 5 epochs)
+[lit_banana_bd_s43] best epoch 8 with val loss 0.0325
+[lit_banana_bd_s43] held-out accuracy 0.945 | exact copy also in training: 0 % | same fruit also in training: 4 % | total 553 min
+
+=== lit_banana_id_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=1372, val=196 ===
+[lit_banana_id_s43] head ep 01 | train loss 0.4505 | val loss 0.3057 | val acc 0.577 | val F1 0.552 | 8s
+[lit_banana_id_s43] head ep 02 | train loss 0.3189 | val loss 0.2594 | val acc 0.730 | val F1 0.734 | 8s
+[lit_banana_id_s43] head ep 03 | train loss 0.2751 | val loss 0.2499 | val acc 0.724 | val F1 0.726 | 8s
+[lit_banana_id_s43] finetune ep 01 | train loss 0.3676 | val loss 0.2375 | val acc 0.724 | val F1 0.693 | 9s
+[lit_banana_id_s43] finetune ep 02 | train loss 0.2429 | val loss 0.1869 | val acc 0.796 | val F1 0.796 | 9s
+[lit_banana_id_s43] finetune ep 03 | train loss 0.2205 | val loss 0.1960 | val acc 0.781 | val F1 0.785 | 9s
+[lit_banana_id_s43] finetune ep 04 | train loss 0.1832 | val loss 0.1301 | val acc 0.842 | val F1 0.845 | 9s
+[lit_banana_id_s43] finetune ep 05 | train loss 0.1630 | val loss 0.1390 | val acc 0.832 | val F1 0.835 | 9s
+[lit_banana_id_s43] finetune ep 06 | train loss 0.1405 | val loss 0.1363 | val acc 0.837 | val F1 0.842 | 10s
+[lit_banana_id_s43] finetune ep 07 | train loss 0.1320 | val loss 0.1247 | val acc 0.832 | val F1 0.832 | 9s
+[lit_banana_id_s43] finetune ep 08 | train loss 0.1238 | val loss 0.1190 | val acc 0.852 | val F1 0.857 | 10s
+[lit_banana_id_s43] finetune ep 09 | train loss 0.1122 | val loss 0.1384 | val acc 0.857 | val F1 0.858 | 10s
+[lit_banana_id_s43] finetune ep 10 | train loss 0.1034 | val loss 0.0970 | val acc 0.872 | val F1 0.871 | 10s
+[lit_banana_id_s43] finetune ep 11 | train loss 0.0946 | val loss 0.0856 | val acc 0.888 | val F1 0.892 | 9s
+[lit_banana_id_s43] finetune ep 12 | train loss 0.0780 | val loss 0.0823 | val acc 0.903 | val F1 0.905 | 9s
+[lit_banana_id_s43] finetune ep 13 | train loss 0.0758 | val loss 0.0865 | val acc 0.893 | val F1 0.895 | 9s
+[lit_banana_id_s43] finetune ep 14 | train loss 0.0650 | val loss 0.0935 | val acc 0.883 | val F1 0.884 | 9s
+[lit_banana_id_s43] finetune ep 15 | train loss 0.0528 | val loss 0.0922 | val acc 0.903 | val F1 0.903 | 9s
+[lit_banana_id_s43] finetune ep 16 | train loss 0.0578 | val loss 0.0792 | val acc 0.903 | val F1 0.904 | 9s
+[lit_banana_id_s43] finetune ep 17 | train loss 0.0538 | val loss 0.0803 | val acc 0.903 | val F1 0.905 | 10s
+[lit_banana_id_s43] finetune ep 18 | train loss 0.0447 | val loss 0.0827 | val acc 0.893 | val F1 0.893 | 9s
+[lit_banana_id_s43] finetune ep 19 | train loss 0.0399 | val loss 0.0847 | val acc 0.903 | val F1 0.907 | 9s
+[lit_banana_id_s43] finetune ep 20 | train loss 0.0501 | val loss 0.0836 | val acc 0.888 | val F1 0.888 | 9s
+[lit_banana_id_s43] finetune ep 21 | train loss 0.0462 | val loss 0.0809 | val acc 0.888 | val F1 0.888 | 9s
+[lit_banana_id_s43] early stopping (no improvement for 5 epochs)
+[lit_banana_id_s43] best epoch 19 with val loss 0.0792
+[lit_banana_id_s43] held-out accuracy 0.885 | exact copy also in training: 0 % | same fruit also in training: 96 % | total 557 min
+
+=== lit_mango_s43: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=525, val=75 ===
+[lit_mango_s43] head ep 01 | train loss 0.4419 | val loss 0.2573 | val acc 0.133 | val F1 0.125 | 4s
+[lit_mango_s43] head ep 02 | train loss 0.2462 | val loss 0.3493 | val acc 0.307 | val F1 0.237 | 4s
+[lit_mango_s43] head ep 03 | train loss 0.2089 | val loss 0.1317 | val acc 0.080 | val F1 0.079 | 4s
+[lit_mango_s43] finetune ep 01 | train loss 1.3229 | val loss 0.4213 | val acc 0.480 | val F1 0.381 | 5s
+[lit_mango_s43] finetune ep 02 | train loss 0.2907 | val loss 0.1380 | val acc 0.147 | val F1 0.126 | 5s
+[lit_mango_s43] finetune ep 03 | train loss 0.1603 | val loss 0.0509 | val acc 0.000 | val F1 0.000 | 5s
+[lit_mango_s43] finetune ep 04 | train loss 0.1385 | val loss 0.0602 | val acc 0.027 | val F1 0.026 | 5s
+[lit_mango_s43] finetune ep 05 | train loss 0.1342 | val loss 0.0312 | val acc 0.000 | val F1 0.000 | 5s
+[lit_mango_s43] finetune ep 06 | train loss 0.1126 | val loss 0.1470 | val acc 0.187 | val F1 0.146 | 5s
+[lit_mango_s43] finetune ep 07 | train loss 0.1074 | val loss 0.0420 | val acc 0.040 | val F1 0.039 | 5s
+[lit_mango_s43] finetune ep 08 | train loss 0.1031 | val loss 0.0193 | val acc 0.000 | val F1 0.000 | 5s
+[lit_mango_s43] finetune ep 09 | train loss 0.1098 | val loss 0.0241 | val acc 0.000 | val F1 0.000 | 5s
+[lit_mango_s43] finetune ep 10 | train loss 0.0894 | val loss 0.0225 | val acc 0.027 | val F1 0.026 | 5s
+[lit_mango_s43] finetune ep 11 | train loss 0.1074 | val loss 0.0248 | val acc 0.013 | val F1 0.013 | 5s
+[lit_mango_s43] finetune ep 12 | train loss 0.0887 | val loss 0.0334 | val acc 0.013 | val F1 0.013 | 5s
+[lit_mango_s43] finetune ep 13 | train loss 0.0659 | val loss 0.0109 | val acc 0.040 | val F1 0.038 | 5s
+[lit_mango_s43] finetune ep 14 | train loss 0.0665 | val loss 0.0072 | val acc 0.053 | val F1 0.049 | 5s
+[lit_mango_s43] finetune ep 15 | train loss 0.0801 | val loss 0.0129 | val acc 0.027 | val F1 0.026 | 5s
+[lit_mango_s43] finetune ep 16 | train loss 0.0891 | val loss 0.0152 | val acc 0.107 | val F1 0.092 | 5s
+[lit_mango_s43] finetune ep 17 | train loss 0.0780 | val loss 0.0200 | val acc 0.027 | val F1 0.026 | 5s
+[lit_mango_s43] finetune ep 18 | train loss 0.0680 | val loss 0.0167 | val acc 0.027 | val F1 0.026 | 5s
+[lit_mango_s43] finetune ep 19 | train loss 0.0701 | val loss 0.0153 | val acc 0.027 | val F1 0.026 | 5s
+[lit_mango_s43] early stopping (no improvement for 5 epochs)
+[lit_mango_s43] best epoch 17 with val loss 0.0072
+[lit_mango_s43] held-out accuracy 0.960 | exact copy also in training: 0 % | same fruit also in training: 48 % | total 559 min
+
+=== lit_tomato_s44: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=1680, val=240 ===
+[lit_tomato_s44] head ep 01 | train loss 0.4195 | val loss 0.2356 | val acc 0.829 | val F1 0.833 | 10s
+[lit_tomato_s44] head ep 02 | train loss 0.2917 | val loss 0.1839 | val acc 0.875 | val F1 0.881 | 10s
+[lit_tomato_s44] head ep 03 | train loss 0.2826 | val loss 0.1808 | val acc 0.883 | val F1 0.889 | 10s
+[lit_tomato_s44] finetune ep 01 | train loss 0.5732 | val loss 0.1798 | val acc 0.833 | val F1 0.826 | 11s
+[lit_tomato_s44] finetune ep 02 | train loss 0.2438 | val loss 0.1565 | val acc 0.858 | val F1 0.859 | 12s
+[lit_tomato_s44] finetune ep 03 | train loss 0.2048 | val loss 0.1289 | val acc 0.908 | val F1 0.910 | 11s
+[lit_tomato_s44] finetune ep 04 | train loss 0.1771 | val loss 0.1121 | val acc 0.929 | val F1 0.930 | 11s
+[lit_tomato_s44] finetune ep 05 | train loss 0.1596 | val loss 0.2077 | val acc 0.875 | val F1 0.876 | 12s
+[lit_tomato_s44] finetune ep 06 | train loss 0.1621 | val loss 0.0940 | val acc 0.954 | val F1 0.954 | 12s
+[lit_tomato_s44] finetune ep 07 | train loss 0.1373 | val loss 0.1041 | val acc 0.929 | val F1 0.928 | 12s
+[lit_tomato_s44] finetune ep 08 | train loss 0.1515 | val loss 0.0970 | val acc 0.946 | val F1 0.946 | 12s
+[lit_tomato_s44] finetune ep 09 | train loss 0.1209 | val loss 0.1088 | val acc 0.925 | val F1 0.924 | 11s
+[lit_tomato_s44] finetune ep 10 | train loss 0.1318 | val loss 0.1026 | val acc 0.954 | val F1 0.954 | 11s
+[lit_tomato_s44] finetune ep 11 | train loss 0.1028 | val loss 0.0917 | val acc 0.946 | val F1 0.945 | 12s
+[lit_tomato_s44] finetune ep 12 | train loss 0.0997 | val loss 0.0946 | val acc 0.921 | val F1 0.921 | 12s
+[lit_tomato_s44] finetune ep 13 | train loss 0.1002 | val loss 0.0860 | val acc 0.950 | val F1 0.952 | 12s
+[lit_tomato_s44] finetune ep 14 | train loss 0.0857 | val loss 0.0811 | val acc 0.946 | val F1 0.945 | 12s
+[lit_tomato_s44] finetune ep 15 | train loss 0.0816 | val loss 0.0753 | val acc 0.958 | val F1 0.958 | 11s
+[lit_tomato_s44] finetune ep 16 | train loss 0.0693 | val loss 0.0841 | val acc 0.954 | val F1 0.954 | 12s
+[lit_tomato_s44] finetune ep 17 | train loss 0.0731 | val loss 0.0800 | val acc 0.938 | val F1 0.937 | 12s
+[lit_tomato_s44] finetune ep 18 | train loss 0.0601 | val loss 0.0772 | val acc 0.950 | val F1 0.950 | 12s
+[lit_tomato_s44] finetune ep 19 | train loss 0.0589 | val loss 0.0840 | val acc 0.950 | val F1 0.950 | 12s
+[lit_tomato_s44] finetune ep 20 | train loss 0.0608 | val loss 0.0842 | val acc 0.950 | val F1 0.950 | 11s
+[lit_tomato_s44] early stopping (no improvement for 5 epochs)
+[lit_tomato_s44] best epoch 18 with val loss 0.0753
+[lit_tomato_s44] held-out accuracy 0.915 | exact copy also in training: 42 % | same fruit also in training: 98 % | total 564 min
+
+=== lit_banana_bd_s44: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=574, val=82 ===
+[lit_banana_bd_s44] head ep 01 | train loss 0.5101 | val loss 0.3379 | val acc 0.622 | val F1 0.622 | 4s
+[lit_banana_bd_s44] head ep 02 | train loss 0.2672 | val loss 0.1980 | val acc 0.768 | val F1 0.776 | 5s
+[lit_banana_bd_s44] head ep 03 | train loss 0.1832 | val loss 0.1520 | val acc 0.817 | val F1 0.822 | 5s
+[lit_banana_bd_s44] finetune ep 01 | train loss 0.2770 | val loss 0.1438 | val acc 0.854 | val F1 0.857 | 5s
+[lit_banana_bd_s44] finetune ep 02 | train loss 0.1589 | val loss 0.0806 | val acc 0.939 | val F1 0.938 | 5s
+[lit_banana_bd_s44] finetune ep 03 | train loss 0.1039 | val loss 0.0630 | val acc 0.902 | val F1 0.905 | 5s
+[lit_banana_bd_s44] finetune ep 04 | train loss 0.0843 | val loss 0.0463 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s44] finetune ep 05 | train loss 0.0773 | val loss 0.0391 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s44] finetune ep 06 | train loss 0.0547 | val loss 0.0381 | val acc 0.951 | val F1 0.951 | 5s
+[lit_banana_bd_s44] finetune ep 07 | train loss 0.0436 | val loss 0.0317 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s44] finetune ep 08 | train loss 0.0351 | val loss 0.0256 | val acc 0.988 | val F1 0.988 | 5s
+[lit_banana_bd_s44] finetune ep 09 | train loss 0.0366 | val loss 0.0409 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s44] finetune ep 10 | train loss 0.0328 | val loss 0.0407 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s44] finetune ep 11 | train loss 0.0347 | val loss 0.0287 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s44] finetune ep 12 | train loss 0.0377 | val loss 0.0246 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s44] finetune ep 13 | train loss 0.0328 | val loss 0.0234 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s44] finetune ep 14 | train loss 0.0277 | val loss 0.0267 | val acc 0.988 | val F1 0.988 | 5s
+[lit_banana_bd_s44] finetune ep 15 | train loss 0.0201 | val loss 0.0244 | val acc 0.988 | val F1 0.988 | 5s
+[lit_banana_bd_s44] finetune ep 16 | train loss 0.0172 | val loss 0.0265 | val acc 0.963 | val F1 0.963 | 5s
+[lit_banana_bd_s44] finetune ep 17 | train loss 0.0228 | val loss 0.0280 | val acc 0.988 | val F1 0.988 | 5s
+[lit_banana_bd_s44] finetune ep 18 | train loss 0.0185 | val loss 0.0259 | val acc 0.976 | val F1 0.976 | 5s
+[lit_banana_bd_s44] early stopping (no improvement for 5 epochs)
+[lit_banana_bd_s44] best epoch 16 with val loss 0.0234
+[lit_banana_bd_s44] held-out accuracy 0.945 | exact copy also in training: 0 % | same fruit also in training: 2 % | total 565 min
+
+=== lit_banana_id_s44: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=1372, val=196 ===
+[lit_banana_id_s44] head ep 01 | train loss 0.4496 | val loss 0.3511 | val acc 0.500 | val F1 0.457 | 8s
+[lit_banana_id_s44] head ep 02 | train loss 0.3036 | val loss 0.3053 | val acc 0.628 | val F1 0.620 | 8s
+[lit_banana_id_s44] head ep 03 | train loss 0.2771 | val loss 0.2984 | val acc 0.633 | val F1 0.626 | 8s
+[lit_banana_id_s44] finetune ep 01 | train loss 0.3328 | val loss 0.2912 | val acc 0.638 | val F1 0.630 | 9s
+[lit_banana_id_s44] finetune ep 02 | train loss 0.2565 | val loss 0.2629 | val acc 0.658 | val F1 0.641 | 9s
+[lit_banana_id_s44] finetune ep 03 | train loss 0.2157 | val loss 0.2636 | val acc 0.704 | val F1 0.702 | 10s
+[lit_banana_id_s44] finetune ep 04 | train loss 0.2026 | val loss 0.2588 | val acc 0.724 | val F1 0.708 | 9s
+[lit_banana_id_s44] finetune ep 05 | train loss 0.1915 | val loss 0.2064 | val acc 0.735 | val F1 0.733 | 9s
+[lit_banana_id_s44] finetune ep 06 | train loss 0.1498 | val loss 0.2021 | val acc 0.755 | val F1 0.746 | 10s
+[lit_banana_id_s44] finetune ep 07 | train loss 0.1473 | val loss 0.1709 | val acc 0.811 | val F1 0.807 | 10s
+[lit_banana_id_s44] finetune ep 08 | train loss 0.1269 | val loss 0.1816 | val acc 0.816 | val F1 0.816 | 10s
+[lit_banana_id_s44] finetune ep 09 | train loss 0.1028 | val loss 0.1594 | val acc 0.837 | val F1 0.833 | 9s
+[lit_banana_id_s44] finetune ep 10 | train loss 0.1107 | val loss 0.1669 | val acc 0.821 | val F1 0.825 | 9s
+[lit_banana_id_s44] finetune ep 11 | train loss 0.1118 | val loss 0.1607 | val acc 0.827 | val F1 0.823 | 9s
+[lit_banana_id_s44] finetune ep 12 | train loss 0.0847 | val loss 0.1651 | val acc 0.832 | val F1 0.833 | 9s
+[lit_banana_id_s44] finetune ep 13 | train loss 0.0709 | val loss 0.1593 | val acc 0.827 | val F1 0.828 | 9s
+[lit_banana_id_s44] finetune ep 14 | train loss 0.0718 | val loss 0.1807 | val acc 0.821 | val F1 0.821 | 10s
+[lit_banana_id_s44] early stopping (no improvement for 5 epochs)
+[lit_banana_id_s44] best epoch 12 with val loss 0.1594
+[lit_banana_id_s44] held-out accuracy 0.885 | exact copy also in training: 0 % | same fruit also in training: 97 % | total 568 min
+
+=== lit_mango_s44: convnext_tiny, head=ordinal, input 224 px, lr 0.0002, epochs <= 22, patience 5, smoothing 0, batch 64 x 1, params=28.02M, train=525, val=75 ===
+[lit_mango_s44] head ep 01 | train loss 0.4572 | val loss 0.3253 | val acc 0.320 | val F1 0.263 | 4s
+[lit_mango_s44] head ep 02 | train loss 0.2207 | val loss 0.2786 | val acc 0.400 | val F1 0.333 | 4s
+[lit_mango_s44] head ep 03 | train loss 0.1765 | val loss 0.1633 | val acc 0.493 | val F1 0.404 | 4s
+[lit_mango_s44] finetune ep 01 | train loss 0.4211 | val loss 0.2557 | val acc 0.280 | val F1 0.234 | 5s
+[lit_mango_s44] finetune ep 02 | train loss 0.2103 | val loss 0.0995 | val acc 0.520 | val F1 0.426 | 5s
+[lit_mango_s44] finetune ep 03 | train loss 0.1315 | val loss 0.0438 | val acc 0.520 | val F1 0.419 | 5s
+[lit_mango_s44] finetune ep 04 | train loss 0.1474 | val loss 0.0821 | val acc 0.493 | val F1 0.394 | 5s
+[lit_mango_s44] finetune ep 05 | train loss 0.1686 | val loss 0.0558 | val acc 0.480 | val F1 0.385 | 5s
+[lit_mango_s44] finetune ep 06 | train loss 0.1178 | val loss 0.0473 | val acc 0.547 | val F1 0.444 | 5s
+[lit_mango_s44] finetune ep 07 | train loss 0.1247 | val loss 0.0600 | val acc 0.520 | val F1 0.419 | 5s
+[lit_mango_s44] finetune ep 08 | train loss 0.0809 | val loss 0.0675 | val acc 0.440 | val F1 0.351 | 5s
+[lit_mango_s44] early stopping (no improvement for 5 epochs)
+[lit_mango_s44] best epoch 6 with val loss 0.0438
+[lit_mango_s44] held-out accuracy 0.953 | exact copy also in training: 0 % | same fruit also in training: 44 % | total 569 min
+
+=== opening the test set: 1743 photos, primary configuration = Combined configuration (ImageNet-22k weights, backbone learning rate 1e-4) ===
+[test] Primary: combined, sigmoid                 single networks: 0.931, 0.919, 0.928 | ensemble of 3: 0.933 (95 % interval 0.916 to 0.949)
+[test] Primary: combined, softmax                 single networks: 0.918, 0.932, 0.944 | ensemble of 3: 0.945 (95 % interval 0.932 to 0.958)
+[test] Other: unchanged, sigmoid                  single networks: 0.922, 0.929, 0.915 | ensemble of 3: 0.932 (95 % interval 0.915 to 0.948)
+
+# Run 7: the final run (the test set was opened once, in this run)
+
+Pool: 11953 photos with a stage label from 9 datasets | train 8533, validation 1677, test 1743.
+Split of the four old datasets: identical to Run 4, 5 and 6.
+Total time: 569 min. Errors: 0. Skipped for time: 0.
+
+Terms. Sigmoid output: three yes/no outputs p1, p2, p3 (is the stage at least 1, 2, 3); stage = number of outputs above 0.5, score = p1 + p2 + p3. Softmax output: four class probabilities q0..q3; stage = the most probable class, score = 0*q0 + 1*q1 + 2*q2 + 3*q3. Seed: the number that fixes the random starting weights and the order of the photos; one training per seed. ± is the standard deviation over the seeds. Ensemble: the probabilities of the networks of all seeds are averaged, then decoded.
+
+## 0. Which configuration is primary (decided before any test number was computed)
+
+- Unchanged network: ConvNeXt-Tiny, ImageNet-1k weights, backbone learning rate 0.0002.
+- Combined configuration: ConvNeXt-Tiny with ImageNet-22k weights, Backbone learning rate 1e-4 (unchanged: 2e-4).
+- Rule (cell 1): the configuration with the higher mean accuracy on left-out sources is primary; a tie or no result gives the combined configuration.
+- Result: unchanged 70.2 %, combined 74.5 % (mean over 8 left-out datasets, 16 paired trainings; combined higher in 6 of 8 datasets).
+- **Primary configuration: Combined configuration (ImageNet-22k weights, backbone learning rate 1e-4).**
+
+## 1. Test set: 1743 photos never used before (accuracy in %)
+
+| Model | Networks | Test, single network (mean ± SD) | Test, ensemble | 95 % interval of the ensemble | Validation, single network | Test with mirror averaging | Minutes per training and grading |
+|---|---|---|---|---|---|---|---|
+| Primary: combined, sigmoid | 3 | 92.6 ± 0.6 (n=3) | 93.3 | 91.6 to 94.9 | 92.0 ± 0.3 (n=3) | 92.7 ± 0.8 (n=3) | 17 ± 1 (n=3) |
+| Primary: combined, softmax | 3 | 93.1 ± 1.3 (n=3) | 94.5 | 93.2 to 95.8 | 93.0 ± 1.1 (n=3) | 93.0 ± 1.4 (n=3) | 17 ± 3 (n=3) |
+| Other: unchanged, sigmoid | 3 | 92.2 ± 0.7 (n=3) | 93.2 | 91.5 to 94.8 | 92.2 ± 0.9 (n=3) | 92.7 ± 0.6 (n=3) | 18 ± 2 (n=3) |
+
+The interval redraws whole groups of photos (all photos of one fruit, one burst or one block together; 453 groups), 2000 times. With one network the 'ensemble' is that network.
+
+| Model | Macro-F1 % | Off by 2 or more stages % | QWK | Score: mean abs. error (stages) | Score: Spearman with the true stage |
+|---|---|---|---|---|---|
+| Primary: combined, sigmoid | 91.4 ± 0.9 (n=3) | 0.6 ± 0.2 (n=3) | 0.956 ± 0.007 (n=3) | 0.104 ± 0.007 (n=3) | 0.928 ± 0.007 (n=3) |
+| Primary: combined, softmax | 91.8 ± 1.2 (n=3) | 0.6 ± 0.1 (n=3) | 0.958 ± 0.006 (n=3) | 0.099 ± 0.017 (n=3) | 0.930 ± 0.002 (n=3) |
+| Other: unchanged, sigmoid | 90.9 ± 0.8 (n=3) | 0.7 ± 0.1 (n=3) | 0.954 ± 0.005 (n=3) | 0.111 ± 0.015 (n=3) | 0.928 ± 0.004 (n=3) |
+
+By part of the test set (single networks, mean ± SD; last column: ensemble of the primary sigmoid networks):
+
+| Part | Test photos | Primary: combined, sigmoid | Primary: combined, softmax | Other: unchanged, sigmoid | Primary sigmoid, ensemble |
+|---|---|---|---|---|---|
+| Four old datasets | 680 | 89.8 ± 1.1 (n=3) | 90.1 ± 1.7 (n=3) | 88.7 ± 1.4 (n=3) | 90.4 |
+| New datasets | 1063 | 94.4 ± 0.3 (n=3) | 95.0 ± 1.1 (n=3) | 94.4 ± 0.4 (n=3) | 95.1 |
+| Fruit: banana | 537 | 90.5 ± 0.9 (n=3) | 90.6 ± 1.8 (n=3) | 89.6 ± 1.2 (n=3) | 91.1 |
+| Fruit: mango | 79 | 98.3 ± 1.9 (n=3) | 99.2 ± 0.7 (n=3) | 98.7 ± 2.2 (n=3) | 100.0 |
+| Fruit: tomato | 1127 | 93.1 ± 0.7 (n=3) | 93.9 ± 1.3 (n=3) | 93.0 ± 0.4 (n=3) | 93.9 |
+| Dataset: agri_banana | 57 | 100.0 ± 0.0 (n=3) | 100.0 ± 0.0 (n=3) | 100.0 ± 0.0 (n=3) | 100.0 |
+| Dataset: agri_tomato | 90 | 96.3 ± 2.8 (n=3) | 98.1 ± 0.6 (n=3) | 97.0 ± 0.6 (n=3) | 97.8 |
+| Dataset: banana_annot | 101 | 94.4 ± 1.5 (n=3) | 97.0 ± 1.0 (n=3) | 97.0 ± 1.0 (n=3) | 95.0 |
+| Dataset: banana_bd | 119 | 94.4 ± 1.3 (n=3) | 95.8 ± 3.0 (n=3) | 95.5 ± 0.5 (n=3) | 95.8 |
+| Dataset: banana_id | 260 | 85.1 ± 1.6 (n=3) | 83.7 ± 2.6 (n=3) | 81.8 ± 2.5 (n=3) | 85.4 |
+| Dataset: laboro | 411 | 90.1 ± 2.1 (n=3) | 90.8 ± 0.5 (n=3) | 89.9 ± 0.6 (n=3) | 90.3 |
+| Dataset: mango | 79 | 98.3 ± 1.9 (n=3) | 99.2 ± 0.7 (n=3) | 98.7 ± 2.2 (n=3) | 100.0 |
+| Dataset: tomato | 222 | 89.6 ± 2.0 (n=3) | 91.4 ± 1.6 (n=3) | 89.5 ± 0.9 (n=3) | 90.1 |
+| Dataset: tomato_bd | 404 | 97.4 ± 1.9 (n=3) | 97.4 ± 2.3 (n=3) | 97.0 ± 0.9 (n=3) | 98.8 |
+
+Earlier numbers on the 680 test photos of the four old datasets: Run 2, ResNet50 with sigmoid output, trained on the four old datasets only: 88.1 %.
+
+Confusion matrix of the primary sigmoid ensemble (rows: true stage, columns: predicted stage):
+
+| | predicted unripe | predicted semi-ripe | predicted ripe | predicted spoiled | recall % |
+|---|---|---|---|---|---|
+| true unripe | 423 | 8 | 5 | 2 | 96.6 |
+| true semi-ripe | 20 | 189 | 10 | 0 | 86.3 |
+| true ripe | 1 | 28 | 685 | 29 | 92.2 |
+| true spoiled | 0 | 1 | 13 | 329 | 95.9 |
+
+## 2. Paired comparisons on the same test photos
+
+| Comparison | Difference of the ensembles, points | Photos only the first gets right | Photos only the second gets right | p (exact sign test) | Difference per seed, points |
+|---|---|---|---|---|---|
+| Sigmoid minus softmax (primary configuration) | -1.3 | 25 | 47 | 0.013 | -0.6 ± 1.6 (n=3) |
+| Combined minus unchanged (sigmoid) | +0.1 | 35 | 33 | 0.904 | +0.4 ± 1.2 (n=3) |
+
+p is the chance of a split at least this uneven if the two models were equally good. Photos of one fruit are not independent, so p is somewhat too small.
+
+Continuous score, primary configuration: mean absolute difference between the sigmoid score and the softmax score on the same photo 0.046 stages; rank correlation between the two scores 0.989.
+
+## 3. Damaged test photos (accuracy in %; networks: mean over their seeds)
+
+Each damage has 4 strengths; 'level 4' is the strongest. 'Mean of the 32 damaged cases' = 8 kinds x 4 strengths. Greyscale is extra and not part of the 32.
+Colour SVM: 47 hand-made colour numbers per photo and one support vector machine per fruit. It is told which fruit is in the photo; the networks are not.
+
+| Model | Clean | Mean of the 32 damaged cases | JPEG level 4 | Low resolution level 4 | Blur level 4 | Dim light level 4 | Over-exposed level 4 | Warm lamp level 4 | Cool lamp level 4 | Noise level 4 | Greyscale |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Primary: combined, sigmoid | 92.6 | 88.8 ± 0.6 (n=3) | 73.6 | 73.8 | 81.9 | 91.4 | 87.2 | 90.6 | 88.4 | 81.4 | 63.4 |
+| Primary: combined, softmax | 93.1 | 89.8 ± 1.4 (n=3) | 79.1 | 74.4 | 81.2 | 91.2 | 88.1 | 91.1 | 91.4 | 85.6 | 64.6 |
+| Other: unchanged, sigmoid | 92.2 | 88.5 ± 0.9 (n=3) | 77.5 | 70.2 | 77.7 | 90.9 | 87.2 | 90.6 | 88.8 | 85.3 | 64.5 |
+| Colour SVM | 86.7 | 64.5 | 60.1 | 79.5 | 77.7 | 42.6 | 66.8 | 39.8 | 47.8 | 30.2 | 32.0 |
+| Colour SVM, trained with augmentation | 86.3 | 72.7 | 70.7 | 80.1 | 75.8 | 50.3 | 68.5 | 53.1 | 45.4 | 51.8 | 27.5 |
+
+Low resolution by strength (the photo is shrunk by the factor and enlarged again):
+
+| Model | factor 2 | factor 4 | factor 8 | factor 16 |
+|---|---|---|---|---|
+| Primary: combined, sigmoid | 92.2 | 91.0 | 82.8 | 73.8 |
+| Primary: combined, softmax | 92.8 | 90.9 | 81.3 | 74.4 |
+| Other: unchanged, sigmoid | 92.0 | 90.0 | 75.6 | 70.2 |
+| Colour SVM | 85.7 | 85.4 | 83.9 | 79.5 |
+| Colour SVM, trained with augmentation | 85.5 | 83.6 | 82.3 | 80.1 |
+
+Run 5 and Run 6 measured the same on validation photos (Run 5: network 92.8 clean, 89.0 damaged; colour SVM 62.2 damaged).
+
+## 4. Leave one source out (accuracy in %, sigmoid output)
+
+'Included': the final network (all sources in training), graded on the test photos of this dataset. 'Left out': the network never saw this source; graded on all photos of the dataset outside the test split.
+
+| Dataset | Stages | Photos (left out) | Included, unchanged | Left out, unchanged | Included, combined | Left out, combined | Left out: combined minus unchanged, points |
+|---|---|---|---|---|---|---|---|
+| banana_bd | 0, 1, 2, 3 | 699 | 95.5 ± 0.5 (n=3) | 74.6 ± 2.7 (n=2) | 94.4 ± 1.3 (n=3) | 74.6 ± 2.3 (n=2) | 0.0 ± 0.4 (n=2) |
+| banana_id | 0, 1, 2, 3 | 1700 | 81.8 ± 2.5 (n=3) | 58.9 ± 0.9 (n=2) | 85.1 ± 1.6 (n=3) | 60.2 ± 1.2 (n=2) | 1.4 ± 2.1 (n=2) |
+| tomato | 0, 2, 3 | 1334 | 89.5 ± 0.9 (n=3) | 52.1 ± 1.4 (n=2) | 89.6 ± 2.0 (n=3) | 50.6 ± 1.5 (n=2) | -1.5 ± 0.2 (n=2) |
+| laboro | 0, 1, 2 | 1915 | 89.9 ± 0.6 (n=3) | 58.8 ± 1.6 (n=2) | 90.1 ± 2.1 (n=3) | 60.8 ± 3.1 (n=2) | 2.0 ± 1.5 (n=2) |
+| tomato_bd | 0, 2, 3 | 2015 | 97.0 ± 0.9 (n=3) | 75.2 ± 0.9 (n=2) | 97.4 ± 1.9 (n=3) | 89.3 ± 2.8 (n=2) | 14.2 ± 1.9 (n=2) |
+| banana_annot | 0, 2, 3 | 713 | 97.0 ± 1.0 (n=3) | 74.5 ± 2.6 (n=2) | 94.4 ± 1.5 (n=3) | 87.0 ± 1.3 (n=2) | 12.6 ± 3.9 (n=2) |
+| agri_banana | 2, 3 | 417 | 100.0 ± 0.0 (n=3) | 78.1 ± 0.8 (n=2) | 100.0 ± 0.0 (n=3) | 81.7 ± 0.2 (n=2) | 3.6 ± 0.7 (n=2) |
+| agri_tomato | 2, 3 | 748 | 97.0 ± 0.6 (n=3) | 89.9 ± 1.4 (n=2) | 96.3 ± 2.8 (n=3) | 91.8 ± 4.0 (n=2) | 1.9 ± 5.4 (n=2) |
+| **Mean of the datasets** | | | 93.5 | 70.2 | 93.4 | 74.5 | +4.3 |
+
+Per stage, left out (recall in %, all seeds together) and how well the score still orders the photos:
+
+| Dataset | Configuration | 0 unripe | 1 semi-ripe | 2 ripe | 3 spoiled | Score: Spearman with the true stage | Score: mean abs. error |
+|---|---|---|---|---|---|---|---|
+| banana_bd | unchanged | 97.3 | 32.1 | 74.5 | 93.4 | 0.937 ± 0.003 (n=2) | 0.248 ± 0.025 (n=2) |
+| banana_bd | combined | 94.1 | 26.4 | 85.6 | 92.2 | 0.939 ± 0.003 (n=2) | 0.255 ± 0.023 (n=2) |
+| banana_id | unchanged | 94.6 | 22.9 | 81.2 | 35.3 | 0.811 ± 0.002 (n=2) | 0.449 ± 0.016 (n=2) |
+| banana_id | combined | 99.2 | 29.6 | 73.1 | 40.5 | 0.827 ± 0.002 (n=2) | 0.453 ± 0.022 (n=2) |
+| tomato | unchanged | 0.0 | - | 99.8 | 6.9 | 0.409 ± 0.099 (n=2) | 0.534 ± 0.017 (n=2) |
+| tomato | combined | 0.0 | - | 99.9 | 3.5 | 0.401 ± 0.004 (n=2) | 0.550 ± 0.016 (n=2) |
+| laboro | unchanged | 91.9 | 9.0 | 48.9 | - | 0.589 ± 0.010 (n=2) | 0.525 ± 0.013 (n=2) |
+| laboro | combined | 97.9 | 4.8 | 49.8 | - | 0.742 ± 0.013 (n=2) | 0.473 ± 0.066 (n=2) |
+| tomato_bd | unchanged | 94.1 | - | 57.2 | 96.4 | 0.852 ± 0.004 (n=2) | 0.266 ± 0.016 (n=2) |
+| tomato_bd | combined | 93.1 | - | 88.6 | 88.3 | 0.872 ± 0.005 (n=2) | 0.132 ± 0.038 (n=2) |
+| banana_annot | unchanged | 86.0 | - | 66.9 | 70.9 | 0.913 ± 0.001 (n=2) | 0.287 ± 0.016 (n=2) |
+| banana_annot | combined | 96.2 | - | 87.1 | 77.6 | 0.925 ± 0.007 (n=2) | 0.161 ± 0.017 (n=2) |
+| agri_banana | unchanged | - | - | 44.4 | 97.2 | 0.767 ± 0.038 (n=2) | 0.242 ± 0.004 (n=2) |
+| agri_banana | combined | - | - | 49.3 | 100.0 | 0.828 ± 0.004 (n=2) | 0.204 ± 0.011 (n=2) |
+| agri_tomato | unchanged | - | - | 92.3 | 83.1 | 0.688 ± 0.002 (n=2) | 0.113 ± 0.012 (n=2) |
+| agri_tomato | combined | - | - | 94.3 | 84.9 | 0.686 ± 0.008 (n=2) | 0.095 ± 0.042 (n=2) |
+
+## 5. Can a few labelled photos of the new source repair the stage boundaries?
+
+The network is not retrained. Only the three cuts (0.5 by default) on its sigmoid outputs are set again, using about 20 labelled photos per stage of the left-out source (whole fruits, drawn at random, 30 draws). Accuracy is measured on the remaining photos of that source. 'Best possible cuts' sets the cuts on all photos of the source and grades the same photos: an optimistic reference, not an honest number.
+
+| Dataset | Configuration | Cuts at 0.5 | Cuts set on a few labelled photos | Gain, points | Labelled photos used | Best possible cuts |
+|---|---|---|---|---|---|---|
+| agri_banana | unchanged | 79.1 ± 1.1 (n=2) | 76.1 ± 0.6 (n=2) | -3.0 | 48 | 79.4 ± 0.7 (n=2) |
+| agri_banana | combined | 82.7 ± 0.5 (n=2) | 85.7 ± 0.7 (n=2) | +3.0 | 48 | 87.1 ± 1.4 (n=2) |
+| agri_tomato | unchanged | 89.8 ± 1.4 (n=2) | 88.8 ± 1.5 (n=2) | -1.0 | 55 | 91.4 ± 0.0 (n=2) |
+| agri_tomato | combined | 91.9 ± 4.3 (n=2) | 89.9 ± 0.7 (n=2) | -2.0 | 55 | 93.9 ± 1.0 (n=2) |
+| banana_annot | unchanged | 74.5 ± 2.6 (n=2) | 82.1 ± 0.7 (n=2) | +7.6 | 67 | 87.0 ± 0.5 (n=2) |
+| banana_annot | combined | 87.1 ± 1.4 (n=2) | 89.7 ± 0.9 (n=2) | +2.6 | 67 | 93.1 ± 0.1 (n=2) |
+| banana_bd | unchanged | 74.6 ± 2.7 (n=2) | 79.6 ± 0.5 (n=2) | +5.0 | 80 | 82.8 ± 0.5 (n=2) |
+| banana_bd | combined | 74.7 ± 2.3 (n=2) | 80.7 ± 1.7 (n=2) | +6.1 | 80 | 83.7 ± 1.6 (n=2) |
+| banana_id | unchanged | 58.9 ± 0.8 (n=2) | 62.5 ± 1.4 (n=2) | +3.6 | 83 | 65.6 ± 0.1 (n=2) |
+| banana_id | combined | 60.3 ± 1.3 (n=2) | 64.2 ± 1.3 (n=2) | +4.0 | 83 | 67.4 ± 1.6 (n=2) |
+| laboro | unchanged | 58.8 ± 1.6 (n=2) | 57.9 ± 0.9 (n=2) | -0.9 | 99 | 59.0 ± 1.4 (n=2) |
+| laboro | combined | 60.7 ± 3.1 (n=2) | 65.3 ± 0.6 (n=2) | +4.5 | 99 | 67.5 ± 0.5 (n=2) |
+| tomato | unchanged | 53.0 ± 1.4 (n=2) | 58.2 ± 1.6 (n=2) | +5.2 | 65 | 69.6 ± 3.8 (n=2) |
+| tomato | combined | 51.5 ± 1.6 (n=2) | 53.4 ± 1.4 (n=2) | +2.0 | 65 | 67.2 ± 0.2 (n=2) |
+| tomato_bd | unchanged | 74.9 ± 0.9 (n=2) | 83.9 ± 0.3 (n=2) | +9.0 | 88 | 88.7 ± 0.1 (n=2) |
+| tomato_bd | combined | 89.3 ± 2.9 (n=2) | 90.0 ± 1.2 (n=2) | +0.7 | 88 | 92.2 ± 0.7 (n=2) |
+| **Mean of the datasets** | unchanged | 70.4 | 73.6 | +3.2 | | 78.0 |
+| **Mean of the datasets** | combined | 74.8 | 77.4 | +2.6 | | 81.5 |
+
+## 6. Numbers that can stand next to published ones
+
+**BananaImageBD as an unseen dataset, three classes** (green, ripe, overripe; a semi-ripe answer counts as an error; all photos of the dataset, test split included, because this network never saw the dataset). This is the protocol of Ortiz-Mata et al., AgriEngineering 2026, 8, 459, Table 12.
+
+| Model | Photos | Accuracy % | Macro-F1 (3 classes) % | Answered 'semi-ripe' (an error) % | The semi-ripe photos were called unripe / semi-ripe / ripe / spoiled % |
+|---|---|---|---|---|---|
+| Ours, unchanged, BananaImageBD never seen in training | 615 | 88.6 ± 0.5 (n=2) | 89.4 ± 1.5 (n=2) | 2.5 | 23.6 / 32.3 / 43.6 / 0.5 |
+| Ours, combined, BananaImageBD never seen in training | 615 | 90.9 ± 0.5 (n=2) | 91.9 ± 0.1 (n=2) | 2.4 | 11.8 / 26.6 / 61.6 / 0.0 |
+| Published: eight classifiers trained on one Kaggle banana dataset (their Table 12) | 616 | 32.8 to 61.2 | 30.5 to 70.6 | - | - |
+
+Their networks trained on one source with four classes (unripe, ripe, overripe, rotten); ours trained on the other sources of this study with four stages. So the rows show the same test, not the same training.
+
+**BananaImageBD inside training, green and semi-ripe merged into one class** (test photos of this dataset, n = 119): 94.7 ± 1.3 (n=3) %. A GitHub project (RipenessMeter, MobileNetV3-Small, near-duplicates removed) reports 93.9 % on 98 photos with the same merge.
+
+**One network per dataset, every file, random 70 / 10 / 20 split** (the usual protocol in papers; unchanged network; held-out accuracy in %):
+
+| Dataset | Ours, random split of all files | Held-out photos with an exact copy in training % | Ours on those photos | Ours on the held-out photos without a copy | Held-out photos whose fruit is in training % | Ours, split by fruit | Published |
+|---|---|---|---|---|---|---|---|
+| tomato | 92.4 ± 0.8 (n=3) | 41.2 | 97.0 ± 0.5 (n=3) | 89.1 ± 1.5 (n=3) | 98.6 | 87.0 (Run 5) | 96.67 (Inception-v3 features + SVM, Mputu et al. 2024, random 70/10/20 split of the 2,400 files); 92 (XGBoost on fused features, Foods 2026) |
+| banana_bd | 94.9 ± 0.7 (n=3) | 0.2 | 100.0 (n=1) | 94.9 ± 0.7 (n=3) | 2.2 | 93.0 (Run 5) | 97.56 (a GitHub project, split not described); 95.0 (a fine-tuned vision-language model, grouped split) |
+| banana_id | 88.4 ± 0.1 (n=3) | 0.0 | - | 88.4 ± 0.1 (n=3) | 96.9 | 81.6 (Run 5) | 82.7 (the same vision-language model, grouped split) |
+| mango | 95.6 ± 0.4 (n=3) | 0.0 | - | 95.6 ± 0.4 (n=3) | 46.7 | 92.3 (Run 6) | 97.6 (colour features + SVM, Prabhu et al. 2024, on 2,400 samples; the public dataset has 750) |
+
+In this final run the literature-style networks use every file of the dataset (Run 6 left our test photos out). They are separate networks and play no part in the final networks.
+Published numbers: the GitHub and model-card numbers are not peer reviewed; the mango number is on a larger private set of samples and is not comparable.
+
+## 7. Outside tests of the continuous score (photos of kinds that were never trained)
+
+**Bananas photographed every day** (primary sigmoid networks). The score should rise from day to day. These bananas start yellow, so this tests the ripe-to-spoiled half of the scale.
+
+| Bananas with 4 or more usable days | Mean rank correlation of score with day (per banana) | Bananas with a positive correlation % | Mean score, first day | Mean score, last day |
+|---|---|---|---|---|
+| 19 | 0.943 ± 0.016 (n=3) | 100.0 ± 0.0 (n=3) | 1.87 | 3.00 |
+
+**In-between classes.** The class in the middle was never trained. Its score should lie between its two neighbours. 'Order' is the chance that a photo of the later class gets the higher score (50 % = no order, 100 % = always).
+
+| Probe | Model | Photos of the probe | Mean score: earlier class | Mean score: probe | Mean score: later class | Order: probe above earlier % | Order: later above probe % |
+|---|---|---|---|---|---|---|---|
+| semi_fresh_banana (fresh < probe < rotten) | primary, source in training (neighbours: its test photos) | 196 | 2.00 | 2.61 | 3.00 | 96.6 ± 0.2 (n=3) | 92.2 ± 1.9 (n=3) |
+| semi_fresh_banana (fresh < probe < rotten) | unchanged, this source left out | 161 | 1.83 | 2.89 | 2.95 | 94.7 ± 0.5 (n=2) | 52.7 ± 13.4 (n=2) |
+| semi_fresh_banana (fresh < probe < rotten) | combined, this source left out | 161 | 1.79 | 2.94 | 3.00 | 97.2 ± 0.0 (n=2) | 65.7 ± 1.8 (n=2) |
+| semi_fresh_tomato (fresh < probe < rotten) | primary, source in training (neighbours: its test photos) | 290 | 2.00 | 2.24 | 2.93 | 89.0 ± 2.6 (n=3) | 95.6 ± 1.5 (n=3) |
+| semi_fresh_tomato (fresh < probe < rotten) | unchanged, this source left out | 231 | 2.06 | 2.30 | 2.82 | 69.0 ± 2.0 (n=2) | 87.8 ± 1.0 (n=2) |
+| semi_fresh_tomato (fresh < probe < rotten) | combined, this source left out | 231 | 2.06 | 2.32 | 2.84 | 75.2 ± 1.3 (n=2) | 87.8 ± 0.6 (n=2) |
+| tomato_mature (immature < probe < fresh) | primary, source in training (neighbours: its test photos) (background differs between the classes) | 498 | 0.00 | 0.46 | 2.03 | 99.8 ± 0.0 (n=3) | 95.6 ± 2.5 (n=3) |
+| tomato_mature (immature < probe < fresh) | unchanged, this source left out | 460 | 0.10 | 1.02 | 2.30 | 95.9 ± 0.1 (n=2) | 91.6 ± 1.6 (n=2) |
+| tomato_mature (immature < probe < fresh) | combined, this source left out | 460 | 0.09 | 1.15 | 2.12 | 97.7 ± 0.2 (n=2) | 93.9 ± 0.7 (n=2) |
+
+tomato_mature: in tomato_bd the unripe and the 'mature' tomatoes are on the plant, the fresh and rotten ones on a table. A network that trained on tomato_bd can read the background, so only the rows 'this source left out' are a clean test for it.
+
+## Notes
+
+- The test photos were never used for training, for early stopping, for choosing a setting, or for the rule that named the primary configuration. Their numbers were computed once, in cell 21 of this run. The only exception are the separate literature-style networks of section 6: they split every file of one dataset at random, as papers do, so they also train on photos of our test split. They feed nothing else.
+- Early stopping used the validation photos. The 'included' column of section 4 and all of sections 1 to 3 are test numbers; section 4 'left out', section 5 and the rule use photos outside the test split.
+- The trained final networks are stored as files in the folder models_run7 of the notebook output (not inside the zip).
+- Every single answer of every network is in predictions.csv, final_probabilities.npz and lodo_probabilities.npz, so further tables can be made without a new run.
+- Laboro Tomato has a non-commercial licence (CC BY-NC-SA 4.0).
+- Skipped for time: nothing
+- Errors: none
