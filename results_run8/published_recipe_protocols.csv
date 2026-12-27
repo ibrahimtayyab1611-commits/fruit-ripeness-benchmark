@@ -1,0 +1,50 @@
+dataset,protocol,seed,C,n_train,n_heldout,accuracy,copy_share,accuracy_copies,accuracy_no_copy,same_fruit_share
+tomato,random split of every file,42,10,1680,480,0.9145833333333333,0.40625,0.9948717948717949,0.8596491228070176,0.9833333333333333
+tomato,"random split, exact copies removed",42,1,1088,312,0.8012820512820513,0.0,,0.8012820512820513,0.9519230769230769
+tomato,random split of every file,43,10,1680,480,0.9270833333333334,0.4083333333333333,0.9948979591836735,0.8802816901408451,0.9916666666666667
+tomato,"random split, exact copies removed",43,10,1088,312,0.8493589743589743,0.0,,0.8493589743589743,0.9583333333333334
+tomato,random split of every file,44,1,1680,480,0.9,0.42083333333333334,0.9653465346534653,0.8525179856115108,0.9833333333333333
+tomato,"random split, exact copies removed",44,100,1088,312,0.8557692307692307,0.0,,0.8557692307692307,0.9647435897435898
+tomato,split by fruit (our split),0,10,1161,222,0.8378378378378378,,,,
+tomato,other source: agri_tomato,0,10,1161,748,0.2606951871657754,,,,
+tomato,other source: laboro,0,10,1161,1915,0.0,,,,
+tomato,other source: tomato_bd,0,10,1161,2015,0.284863523573201,,,,
+banana_bd,random split of every file,42,10,574,164,0.8597560975609756,0.006097560975609756,0.0,0.8650306748466258,0.012195121951219513
+banana_bd,"random split, exact copies removed",42,10,572,164,0.8536585365853658,0.0,,0.8536585365853658,0.018292682926829267
+banana_bd,random split of every file,43,1,574,164,0.8963414634146342,0.0,,0.8963414634146342,0.036585365853658534
+banana_bd,"random split, exact copies removed",43,1,572,164,0.8719512195121951,0.0,,0.8719512195121951,0.03048780487804878
+banana_bd,random split of every file,44,10,574,164,0.8536585365853658,0.0,,0.8536585365853658,0.018292682926829267
+banana_bd,"random split, exact copies removed",44,1,572,164,0.8597560975609756,0.0,,0.8597560975609756,0.024390243902439025
+banana_bd,split by fruit (our split),0,1,596,119,0.8739495798319328,,,,
+banana_bd,other source: agri_banana,0,1,596,417,0.829736211031175,,,,
+banana_bd,other source: banana_annot,0,1,596,713,0.5035063113604488,,,,
+banana_bd,other source: banana_id,0,1,596,1700,0.3411764705882353,,,,
+banana_id,random split of every file,42,10,1372,392,0.7806122448979592,0.0,,0.7806122448979592,0.9770408163265306
+banana_id,"random split, exact copies removed",42,10,1372,392,0.7806122448979592,0.0,,0.7806122448979592,0.9770408163265306
+banana_id,random split of every file,43,100,1372,392,0.7397959183673469,0.0,,0.7397959183673469,0.9566326530612245
+banana_id,"random split, exact copies removed",43,100,1372,392,0.7397959183673469,0.0,,0.7397959183673469,0.9566326530612245
+banana_id,random split of every file,44,10,1372,392,0.75,0.0,,0.75,0.9744897959183674
+banana_id,"random split, exact copies removed",44,10,1372,392,0.75,0.0,,0.75,0.9744897959183674
+banana_id,split by fruit (our split),0,10,1396,260,0.7461538461538462,,,,
+banana_id,other source: agri_banana,0,10,1396,417,0.7482014388489209,,,,
+banana_id,other source: banana_annot,0,10,1396,713,0.5834502103786816,,,,
+banana_id,other source: banana_bd,0,10,1396,699,0.5650929899856938,,,,
+mango,random split of every file,42,1,525,150,0.9,0.0,,0.9,0.48
+mango,"random split, exact copies removed",42,10,523,150,0.9066666666666666,0.0,,0.9066666666666666,0.49333333333333335
+mango,random split of every file,43,1,525,150,0.8466666666666667,0.0,,0.8466666666666667,0.48
+mango,"random split, exact copies removed",43,1,523,150,0.84,0.0,,0.84,0.49333333333333335
+mango,random split of every file,44,10,525,150,0.8666666666666667,0.0,,0.8666666666666667,0.44
+mango,"random split, exact copies removed",44,10,523,150,0.84,0.0,,0.84,0.4066666666666667
+mango,split by fruit (our split),0,10,594,79,0.9113924050632911,,,,
+banana_annot,split by fruit (our split),0,1,623,101,0.9207920792079208,,,,
+banana_annot,other source: agri_banana,0,1,623,417,0.7194244604316546,,,,
+banana_annot,other source: banana_bd,0,1,623,699,0.4864091559370529,,,,
+banana_annot,other source: banana_id,0,1,623,1700,0.42,,,,
+tomato_bd,split by fruit (our split),0,10,1576,404,0.9678217821782178,,,,
+tomato_bd,other source: agri_tomato,0,10,1576,748,0.8810160427807486,,,,
+tomato_bd,other source: laboro,0,10,1576,1915,0.5869451697127938,,,,
+tomato_bd,other source: tomato,0,10,1576,1334,0.41679160419790107,,,,
+laboro,split by fruit (our split),0,10,1685,411,0.7785888077858881,,,,
+laboro,other source: agri_tomato,0,10,1685,748,0.17914438502673796,,,,
+laboro,other source: tomato,0,10,1685,1334,0.0734632683658171,,,,
+laboro,other source: tomato_bd,0,10,1685,2015,0.38511166253101736,,,,
