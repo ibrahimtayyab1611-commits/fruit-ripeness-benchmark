@@ -1,0 +1,2179 @@
+model,label,seed,damage,level,value,subset,n,accuracy
+all_sigmoid,"All datasets, sigmoid",42,clean,0,,all,1677,0.9284436493738819
+all_sigmoid,"All datasets, sigmoid",42,clean,0,,old4,655,0.8824427480916031
+all_sigmoid,"All datasets, sigmoid",42,clean,0,,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",42,clean,0,,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",42,clean,0,,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",42,clean,0,,tomato,1015,0.9408866995073891
+all_sigmoid,"All datasets, sigmoid",42,jpeg,1,40.0,all,1677,0.9200954084675015
+all_sigmoid,"All datasets, sigmoid",42,jpeg,1,40.0,old4,655,0.8641221374045801
+all_sigmoid,"All datasets, sigmoid",42,jpeg,1,40.0,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",42,jpeg,1,40.0,banana,587,0.8875638841567292
+all_sigmoid,"All datasets, sigmoid",42,jpeg,1,40.0,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",42,jpeg,1,40.0,tomato,1015,0.9359605911330049
+all_sigmoid,"All datasets, sigmoid",42,jpeg,2,20.0,all,1677,0.9117471675611211
+all_sigmoid,"All datasets, sigmoid",42,jpeg,2,20.0,old4,655,0.850381679389313
+all_sigmoid,"All datasets, sigmoid",42,jpeg,2,20.0,new,1022,0.9510763209393346
+all_sigmoid,"All datasets, sigmoid",42,jpeg,2,20.0,banana,587,0.889267461669506
+all_sigmoid,"All datasets, sigmoid",42,jpeg,2,20.0,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",42,jpeg,2,20.0,tomato,1015,0.9221674876847291
+all_sigmoid,"All datasets, sigmoid",42,jpeg,3,10.0,all,1677,0.8765652951699463
+all_sigmoid,"All datasets, sigmoid",42,jpeg,3,10.0,old4,655,0.7908396946564885
+all_sigmoid,"All datasets, sigmoid",42,jpeg,3,10.0,new,1022,0.9315068493150684
+all_sigmoid,"All datasets, sigmoid",42,jpeg,3,10.0,banana,587,0.8551959114139693
+all_sigmoid,"All datasets, sigmoid",42,jpeg,3,10.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",42,jpeg,3,10.0,tomato,1015,0.8817733990147784
+all_sigmoid,"All datasets, sigmoid",42,jpeg,4,5.0,all,1677,0.7614788312462731
+all_sigmoid,"All datasets, sigmoid",42,jpeg,4,5.0,old4,655,0.6885496183206107
+all_sigmoid,"All datasets, sigmoid",42,jpeg,4,5.0,new,1022,0.8082191780821918
+all_sigmoid,"All datasets, sigmoid",42,jpeg,4,5.0,banana,587,0.7614991482112436
+all_sigmoid,"All datasets, sigmoid",42,jpeg,4,5.0,mango,75,0.9066666666666666
+all_sigmoid,"All datasets, sigmoid",42,jpeg,4,5.0,tomato,1015,0.7507389162561576
+all_sigmoid,"All datasets, sigmoid",42,pixelate,1,2.0,all,1677,0.9218843172331544
+all_sigmoid,"All datasets, sigmoid",42,pixelate,1,2.0,old4,655,0.8748091603053435
+all_sigmoid,"All datasets, sigmoid",42,pixelate,1,2.0,new,1022,0.952054794520548
+all_sigmoid,"All datasets, sigmoid",42,pixelate,1,2.0,banana,587,0.899488926746167
+all_sigmoid,"All datasets, sigmoid",42,pixelate,1,2.0,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",42,pixelate,1,2.0,tomato,1015,0.9330049261083744
+all_sigmoid,"All datasets, sigmoid",42,pixelate,2,4.0,all,1677,0.9028026237328562
+all_sigmoid,"All datasets, sigmoid",42,pixelate,2,4.0,old4,655,0.8412213740458016
+all_sigmoid,"All datasets, sigmoid",42,pixelate,2,4.0,new,1022,0.9422700587084148
+all_sigmoid,"All datasets, sigmoid",42,pixelate,2,4.0,banana,587,0.8654173764906303
+all_sigmoid,"All datasets, sigmoid",42,pixelate,2,4.0,mango,75,0.9866666666666667
+all_sigmoid,"All datasets, sigmoid",42,pixelate,2,4.0,tomato,1015,0.9182266009852217
+all_sigmoid,"All datasets, sigmoid",42,pixelate,3,8.0,all,1677,0.7847346451997614
+all_sigmoid,"All datasets, sigmoid",42,pixelate,3,8.0,old4,655,0.7374045801526717
+all_sigmoid,"All datasets, sigmoid",42,pixelate,3,8.0,new,1022,0.815068493150685
+all_sigmoid,"All datasets, sigmoid",42,pixelate,3,8.0,banana,587,0.7223168654173765
+all_sigmoid,"All datasets, sigmoid",42,pixelate,3,8.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",42,pixelate,3,8.0,tomato,1015,0.8068965517241379
+all_sigmoid,"All datasets, sigmoid",42,pixelate,4,16.0,all,1677,0.6416219439475254
+all_sigmoid,"All datasets, sigmoid",42,pixelate,4,16.0,old4,655,0.6351145038167939
+all_sigmoid,"All datasets, sigmoid",42,pixelate,4,16.0,new,1022,0.6457925636007827
+all_sigmoid,"All datasets, sigmoid",42,pixelate,4,16.0,banana,587,0.5281090289608177
+all_sigmoid,"All datasets, sigmoid",42,pixelate,4,16.0,mango,75,0.9066666666666666
+all_sigmoid,"All datasets, sigmoid",42,pixelate,4,16.0,tomato,1015,0.6876847290640394
+all_sigmoid,"All datasets, sigmoid",42,blur,1,1.0,all,1677,0.9218843172331544
+all_sigmoid,"All datasets, sigmoid",42,blur,1,1.0,old4,655,0.8717557251908397
+all_sigmoid,"All datasets, sigmoid",42,blur,1,1.0,new,1022,0.9540117416829745
+all_sigmoid,"All datasets, sigmoid",42,blur,1,1.0,banana,587,0.9063032367972743
+all_sigmoid,"All datasets, sigmoid",42,blur,1,1.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",42,blur,1,1.0,tomato,1015,0.9310344827586207
+all_sigmoid,"All datasets, sigmoid",42,blur,2,2.0,all,1677,0.9105545617173524
+all_sigmoid,"All datasets, sigmoid",42,blur,2,2.0,old4,655,0.850381679389313
+all_sigmoid,"All datasets, sigmoid",42,blur,2,2.0,new,1022,0.949119373776908
+all_sigmoid,"All datasets, sigmoid",42,blur,2,2.0,banana,587,0.8875638841567292
+all_sigmoid,"All datasets, sigmoid",42,blur,2,2.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",42,blur,2,2.0,tomato,1015,0.9192118226600985
+all_sigmoid,"All datasets, sigmoid",42,blur,3,4.0,all,1677,0.8694096601073346
+all_sigmoid,"All datasets, sigmoid",42,blur,3,4.0,old4,655,0.7847328244274809
+all_sigmoid,"All datasets, sigmoid",42,blur,3,4.0,new,1022,0.923679060665362
+all_sigmoid,"All datasets, sigmoid",42,blur,3,4.0,banana,587,0.8091993185689949
+all_sigmoid,"All datasets, sigmoid",42,blur,3,4.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",42,blur,3,4.0,tomato,1015,0.896551724137931
+all_sigmoid,"All datasets, sigmoid",42,blur,4,6.0,all,1677,0.8044126416219439
+all_sigmoid,"All datasets, sigmoid",42,blur,4,6.0,old4,655,0.6992366412213741
+all_sigmoid,"All datasets, sigmoid",42,blur,4,6.0,new,1022,0.8718199608610567
+all_sigmoid,"All datasets, sigmoid",42,blur,4,6.0,banana,587,0.7291311754684838
+all_sigmoid,"All datasets, sigmoid",42,blur,4,6.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",42,blur,4,6.0,tomato,1015,0.8354679802955665
+all_sigmoid,"All datasets, sigmoid",42,dark,1,0.8,all,1677,0.9272510435301133
+all_sigmoid,"All datasets, sigmoid",42,dark,1,0.8,old4,655,0.8748091603053435
+all_sigmoid,"All datasets, sigmoid",42,dark,1,0.8,new,1022,0.9608610567514677
+all_sigmoid,"All datasets, sigmoid",42,dark,1,0.8,banana,587,0.9028960817717206
+all_sigmoid,"All datasets, sigmoid",42,dark,1,0.8,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",42,dark,1,0.8,tomato,1015,0.941871921182266
+all_sigmoid,"All datasets, sigmoid",42,dark,2,0.6,all,1677,0.9242695289206917
+all_sigmoid,"All datasets, sigmoid",42,dark,2,0.6,old4,655,0.8702290076335878
+all_sigmoid,"All datasets, sigmoid",42,dark,2,0.6,new,1022,0.958904109589041
+all_sigmoid,"All datasets, sigmoid",42,dark,2,0.6,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",42,dark,2,0.6,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",42,dark,2,0.6,tomato,1015,0.9408866995073891
+all_sigmoid,"All datasets, sigmoid",42,dark,3,0.4,all,1677,0.9200954084675015
+all_sigmoid,"All datasets, sigmoid",42,dark,3,0.4,old4,655,0.8641221374045801
+all_sigmoid,"All datasets, sigmoid",42,dark,3,0.4,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",42,dark,3,0.4,banana,587,0.8875638841567292
+all_sigmoid,"All datasets, sigmoid",42,dark,3,0.4,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",42,dark,3,0.4,tomato,1015,0.9369458128078818
+all_sigmoid,"All datasets, sigmoid",42,dark,4,0.25,all,1677,0.915324985092427
+all_sigmoid,"All datasets, sigmoid",42,dark,4,0.25,old4,655,0.8580152671755725
+all_sigmoid,"All datasets, sigmoid",42,dark,4,0.25,new,1022,0.952054794520548
+all_sigmoid,"All datasets, sigmoid",42,dark,4,0.25,banana,587,0.8739352640545145
+all_sigmoid,"All datasets, sigmoid",42,dark,4,0.25,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",42,dark,4,0.25,tomato,1015,0.9359605911330049
+all_sigmoid,"All datasets, sigmoid",42,bright,1,1.25,all,1677,0.9284436493738819
+all_sigmoid,"All datasets, sigmoid",42,bright,1,1.25,old4,655,0.8793893129770992
+all_sigmoid,"All datasets, sigmoid",42,bright,1,1.25,new,1022,0.9598825831702544
+all_sigmoid,"All datasets, sigmoid",42,bright,1,1.25,banana,587,0.899488926746167
+all_sigmoid,"All datasets, sigmoid",42,bright,1,1.25,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",42,bright,1,1.25,tomato,1015,0.941871921182266
+all_sigmoid,"All datasets, sigmoid",42,bright,2,1.5,all,1677,0.9242695289206917
+all_sigmoid,"All datasets, sigmoid",42,bright,2,1.5,old4,655,0.8763358778625954
+all_sigmoid,"All datasets, sigmoid",42,bright,2,1.5,new,1022,0.9549902152641878
+all_sigmoid,"All datasets, sigmoid",42,bright,2,1.5,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",42,bright,2,1.5,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",42,bright,2,1.5,tomato,1015,0.9369458128078818
+all_sigmoid,"All datasets, sigmoid",42,bright,3,1.8,all,1677,0.9093619558735838
+all_sigmoid,"All datasets, sigmoid",42,bright,3,1.8,old4,655,0.8458015267175573
+all_sigmoid,"All datasets, sigmoid",42,bright,3,1.8,new,1022,0.9500978473581213
+all_sigmoid,"All datasets, sigmoid",42,bright,3,1.8,banana,587,0.879045996592845
+all_sigmoid,"All datasets, sigmoid",42,bright,3,1.8,mango,75,0.8933333333333333
+all_sigmoid,"All datasets, sigmoid",42,bright,3,1.8,tomato,1015,0.9280788177339901
+all_sigmoid,"All datasets, sigmoid",42,bright,4,2.2,all,1677,0.8682170542635659
+all_sigmoid,"All datasets, sigmoid",42,bright,4,2.2,old4,655,0.7770992366412214
+all_sigmoid,"All datasets, sigmoid",42,bright,4,2.2,new,1022,0.9266144814090019
+all_sigmoid,"All datasets, sigmoid",42,bright,4,2.2,banana,587,0.8245315161839863
+all_sigmoid,"All datasets, sigmoid",42,bright,4,2.2,mango,75,0.7466666666666667
+all_sigmoid,"All datasets, sigmoid",42,bright,4,2.2,tomato,1015,0.9024630541871921
+all_sigmoid,"All datasets, sigmoid",42,warm,1,0.1,all,1677,0.9296362552176506
+all_sigmoid,"All datasets, sigmoid",42,warm,1,0.1,old4,655,0.8854961832061069
+all_sigmoid,"All datasets, sigmoid",42,warm,1,0.1,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",42,warm,1,0.1,banana,587,0.9028960817717206
+all_sigmoid,"All datasets, sigmoid",42,warm,1,0.1,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",42,warm,1,0.1,tomato,1015,0.9428571428571428
+all_sigmoid,"All datasets, sigmoid",42,warm,2,0.2,all,1677,0.9314251639833036
+all_sigmoid,"All datasets, sigmoid",42,warm,2,0.2,old4,655,0.8900763358778626
+all_sigmoid,"All datasets, sigmoid",42,warm,2,0.2,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",42,warm,2,0.2,banana,587,0.9063032367972743
+all_sigmoid,"All datasets, sigmoid",42,warm,2,0.2,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",42,warm,2,0.2,tomato,1015,0.9438423645320198
+all_sigmoid,"All datasets, sigmoid",42,warm,3,0.3,all,1677,0.9266547406082289
+all_sigmoid,"All datasets, sigmoid",42,warm,3,0.3,old4,655,0.8793893129770992
+all_sigmoid,"All datasets, sigmoid",42,warm,3,0.3,new,1022,0.9569471624266145
+all_sigmoid,"All datasets, sigmoid",42,warm,3,0.3,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",42,warm,3,0.3,mango,75,0.88
+all_sigmoid,"All datasets, sigmoid",42,warm,3,0.3,tomato,1015,0.9428571428571428
+all_sigmoid,"All datasets, sigmoid",42,warm,4,0.4,all,1677,0.9200954084675015
+all_sigmoid,"All datasets, sigmoid",42,warm,4,0.4,old4,655,0.8702290076335878
+all_sigmoid,"All datasets, sigmoid",42,warm,4,0.4,new,1022,0.952054794520548
+all_sigmoid,"All datasets, sigmoid",42,warm,4,0.4,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",42,warm,4,0.4,mango,75,0.8533333333333334
+all_sigmoid,"All datasets, sigmoid",42,warm,4,0.4,tomato,1015,0.9389162561576355
+all_sigmoid,"All datasets, sigmoid",42,cool,1,0.1,all,1677,0.924865831842576
+all_sigmoid,"All datasets, sigmoid",42,cool,1,0.1,old4,655,0.8732824427480916
+all_sigmoid,"All datasets, sigmoid",42,cool,1,0.1,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",42,cool,1,0.1,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",42,cool,1,0.1,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",42,cool,1,0.1,tomato,1015,0.9389162561576355
+all_sigmoid,"All datasets, sigmoid",42,cool,2,0.2,all,1677,0.9230769230769231
+all_sigmoid,"All datasets, sigmoid",42,cool,2,0.2,old4,655,0.8625954198473282
+all_sigmoid,"All datasets, sigmoid",42,cool,2,0.2,new,1022,0.961839530332681
+all_sigmoid,"All datasets, sigmoid",42,cool,2,0.2,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",42,cool,2,0.2,mango,75,0.9066666666666666
+all_sigmoid,"All datasets, sigmoid",42,cool,2,0.2,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",42,cool,3,0.3,all,1677,0.9165175909361956
+all_sigmoid,"All datasets, sigmoid",42,cool,3,0.3,old4,655,0.8488549618320611
+all_sigmoid,"All datasets, sigmoid",42,cool,3,0.3,new,1022,0.9598825831702544
+all_sigmoid,"All datasets, sigmoid",42,cool,3,0.3,banana,587,0.8824531516183987
+all_sigmoid,"All datasets, sigmoid",42,cool,3,0.3,mango,75,0.8933333333333333
+all_sigmoid,"All datasets, sigmoid",42,cool,3,0.3,tomato,1015,0.9379310344827586
+all_sigmoid,"All datasets, sigmoid",42,cool,4,0.4,all,1677,0.8908765652951699
+all_sigmoid,"All datasets, sigmoid",42,cool,4,0.4,old4,655,0.8
+all_sigmoid,"All datasets, sigmoid",42,cool,4,0.4,new,1022,0.949119373776908
+all_sigmoid,"All datasets, sigmoid",42,cool,4,0.4,banana,587,0.8347529812606473
+all_sigmoid,"All datasets, sigmoid",42,cool,4,0.4,mango,75,0.7733333333333333
+all_sigmoid,"All datasets, sigmoid",42,cool,4,0.4,tomato,1015,0.9320197044334976
+all_sigmoid,"All datasets, sigmoid",42,noise,1,8.0,all,1677,0.9284436493738819
+all_sigmoid,"All datasets, sigmoid",42,noise,1,8.0,old4,655,0.8763358778625954
+all_sigmoid,"All datasets, sigmoid",42,noise,1,8.0,new,1022,0.961839530332681
+all_sigmoid,"All datasets, sigmoid",42,noise,1,8.0,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",42,noise,1,8.0,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",42,noise,1,8.0,tomato,1015,0.9458128078817734
+all_sigmoid,"All datasets, sigmoid",42,noise,2,16.0,all,1677,0.9165175909361956
+all_sigmoid,"All datasets, sigmoid",42,noise,2,16.0,old4,655,0.8549618320610687
+all_sigmoid,"All datasets, sigmoid",42,noise,2,16.0,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",42,noise,2,16.0,banana,587,0.8926746166950597
+all_sigmoid,"All datasets, sigmoid",42,noise,2,16.0,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",42,noise,2,16.0,tomato,1015,0.929064039408867
+all_sigmoid,"All datasets, sigmoid",42,noise,3,32.0,all,1677,0.8872987477638641
+all_sigmoid,"All datasets, sigmoid",42,noise,3,32.0,old4,655,0.8106870229007633
+all_sigmoid,"All datasets, sigmoid",42,noise,3,32.0,new,1022,0.9363992172211351
+all_sigmoid,"All datasets, sigmoid",42,noise,3,32.0,banana,587,0.8705281090289608
+all_sigmoid,"All datasets, sigmoid",42,noise,3,32.0,mango,75,0.9066666666666666
+all_sigmoid,"All datasets, sigmoid",42,noise,3,32.0,tomato,1015,0.8955665024630541
+all_sigmoid,"All datasets, sigmoid",42,noise,4,48.0,all,1677,0.8652355396541443
+all_sigmoid,"All datasets, sigmoid",42,noise,4,48.0,old4,655,0.7816793893129771
+all_sigmoid,"All datasets, sigmoid",42,noise,4,48.0,new,1022,0.9187866927592955
+all_sigmoid,"All datasets, sigmoid",42,noise,4,48.0,banana,587,0.8534923339011925
+all_sigmoid,"All datasets, sigmoid",42,noise,4,48.0,mango,75,0.8933333333333333
+all_sigmoid,"All datasets, sigmoid",42,noise,4,48.0,tomato,1015,0.8699507389162562
+all_softmax,"All datasets, softmax",42,clean,0,,all,1677,0.9314251639833036
+all_softmax,"All datasets, softmax",42,clean,0,,old4,655,0.8854961832061069
+all_softmax,"All datasets, softmax",42,clean,0,,new,1022,0.9608610567514677
+all_softmax,"All datasets, softmax",42,clean,0,,banana,587,0.9045996592844975
+all_softmax,"All datasets, softmax",42,clean,0,,mango,75,1.0
+all_softmax,"All datasets, softmax",42,clean,0,,tomato,1015,0.941871921182266
+all_softmax,"All datasets, softmax",42,jpeg,1,40.0,all,1677,0.9200954084675015
+all_softmax,"All datasets, softmax",42,jpeg,1,40.0,old4,655,0.8702290076335878
+all_softmax,"All datasets, softmax",42,jpeg,1,40.0,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",42,jpeg,1,40.0,banana,587,0.8926746166950597
+all_softmax,"All datasets, softmax",42,jpeg,1,40.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,jpeg,1,40.0,tomato,1015,0.9300492610837439
+all_softmax,"All datasets, softmax",42,jpeg,2,20.0,all,1677,0.9087656529516994
+all_softmax,"All datasets, softmax",42,jpeg,2,20.0,old4,655,0.8473282442748091
+all_softmax,"All datasets, softmax",42,jpeg,2,20.0,new,1022,0.9481409001956947
+all_softmax,"All datasets, softmax",42,jpeg,2,20.0,banana,587,0.868824531516184
+all_softmax,"All datasets, softmax",42,jpeg,2,20.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",42,jpeg,2,20.0,tomato,1015,0.9261083743842364
+all_softmax,"All datasets, softmax",42,jpeg,3,10.0,all,1677,0.8706022659511031
+all_softmax,"All datasets, softmax",42,jpeg,3,10.0,old4,655,0.7770992366412214
+all_softmax,"All datasets, softmax",42,jpeg,3,10.0,new,1022,0.9305283757338552
+all_softmax,"All datasets, softmax",42,jpeg,3,10.0,banana,587,0.8330494037478705
+all_softmax,"All datasets, softmax",42,jpeg,3,10.0,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",42,jpeg,3,10.0,tomato,1015,0.8866995073891626
+all_softmax,"All datasets, softmax",42,jpeg,4,5.0,all,1677,0.7686344663088849
+all_softmax,"All datasets, softmax",42,jpeg,4,5.0,old4,655,0.6702290076335878
+all_softmax,"All datasets, softmax",42,jpeg,4,5.0,new,1022,0.8317025440313112
+all_softmax,"All datasets, softmax",42,jpeg,4,5.0,banana,587,0.7495741056218058
+all_softmax,"All datasets, softmax",42,jpeg,4,5.0,mango,75,0.92
+all_softmax,"All datasets, softmax",42,jpeg,4,5.0,tomato,1015,0.7684729064039408
+all_softmax,"All datasets, softmax",42,pixelate,1,2.0,all,1677,0.9278473464519976
+all_softmax,"All datasets, softmax",42,pixelate,1,2.0,old4,655,0.8778625954198473
+all_softmax,"All datasets, softmax",42,pixelate,1,2.0,new,1022,0.9598825831702544
+all_softmax,"All datasets, softmax",42,pixelate,1,2.0,banana,587,0.8943781942078365
+all_softmax,"All datasets, softmax",42,pixelate,1,2.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,pixelate,1,2.0,tomato,1015,0.941871921182266
+all_softmax,"All datasets, softmax",42,pixelate,2,4.0,all,1677,0.9081693500298151
+all_softmax,"All datasets, softmax",42,pixelate,2,4.0,old4,655,0.8580152671755725
+all_softmax,"All datasets, softmax",42,pixelate,2,4.0,new,1022,0.9403131115459883
+all_softmax,"All datasets, softmax",42,pixelate,2,4.0,banana,587,0.8756388415672913
+all_softmax,"All datasets, softmax",42,pixelate,2,4.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",42,pixelate,2,4.0,tomato,1015,0.9211822660098522
+all_softmax,"All datasets, softmax",42,pixelate,3,8.0,all,1677,0.7835420393559929
+all_softmax,"All datasets, softmax",42,pixelate,3,8.0,old4,655,0.7267175572519083
+all_softmax,"All datasets, softmax",42,pixelate,3,8.0,new,1022,0.8199608610567515
+all_softmax,"All datasets, softmax",42,pixelate,3,8.0,banana,587,0.747870528109029
+all_softmax,"All datasets, softmax",42,pixelate,3,8.0,mango,75,0.96
+all_softmax,"All datasets, softmax",42,pixelate,3,8.0,tomato,1015,0.7911330049261084
+all_softmax,"All datasets, softmax",42,pixelate,4,16.0,all,1677,0.6833631484794276
+all_softmax,"All datasets, softmax",42,pixelate,4,16.0,old4,655,0.6396946564885496
+all_softmax,"All datasets, softmax",42,pixelate,4,16.0,new,1022,0.7113502935420744
+all_softmax,"All datasets, softmax",42,pixelate,4,16.0,banana,587,0.6286201022146508
+all_softmax,"All datasets, softmax",42,pixelate,4,16.0,mango,75,0.7866666666666666
+all_softmax,"All datasets, softmax",42,pixelate,4,16.0,tomato,1015,0.7073891625615764
+all_softmax,"All datasets, softmax",42,blur,1,1.0,all,1677,0.9266547406082289
+all_softmax,"All datasets, softmax",42,blur,1,1.0,old4,655,0.8793893129770992
+all_softmax,"All datasets, softmax",42,blur,1,1.0,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",42,blur,1,1.0,banana,587,0.899488926746167
+all_softmax,"All datasets, softmax",42,blur,1,1.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,blur,1,1.0,tomato,1015,0.9369458128078818
+all_softmax,"All datasets, softmax",42,blur,2,2.0,all,1677,0.9069767441860465
+all_softmax,"All datasets, softmax",42,blur,2,2.0,old4,655,0.8534351145038168
+all_softmax,"All datasets, softmax",42,blur,2,2.0,new,1022,0.9412915851272016
+all_softmax,"All datasets, softmax",42,blur,2,2.0,banana,587,0.8722316865417377
+all_softmax,"All datasets, softmax",42,blur,2,2.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",42,blur,2,2.0,tomato,1015,0.9211822660098522
+all_softmax,"All datasets, softmax",42,blur,3,4.0,all,1677,0.8467501490757304
+all_softmax,"All datasets, softmax",42,blur,3,4.0,old4,655,0.783206106870229
+all_softmax,"All datasets, softmax",42,blur,3,4.0,new,1022,0.8874755381604696
+all_softmax,"All datasets, softmax",42,blur,3,4.0,banana,587,0.7955706984667802
+all_softmax,"All datasets, softmax",42,blur,3,4.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",42,blur,3,4.0,tomato,1015,0.8660098522167488
+all_softmax,"All datasets, softmax",42,blur,4,6.0,all,1677,0.7400119260584377
+all_softmax,"All datasets, softmax",42,blur,4,6.0,old4,655,0.7190839694656489
+all_softmax,"All datasets, softmax",42,blur,4,6.0,new,1022,0.7534246575342466
+all_softmax,"All datasets, softmax",42,blur,4,6.0,banana,587,0.6695059625212947
+all_softmax,"All datasets, softmax",42,blur,4,6.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",42,blur,4,6.0,tomato,1015,0.7635467980295566
+all_softmax,"All datasets, softmax",42,dark,1,0.8,all,1677,0.9308288610614192
+all_softmax,"All datasets, softmax",42,dark,1,0.8,old4,655,0.8839694656488549
+all_softmax,"All datasets, softmax",42,dark,1,0.8,new,1022,0.9608610567514677
+all_softmax,"All datasets, softmax",42,dark,1,0.8,banana,587,0.899488926746167
+all_softmax,"All datasets, softmax",42,dark,1,0.8,mango,75,1.0
+all_softmax,"All datasets, softmax",42,dark,1,0.8,tomato,1015,0.9438423645320198
+all_softmax,"All datasets, softmax",42,dark,2,0.6,all,1677,0.9296362552176506
+all_softmax,"All datasets, softmax",42,dark,2,0.6,old4,655,0.8854961832061069
+all_softmax,"All datasets, softmax",42,dark,2,0.6,new,1022,0.9579256360078278
+all_softmax,"All datasets, softmax",42,dark,2,0.6,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",42,dark,2,0.6,mango,75,1.0
+all_softmax,"All datasets, softmax",42,dark,2,0.6,tomato,1015,0.9428571428571428
+all_softmax,"All datasets, softmax",42,dark,3,0.4,all,1677,0.924865831842576
+all_softmax,"All datasets, softmax",42,dark,3,0.4,old4,655,0.8809160305343512
+all_softmax,"All datasets, softmax",42,dark,3,0.4,new,1022,0.9530332681017613
+all_softmax,"All datasets, softmax",42,dark,3,0.4,banana,587,0.8909710391822828
+all_softmax,"All datasets, softmax",42,dark,3,0.4,mango,75,1.0
+all_softmax,"All datasets, softmax",42,dark,3,0.4,tomato,1015,0.9389162561576355
+all_softmax,"All datasets, softmax",42,dark,4,0.25,all,1677,0.9147286821705426
+all_softmax,"All datasets, softmax",42,dark,4,0.25,old4,655,0.8656488549618321
+all_softmax,"All datasets, softmax",42,dark,4,0.25,new,1022,0.9461839530332681
+all_softmax,"All datasets, softmax",42,dark,4,0.25,banana,587,0.8841567291311755
+all_softmax,"All datasets, softmax",42,dark,4,0.25,mango,75,0.96
+all_softmax,"All datasets, softmax",42,dark,4,0.25,tomato,1015,0.929064039408867
+all_softmax,"All datasets, softmax",42,bright,1,1.25,all,1677,0.9296362552176506
+all_softmax,"All datasets, softmax",42,bright,1,1.25,old4,655,0.8809160305343512
+all_softmax,"All datasets, softmax",42,bright,1,1.25,new,1022,0.9608610567514677
+all_softmax,"All datasets, softmax",42,bright,1,1.25,banana,587,0.9028960817717206
+all_softmax,"All datasets, softmax",42,bright,1,1.25,mango,75,1.0
+all_softmax,"All datasets, softmax",42,bright,1,1.25,tomato,1015,0.9399014778325123
+all_softmax,"All datasets, softmax",42,bright,2,1.5,all,1677,0.9218843172331544
+all_softmax,"All datasets, softmax",42,bright,2,1.5,old4,655,0.867175572519084
+all_softmax,"All datasets, softmax",42,bright,2,1.5,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",42,bright,2,1.5,banana,587,0.8875638841567292
+all_softmax,"All datasets, softmax",42,bright,2,1.5,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",42,bright,2,1.5,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",42,bright,3,1.8,all,1677,0.8932617769827073
+all_softmax,"All datasets, softmax",42,bright,3,1.8,old4,655,0.8213740458015267
+all_softmax,"All datasets, softmax",42,bright,3,1.8,new,1022,0.9393346379647749
+all_softmax,"All datasets, softmax",42,bright,3,1.8,banana,587,0.858603066439523
+all_softmax,"All datasets, softmax",42,bright,3,1.8,mango,75,0.8266666666666667
+all_softmax,"All datasets, softmax",42,bright,3,1.8,tomato,1015,0.9182266009852217
+all_softmax,"All datasets, softmax",42,bright,4,2.2,all,1677,0.8491353607632678
+all_softmax,"All datasets, softmax",42,bright,4,2.2,old4,655,0.749618320610687
+all_softmax,"All datasets, softmax",42,bright,4,2.2,new,1022,0.9129158512720157
+all_softmax,"All datasets, softmax",42,bright,4,2.2,banana,587,0.7938671209540034
+all_softmax,"All datasets, softmax",42,bright,4,2.2,mango,75,0.8266666666666667
+all_softmax,"All datasets, softmax",42,bright,4,2.2,tomato,1015,0.8827586206896552
+all_softmax,"All datasets, softmax",42,warm,1,0.1,all,1677,0.9296362552176506
+all_softmax,"All datasets, softmax",42,warm,1,0.1,old4,655,0.8824427480916031
+all_softmax,"All datasets, softmax",42,warm,1,0.1,new,1022,0.9598825831702544
+all_softmax,"All datasets, softmax",42,warm,1,0.1,banana,587,0.899488926746167
+all_softmax,"All datasets, softmax",42,warm,1,0.1,mango,75,1.0
+all_softmax,"All datasets, softmax",42,warm,1,0.1,tomato,1015,0.941871921182266
+all_softmax,"All datasets, softmax",42,warm,2,0.2,all,1677,0.9266547406082289
+all_softmax,"All datasets, softmax",42,warm,2,0.2,old4,655,0.8732824427480916
+all_softmax,"All datasets, softmax",42,warm,2,0.2,new,1022,0.9608610567514677
+all_softmax,"All datasets, softmax",42,warm,2,0.2,banana,587,0.8926746166950597
+all_softmax,"All datasets, softmax",42,warm,2,0.2,mango,75,1.0
+all_softmax,"All datasets, softmax",42,warm,2,0.2,tomato,1015,0.9408866995073891
+all_softmax,"All datasets, softmax",42,warm,3,0.3,all,1677,0.9159212880143113
+all_softmax,"All datasets, softmax",42,warm,3,0.3,old4,655,0.8549618320610687
+all_softmax,"All datasets, softmax",42,warm,3,0.3,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",42,warm,3,0.3,banana,587,0.8756388415672913
+all_softmax,"All datasets, softmax",42,warm,3,0.3,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",42,warm,3,0.3,tomato,1015,0.9339901477832512
+all_softmax,"All datasets, softmax",42,warm,4,0.4,all,1677,0.9081693500298151
+all_softmax,"All datasets, softmax",42,warm,4,0.4,old4,655,0.8366412213740458
+all_softmax,"All datasets, softmax",42,warm,4,0.4,new,1022,0.9540117416829745
+all_softmax,"All datasets, softmax",42,warm,4,0.4,banana,587,0.8568994889267462
+all_softmax,"All datasets, softmax",42,warm,4,0.4,mango,75,0.9333333333333333
+all_softmax,"All datasets, softmax",42,warm,4,0.4,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",42,cool,1,0.1,all,1677,0.9278473464519976
+all_softmax,"All datasets, softmax",42,cool,1,0.1,old4,655,0.8809160305343512
+all_softmax,"All datasets, softmax",42,cool,1,0.1,new,1022,0.9579256360078278
+all_softmax,"All datasets, softmax",42,cool,1,0.1,banana,587,0.9011925042589438
+all_softmax,"All datasets, softmax",42,cool,1,0.1,mango,75,1.0
+all_softmax,"All datasets, softmax",42,cool,1,0.1,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",42,cool,2,0.2,all,1677,0.9224806201550387
+all_softmax,"All datasets, softmax",42,cool,2,0.2,old4,655,0.8595419847328244
+all_softmax,"All datasets, softmax",42,cool,2,0.2,new,1022,0.9628180039138943
+all_softmax,"All datasets, softmax",42,cool,2,0.2,banana,587,0.889267461669506
+all_softmax,"All datasets, softmax",42,cool,2,0.2,mango,75,0.92
+all_softmax,"All datasets, softmax",42,cool,2,0.2,tomato,1015,0.941871921182266
+all_softmax,"All datasets, softmax",42,cool,3,0.3,all,1677,0.9063804412641622
+all_softmax,"All datasets, softmax",42,cool,3,0.3,old4,655,0.8259541984732824
+all_softmax,"All datasets, softmax",42,cool,3,0.3,new,1022,0.9579256360078278
+all_softmax,"All datasets, softmax",42,cool,3,0.3,banana,587,0.8620102214650767
+all_softmax,"All datasets, softmax",42,cool,3,0.3,mango,75,0.8533333333333334
+all_softmax,"All datasets, softmax",42,cool,3,0.3,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",42,cool,4,0.4,all,1677,0.8831246273106739
+all_softmax,"All datasets, softmax",42,cool,4,0.4,old4,655,0.7862595419847328
+all_softmax,"All datasets, softmax",42,cool,4,0.4,new,1022,0.9452054794520548
+all_softmax,"All datasets, softmax",42,cool,4,0.4,banana,587,0.8245315161839863
+all_softmax,"All datasets, softmax",42,cool,4,0.4,mango,75,0.76
+all_softmax,"All datasets, softmax",42,cool,4,0.4,tomato,1015,0.9261083743842364
+all_softmax,"All datasets, softmax",42,noise,1,8.0,all,1677,0.9266547406082289
+all_softmax,"All datasets, softmax",42,noise,1,8.0,old4,655,0.8839694656488549
+all_softmax,"All datasets, softmax",42,noise,1,8.0,new,1022,0.9540117416829745
+all_softmax,"All datasets, softmax",42,noise,1,8.0,banana,587,0.9011925042589438
+all_softmax,"All datasets, softmax",42,noise,1,8.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,noise,1,8.0,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",42,noise,2,16.0,all,1677,0.9212880143112702
+all_softmax,"All datasets, softmax",42,noise,2,16.0,old4,655,0.8732824427480916
+all_softmax,"All datasets, softmax",42,noise,2,16.0,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",42,noise,2,16.0,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",42,noise,2,16.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,noise,2,16.0,tomato,1015,0.929064039408867
+all_softmax,"All datasets, softmax",42,noise,3,32.0,all,1677,0.8878950506857484
+all_softmax,"All datasets, softmax",42,noise,3,32.0,old4,655,0.8305343511450382
+all_softmax,"All datasets, softmax",42,noise,3,32.0,new,1022,0.9246575342465754
+all_softmax,"All datasets, softmax",42,noise,3,32.0,banana,587,0.8671209540034072
+all_softmax,"All datasets, softmax",42,noise,3,32.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,noise,3,32.0,tomato,1015,0.8916256157635468
+all_softmax,"All datasets, softmax",42,noise,4,48.0,all,1677,0.8670244484197973
+all_softmax,"All datasets, softmax",42,noise,4,48.0,old4,655,0.8198473282442749
+all_softmax,"All datasets, softmax",42,noise,4,48.0,new,1022,0.8972602739726028
+all_softmax,"All datasets, softmax",42,noise,4,48.0,banana,587,0.8603066439522998
+all_softmax,"All datasets, softmax",42,noise,4,48.0,mango,75,1.0
+all_softmax,"All datasets, softmax",42,noise,4,48.0,tomato,1015,0.8610837438423645
+old4_sigmoid,"Four old datasets only, sigmoid",42,clean,0,,all,1677,0.7251043530113298
+old4_sigmoid,"Four old datasets only, sigmoid",42,clean,0,,old4,655,0.8977099236641222
+old4_sigmoid,"Four old datasets only, sigmoid",42,clean,0,,new,1022,0.6144814090019569
+old4_sigmoid,"Four old datasets only, sigmoid",42,clean,0,,banana,587,0.8926746166950597
+old4_sigmoid,"Four old datasets only, sigmoid",42,clean,0,,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",42,clean,0,,tomato,1015,0.6078817733990147
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,1,40.0,all,1677,0.731067382230173
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,1,40.0,old4,655,0.8854961832061069
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,1,40.0,new,1022,0.6320939334637965
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,1,40.0,banana,587,0.8739352640545145
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,1,40.0,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,1,40.0,tomato,1015,0.6285714285714286
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,2,20.0,all,1677,0.7233154442456768
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,2,20.0,old4,655,0.8702290076335878
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,2,20.0,new,1022,0.6291585127201565
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,2,20.0,banana,587,0.8534923339011925
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,2,20.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,2,20.0,tomato,1015,0.6295566502463055
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,3,10.0,all,1677,0.7018485390578414
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,3,10.0,old4,655,0.8244274809160306
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,3,10.0,new,1022,0.6232876712328768
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,3,10.0,banana,587,0.8040885860306644
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,3,10.0,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,3,10.0,tomato,1015,0.6236453201970443
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,4,5.0,all,1677,0.6589147286821705
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,4,5.0,old4,655,0.6916030534351145
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,4,5.0,new,1022,0.6379647749510763
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,4,5.0,banana,587,0.686541737649063
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,4,5.0,mango,75,0.9333333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",42,jpeg,4,5.0,tomato,1015,0.6226600985221675
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,1,2.0,all,1677,0.7447823494335122
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,1,2.0,old4,655,0.8916030534351145
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,1,2.0,new,1022,0.6506849315068494
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,1,2.0,banana,587,0.8841567291311755
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,1,2.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,1,2.0,tomato,1015,0.6463054187192119
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,2,4.0,all,1677,0.7620751341681574
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,2,4.0,old4,655,0.8564885496183207
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,2,4.0,new,1022,0.7015655577299413
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,2,4.0,banana,587,0.848381601362862
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,2,4.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,2,4.0,tomato,1015,0.696551724137931
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,3,8.0,all,1677,0.6410256410256411
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,3,8.0,old4,655,0.6977099236641221
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,3,8.0,new,1022,0.6046966731898239
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,3,8.0,banana,587,0.6592844974446337
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,3,8.0,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,3,8.0,tomato,1015,0.6078817733990147
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,4,16.0,all,1677,0.5396541443053071
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,4,16.0,old4,655,0.5587786259541985
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,4,16.0,new,1022,0.5273972602739726
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,4,16.0,banana,587,0.42589437819420783
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,4,16.0,mango,75,0.8933333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",42,pixelate,4,16.0,tomato,1015,0.5793103448275863
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,1,1.0,all,1677,0.7280858676207513
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,1,1.0,old4,655,0.8931297709923665
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,1,1.0,new,1022,0.6223091976516634
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,1,1.0,banana,587,0.889267461669506
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,1,1.0,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,1,1.0,tomato,1015,0.6147783251231527
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,2,2.0,all,1677,0.7435897435897436
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,2,2.0,old4,655,0.8656488549618321
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,2,2.0,new,1022,0.6653620352250489
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,2,2.0,banana,587,0.8568994889267462
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,2,2.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,2,2.0,tomato,1015,0.6610837438423646
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,3,4.0,all,1677,0.7113893858079905
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,3,4.0,old4,655,0.7786259541984732
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,3,4.0,new,1022,0.6682974559686888
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,3,4.0,banana,587,0.7717206132879046
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,3,4.0,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,3,4.0,tomato,1015,0.6591133004926109
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,4,6.0,all,1677,0.6923076923076923
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,4,6.0,old4,655,0.7083969465648855
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,4,6.0,new,1022,0.6819960861056752
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,4,6.0,banana,587,0.7103918228279387
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,4,6.0,mango,75,0.92
+old4_sigmoid,"Four old datasets only, sigmoid",42,blur,4,6.0,tomato,1015,0.6650246305418719
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,1,0.8,all,1677,0.7233154442456768
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,1,0.8,old4,655,0.8946564885496183
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,1,0.8,new,1022,0.6135029354207436
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,1,0.8,banana,587,0.8943781942078365
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,1,0.8,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,1,0.8,tomato,1015,0.6049261083743842
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,2,0.6,all,1677,0.7173524150268337
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,2,0.6,old4,655,0.8870229007633588
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,2,0.6,new,1022,0.6086105675146771
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,2,0.6,banana,587,0.8926746166950597
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,2,0.6,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,2,0.6,tomato,1015,0.5970443349753695
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,3,0.4,all,1677,0.7149672033392963
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,3,0.4,old4,655,0.8793893129770992
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,3,0.4,new,1022,0.6095890410958904
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,3,0.4,banana,587,0.8807495741056218
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,3,0.4,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,3,0.4,tomato,1015,0.5990147783251232
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,4,0.25,all,1677,0.7137745974955277
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,4,0.25,old4,655,0.8702290076335878
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,4,0.25,new,1022,0.6135029354207436
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,4,0.25,banana,587,0.8603066439522998
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,4,0.25,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,dark,4,0.25,tomato,1015,0.6088669950738916
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,1,1.25,all,1677,0.7233154442456768
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,1,1.25,old4,655,0.8946564885496183
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,1,1.25,new,1022,0.6135029354207436
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,1,1.25,banana,587,0.8824531516183987
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,1,1.25,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,1,1.25,tomato,1015,0.6128078817733991
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,2,1.5,all,1677,0.7322599880739415
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,2,1.5,old4,655,0.8839694656488549
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,2,1.5,new,1022,0.6350293542074364
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,2,1.5,banana,587,0.8739352640545145
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,2,1.5,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,2,1.5,tomato,1015,0.6315270935960591
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,3,1.8,all,1677,0.7197376267143709
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,3,1.8,old4,655,0.8549618320610687
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,3,1.8,new,1022,0.6330724070450098
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,3,1.8,banana,587,0.8466780238500852
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,3,1.8,mango,75,0.9333333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,3,1.8,tomato,1015,0.6305418719211823
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,4,2.2,all,1677,0.669051878354204
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,4,2.2,old4,655,0.7572519083969466
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,4,2.2,new,1022,0.6125244618395304
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,4,2.2,banana,587,0.7632027257240205
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,4,2.2,mango,75,0.7066666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,bright,4,2.2,tomato,1015,0.6118226600985222
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,1,0.1,all,1677,0.7125819916517591
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,1,0.1,old4,655,0.8885496183206106
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,1,0.1,new,1022,0.5998043052837574
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,1,0.1,banana,587,0.8875638841567292
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,1,0.1,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,1,0.1,tomato,1015,0.5901477832512315
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,2,0.2,all,1677,0.7042337507453786
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,2,0.2,old4,655,0.8870229007633588
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,2,0.2,new,1022,0.5870841487279843
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,2,0.2,banana,587,0.8841567291311755
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,2,0.2,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,2,0.2,tomato,1015,0.5793103448275863
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,3,0.3,all,1677,0.6905187835420393
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,3,0.3,old4,655,0.8870229007633588
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,3,0.3,new,1022,0.5645792563600783
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,3,0.3,banana,587,0.8807495741056218
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,3,0.3,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,3,0.3,tomato,1015,0.5596059113300492
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,4,0.4,all,1677,0.6768038163387
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,4,0.4,old4,655,0.8625954198473282
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,4,0.4,new,1022,0.5577299412915852
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,4,0.4,banana,587,0.8534923339011925
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,4,0.4,mango,75,0.9333333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",42,warm,4,0.4,tomato,1015,0.5556650246305419
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,1,0.1,all,1677,0.7215265354800239
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,1,0.1,old4,655,0.8839694656488549
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,1,0.1,new,1022,0.6174168297455969
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,1,0.1,banana,587,0.8773424190800682
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,1,0.1,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,1,0.1,tomato,1015,0.6128078817733991
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,2,0.2,all,1677,0.7316636851520573
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,2,0.2,old4,655,0.8748091603053435
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,2,0.2,new,1022,0.639921722113503
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,2,0.2,banana,587,0.8705281090289608
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,2,0.2,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,2,0.2,tomato,1015,0.6354679802955665
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,3,0.3,all,1677,0.7167561121049493
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,3,0.3,old4,655,0.816793893129771
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,3,0.3,new,1022,0.6526418786692759
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,3,0.3,banana,587,0.8313458262350937
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,3,0.3,mango,75,0.7733333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,3,0.3,tomato,1015,0.6463054187192119
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,4,0.4,all,1677,0.6821705426356589
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,4,0.4,old4,655,0.7633587786259542
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,4,0.4,new,1022,0.6301369863013698
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,4,0.4,banana,587,0.7836456558773425
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,4,0.4,mango,75,0.5866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,cool,4,0.4,tomato,1015,0.6305418719211823
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,1,8.0,all,1677,0.7298747763864043
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,1,8.0,old4,655,0.8900763358778626
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,1,8.0,new,1022,0.62720156555773
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,1,8.0,banana,587,0.879045996592845
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,1,8.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,1,8.0,tomato,1015,0.6246305418719211
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,2,16.0,all,1677,0.7352415026833632
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,2,16.0,old4,655,0.8793893129770992
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,2,16.0,new,1022,0.6428571428571429
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,2,16.0,banana,587,0.858603066439523
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,2,16.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,2,16.0,tomato,1015,0.6463054187192119
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,3,32.0,all,1677,0.7066189624329159
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,3,32.0,old4,655,0.833587786259542
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,3,32.0,new,1022,0.6252446183953033
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,3,32.0,banana,587,0.8347529812606473
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,3,32.0,mango,75,0.8933333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,3,32.0,tomato,1015,0.6187192118226601
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,4,48.0,all,1677,0.6815742397137746
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,4,48.0,old4,655,0.8030534351145038
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,4,48.0,new,1022,0.6037181996086106
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,4,48.0,banana,587,0.8006814310051107
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,4,48.0,mango,75,0.8133333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",42,noise,4,48.0,tomato,1015,0.6029556650246305
+all_sigmoid,"All datasets, sigmoid",43,clean,0,,all,1677,0.9296362552176506
+all_sigmoid,"All datasets, sigmoid",43,clean,0,,old4,655,0.8854961832061069
+all_sigmoid,"All datasets, sigmoid",43,clean,0,,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",43,clean,0,,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",43,clean,0,,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,clean,0,,tomato,1015,0.9408866995073891
+all_sigmoid,"All datasets, sigmoid",43,jpeg,1,40.0,all,1677,0.9266547406082289
+all_sigmoid,"All datasets, sigmoid",43,jpeg,1,40.0,old4,655,0.8885496183206106
+all_sigmoid,"All datasets, sigmoid",43,jpeg,1,40.0,new,1022,0.9510763209393346
+all_sigmoid,"All datasets, sigmoid",43,jpeg,1,40.0,banana,587,0.9011925042589438
+all_sigmoid,"All datasets, sigmoid",43,jpeg,1,40.0,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",43,jpeg,1,40.0,tomato,1015,0.9389162561576355
+all_sigmoid,"All datasets, sigmoid",43,jpeg,2,20.0,all,1677,0.9165175909361956
+all_sigmoid,"All datasets, sigmoid",43,jpeg,2,20.0,old4,655,0.8656488549618321
+all_sigmoid,"All datasets, sigmoid",43,jpeg,2,20.0,new,1022,0.949119373776908
+all_sigmoid,"All datasets, sigmoid",43,jpeg,2,20.0,banana,587,0.8875638841567292
+all_sigmoid,"All datasets, sigmoid",43,jpeg,2,20.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,jpeg,2,20.0,tomato,1015,0.929064039408867
+all_sigmoid,"All datasets, sigmoid",43,jpeg,3,10.0,all,1677,0.8682170542635659
+all_sigmoid,"All datasets, sigmoid",43,jpeg,3,10.0,old4,655,0.7709923664122137
+all_sigmoid,"All datasets, sigmoid",43,jpeg,3,10.0,new,1022,0.9305283757338552
+all_sigmoid,"All datasets, sigmoid",43,jpeg,3,10.0,banana,587,0.8313458262350937
+all_sigmoid,"All datasets, sigmoid",43,jpeg,3,10.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,jpeg,3,10.0,tomato,1015,0.8817733990147784
+all_sigmoid,"All datasets, sigmoid",43,jpeg,4,5.0,all,1677,0.7185450208706022
+all_sigmoid,"All datasets, sigmoid",43,jpeg,4,5.0,old4,655,0.6213740458015267
+all_sigmoid,"All datasets, sigmoid",43,jpeg,4,5.0,new,1022,0.7808219178082192
+all_sigmoid,"All datasets, sigmoid",43,jpeg,4,5.0,banana,587,0.7120954003407155
+all_sigmoid,"All datasets, sigmoid",43,jpeg,4,5.0,mango,75,0.8933333333333333
+all_sigmoid,"All datasets, sigmoid",43,jpeg,4,5.0,tomato,1015,0.7093596059113301
+all_sigmoid,"All datasets, sigmoid",43,pixelate,1,2.0,all,1677,0.9254621347644604
+all_sigmoid,"All datasets, sigmoid",43,pixelate,1,2.0,old4,655,0.8793893129770992
+all_sigmoid,"All datasets, sigmoid",43,pixelate,1,2.0,new,1022,0.9549902152641878
+all_sigmoid,"All datasets, sigmoid",43,pixelate,1,2.0,banana,587,0.9011925042589438
+all_sigmoid,"All datasets, sigmoid",43,pixelate,1,2.0,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",43,pixelate,1,2.0,tomato,1015,0.9369458128078818
+all_sigmoid,"All datasets, sigmoid",43,pixelate,2,4.0,all,1677,0.9099582587954681
+all_sigmoid,"All datasets, sigmoid",43,pixelate,2,4.0,old4,655,0.867175572519084
+all_sigmoid,"All datasets, sigmoid",43,pixelate,2,4.0,new,1022,0.9373776908023483
+all_sigmoid,"All datasets, sigmoid",43,pixelate,2,4.0,banana,587,0.8841567291311755
+all_sigmoid,"All datasets, sigmoid",43,pixelate,2,4.0,mango,75,0.9866666666666667
+all_sigmoid,"All datasets, sigmoid",43,pixelate,2,4.0,tomato,1015,0.9192118226600985
+all_sigmoid,"All datasets, sigmoid",43,pixelate,3,8.0,all,1677,0.8020274299344067
+all_sigmoid,"All datasets, sigmoid",43,pixelate,3,8.0,old4,655,0.7175572519083969
+all_sigmoid,"All datasets, sigmoid",43,pixelate,3,8.0,new,1022,0.8561643835616438
+all_sigmoid,"All datasets, sigmoid",43,pixelate,3,8.0,banana,587,0.7546848381601363
+all_sigmoid,"All datasets, sigmoid",43,pixelate,3,8.0,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",43,pixelate,3,8.0,tomato,1015,0.81871921182266
+all_sigmoid,"All datasets, sigmoid",43,pixelate,4,16.0,all,1677,0.6636851520572451
+all_sigmoid,"All datasets, sigmoid",43,pixelate,4,16.0,old4,655,0.6519083969465649
+all_sigmoid,"All datasets, sigmoid",43,pixelate,4,16.0,new,1022,0.6712328767123288
+all_sigmoid,"All datasets, sigmoid",43,pixelate,4,16.0,banana,587,0.5604770017035775
+all_sigmoid,"All datasets, sigmoid",43,pixelate,4,16.0,mango,75,0.8666666666666667
+all_sigmoid,"All datasets, sigmoid",43,pixelate,4,16.0,tomato,1015,0.7083743842364532
+all_sigmoid,"All datasets, sigmoid",43,blur,1,1.0,all,1677,0.9230769230769231
+all_sigmoid,"All datasets, sigmoid",43,blur,1,1.0,old4,655,0.8763358778625954
+all_sigmoid,"All datasets, sigmoid",43,blur,1,1.0,new,1022,0.9530332681017613
+all_sigmoid,"All datasets, sigmoid",43,blur,1,1.0,banana,587,0.9063032367972743
+all_sigmoid,"All datasets, sigmoid",43,blur,1,1.0,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",43,blur,1,1.0,tomato,1015,0.9300492610837439
+all_sigmoid,"All datasets, sigmoid",43,blur,2,2.0,all,1677,0.9081693500298151
+all_sigmoid,"All datasets, sigmoid",43,blur,2,2.0,old4,655,0.8656488549618321
+all_sigmoid,"All datasets, sigmoid",43,blur,2,2.0,new,1022,0.9354207436399217
+all_sigmoid,"All datasets, sigmoid",43,blur,2,2.0,banana,587,0.8909710391822828
+all_sigmoid,"All datasets, sigmoid",43,blur,2,2.0,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",43,blur,2,2.0,tomato,1015,0.9142857142857143
+all_sigmoid,"All datasets, sigmoid",43,blur,3,4.0,all,1677,0.8717948717948718
+all_sigmoid,"All datasets, sigmoid",43,blur,3,4.0,old4,655,0.8183206106870229
+all_sigmoid,"All datasets, sigmoid",43,blur,3,4.0,new,1022,0.9060665362035225
+all_sigmoid,"All datasets, sigmoid",43,blur,3,4.0,banana,587,0.8347529812606473
+all_sigmoid,"All datasets, sigmoid",43,blur,3,4.0,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",43,blur,3,4.0,tomato,1015,0.8866995073891626
+all_sigmoid,"All datasets, sigmoid",43,blur,4,6.0,all,1677,0.8079904591532499
+all_sigmoid,"All datasets, sigmoid",43,blur,4,6.0,old4,655,0.7435114503816794
+all_sigmoid,"All datasets, sigmoid",43,blur,4,6.0,new,1022,0.8493150684931506
+all_sigmoid,"All datasets, sigmoid",43,blur,4,6.0,banana,587,0.7529812606473595
+all_sigmoid,"All datasets, sigmoid",43,blur,4,6.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",43,blur,4,6.0,tomato,1015,0.8315270935960591
+all_sigmoid,"All datasets, sigmoid",43,dark,1,0.8,all,1677,0.9284436493738819
+all_sigmoid,"All datasets, sigmoid",43,dark,1,0.8,old4,655,0.8824427480916031
+all_sigmoid,"All datasets, sigmoid",43,dark,1,0.8,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",43,dark,1,0.8,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",43,dark,1,0.8,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,dark,1,0.8,tomato,1015,0.9428571428571428
+all_sigmoid,"All datasets, sigmoid",43,dark,2,0.6,all,1677,0.9224806201550387
+all_sigmoid,"All datasets, sigmoid",43,dark,2,0.6,old4,655,0.8717557251908397
+all_sigmoid,"All datasets, sigmoid",43,dark,2,0.6,new,1022,0.9549902152641878
+all_sigmoid,"All datasets, sigmoid",43,dark,2,0.6,banana,587,0.889267461669506
+all_sigmoid,"All datasets, sigmoid",43,dark,2,0.6,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",43,dark,2,0.6,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",43,dark,3,0.4,all,1677,0.9194991055456172
+all_sigmoid,"All datasets, sigmoid",43,dark,3,0.4,old4,655,0.8625954198473282
+all_sigmoid,"All datasets, sigmoid",43,dark,3,0.4,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",43,dark,3,0.4,banana,587,0.879045996592845
+all_sigmoid,"All datasets, sigmoid",43,dark,3,0.4,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",43,dark,3,0.4,tomato,1015,0.9428571428571428
+all_sigmoid,"All datasets, sigmoid",43,dark,4,0.25,all,1677,0.9099582587954681
+all_sigmoid,"All datasets, sigmoid",43,dark,4,0.25,old4,655,0.8488549618320611
+all_sigmoid,"All datasets, sigmoid",43,dark,4,0.25,new,1022,0.949119373776908
+all_sigmoid,"All datasets, sigmoid",43,dark,4,0.25,banana,587,0.8705281090289608
+all_sigmoid,"All datasets, sigmoid",43,dark,4,0.25,mango,75,0.8666666666666667
+all_sigmoid,"All datasets, sigmoid",43,dark,4,0.25,tomato,1015,0.9359605911330049
+all_sigmoid,"All datasets, sigmoid",43,bright,1,1.25,all,1677,0.9236732259988074
+all_sigmoid,"All datasets, sigmoid",43,bright,1,1.25,old4,655,0.8748091603053435
+all_sigmoid,"All datasets, sigmoid",43,bright,1,1.25,new,1022,0.9549902152641878
+all_sigmoid,"All datasets, sigmoid",43,bright,1,1.25,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",43,bright,1,1.25,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,bright,1,1.25,tomato,1015,0.9349753694581281
+all_sigmoid,"All datasets, sigmoid",43,bright,2,1.5,all,1677,0.9254621347644604
+all_sigmoid,"All datasets, sigmoid",43,bright,2,1.5,old4,655,0.8809160305343512
+all_sigmoid,"All datasets, sigmoid",43,bright,2,1.5,new,1022,0.9540117416829745
+all_sigmoid,"All datasets, sigmoid",43,bright,2,1.5,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",43,bright,2,1.5,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",43,bright,2,1.5,tomato,1015,0.9359605911330049
+all_sigmoid,"All datasets, sigmoid",43,bright,3,1.8,all,1677,0.915324985092427
+all_sigmoid,"All datasets, sigmoid",43,bright,3,1.8,old4,655,0.8641221374045801
+all_sigmoid,"All datasets, sigmoid",43,bright,3,1.8,new,1022,0.9481409001956947
+all_sigmoid,"All datasets, sigmoid",43,bright,3,1.8,banana,587,0.8926746166950597
+all_sigmoid,"All datasets, sigmoid",43,bright,3,1.8,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",43,bright,3,1.8,tomato,1015,0.9280788177339901
+all_sigmoid,"All datasets, sigmoid",43,bright,4,2.2,all,1677,0.8825283243887895
+all_sigmoid,"All datasets, sigmoid",43,bright,4,2.2,old4,655,0.7893129770992366
+all_sigmoid,"All datasets, sigmoid",43,bright,4,2.2,new,1022,0.9422700587084148
+all_sigmoid,"All datasets, sigmoid",43,bright,4,2.2,banana,587,0.82793867120954
+all_sigmoid,"All datasets, sigmoid",43,bright,4,2.2,mango,75,0.88
+all_sigmoid,"All datasets, sigmoid",43,bright,4,2.2,tomato,1015,0.9142857142857143
+all_sigmoid,"All datasets, sigmoid",43,warm,1,0.1,all,1677,0.9260584376863447
+all_sigmoid,"All datasets, sigmoid",43,warm,1,0.1,old4,655,0.8732824427480916
+all_sigmoid,"All datasets, sigmoid",43,warm,1,0.1,new,1022,0.9598825831702544
+all_sigmoid,"All datasets, sigmoid",43,warm,1,0.1,banana,587,0.899488926746167
+all_sigmoid,"All datasets, sigmoid",43,warm,1,0.1,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,warm,1,0.1,tomato,1015,0.9379310344827586
+all_sigmoid,"All datasets, sigmoid",43,warm,2,0.2,all,1677,0.9230769230769231
+all_sigmoid,"All datasets, sigmoid",43,warm,2,0.2,old4,655,0.867175572519084
+all_sigmoid,"All datasets, sigmoid",43,warm,2,0.2,new,1022,0.958904109589041
+all_sigmoid,"All datasets, sigmoid",43,warm,2,0.2,banana,587,0.889267461669506
+all_sigmoid,"All datasets, sigmoid",43,warm,2,0.2,mango,75,0.9866666666666667
+all_sigmoid,"All datasets, sigmoid",43,warm,2,0.2,tomato,1015,0.9379310344827586
+all_sigmoid,"All datasets, sigmoid",43,warm,3,0.3,all,1677,0.9224806201550387
+all_sigmoid,"All datasets, sigmoid",43,warm,3,0.3,old4,655,0.867175572519084
+all_sigmoid,"All datasets, sigmoid",43,warm,3,0.3,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",43,warm,3,0.3,banana,587,0.8909710391822828
+all_sigmoid,"All datasets, sigmoid",43,warm,3,0.3,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,warm,3,0.3,tomato,1015,0.9369458128078818
+all_sigmoid,"All datasets, sigmoid",43,warm,4,0.4,all,1677,0.9200954084675015
+all_sigmoid,"All datasets, sigmoid",43,warm,4,0.4,old4,655,0.8641221374045801
+all_sigmoid,"All datasets, sigmoid",43,warm,4,0.4,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",43,warm,4,0.4,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",43,warm,4,0.4,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",43,warm,4,0.4,tomato,1015,0.9339901477832512
+all_sigmoid,"All datasets, sigmoid",43,cool,1,0.1,all,1677,0.9314251639833036
+all_sigmoid,"All datasets, sigmoid",43,cool,1,0.1,old4,655,0.8854961832061069
+all_sigmoid,"All datasets, sigmoid",43,cool,1,0.1,new,1022,0.9608610567514677
+all_sigmoid,"All datasets, sigmoid",43,cool,1,0.1,banana,587,0.9028960817717206
+all_sigmoid,"All datasets, sigmoid",43,cool,1,0.1,mango,75,0.96
+all_sigmoid,"All datasets, sigmoid",43,cool,1,0.1,tomato,1015,0.9458128078817734
+all_sigmoid,"All datasets, sigmoid",43,cool,2,0.2,all,1677,0.9296362552176506
+all_sigmoid,"All datasets, sigmoid",43,cool,2,0.2,old4,655,0.8809160305343512
+all_sigmoid,"All datasets, sigmoid",43,cool,2,0.2,new,1022,0.9608610567514677
+all_sigmoid,"All datasets, sigmoid",43,cool,2,0.2,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",43,cool,2,0.2,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",43,cool,2,0.2,tomato,1015,0.9467980295566503
+all_sigmoid,"All datasets, sigmoid",43,cool,3,0.3,all,1677,0.9260584376863447
+all_sigmoid,"All datasets, sigmoid",43,cool,3,0.3,old4,655,0.8732824427480916
+all_sigmoid,"All datasets, sigmoid",43,cool,3,0.3,new,1022,0.9598825831702544
+all_sigmoid,"All datasets, sigmoid",43,cool,3,0.3,banana,587,0.8943781942078365
+all_sigmoid,"All datasets, sigmoid",43,cool,3,0.3,mango,75,0.8666666666666667
+all_sigmoid,"All datasets, sigmoid",43,cool,3,0.3,tomato,1015,0.948768472906404
+all_sigmoid,"All datasets, sigmoid",43,cool,4,0.4,all,1677,0.9075730471079309
+all_sigmoid,"All datasets, sigmoid",43,cool,4,0.4,old4,655,0.8290076335877863
+all_sigmoid,"All datasets, sigmoid",43,cool,4,0.4,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",43,cool,4,0.4,banana,587,0.858603066439523
+all_sigmoid,"All datasets, sigmoid",43,cool,4,0.4,mango,75,0.76
+all_sigmoid,"All datasets, sigmoid",43,cool,4,0.4,tomato,1015,0.9467980295566503
+all_sigmoid,"All datasets, sigmoid",43,noise,1,8.0,all,1677,0.9308288610614192
+all_sigmoid,"All datasets, sigmoid",43,noise,1,8.0,old4,655,0.8885496183206106
+all_sigmoid,"All datasets, sigmoid",43,noise,1,8.0,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",43,noise,1,8.0,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",43,noise,1,8.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,noise,1,8.0,tomato,1015,0.9428571428571428
+all_sigmoid,"All datasets, sigmoid",43,noise,2,16.0,all,1677,0.9218843172331544
+all_sigmoid,"All datasets, sigmoid",43,noise,2,16.0,old4,655,0.8748091603053435
+all_sigmoid,"All datasets, sigmoid",43,noise,2,16.0,new,1022,0.952054794520548
+all_sigmoid,"All datasets, sigmoid",43,noise,2,16.0,banana,587,0.899488926746167
+all_sigmoid,"All datasets, sigmoid",43,noise,2,16.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,noise,2,16.0,tomato,1015,0.9310344827586207
+all_sigmoid,"All datasets, sigmoid",43,noise,3,32.0,all,1677,0.8914728682170543
+all_sigmoid,"All datasets, sigmoid",43,noise,3,32.0,old4,655,0.8259541984732824
+all_sigmoid,"All datasets, sigmoid",43,noise,3,32.0,new,1022,0.9334637964774951
+all_sigmoid,"All datasets, sigmoid",43,noise,3,32.0,banana,587,0.8756388415672913
+all_sigmoid,"All datasets, sigmoid",43,noise,3,32.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,noise,3,32.0,tomato,1015,0.8945812807881773
+all_sigmoid,"All datasets, sigmoid",43,noise,4,48.0,all,1677,0.8694096601073346
+all_sigmoid,"All datasets, sigmoid",43,noise,4,48.0,old4,655,0.7938931297709924
+all_sigmoid,"All datasets, sigmoid",43,noise,4,48.0,new,1022,0.9178082191780822
+all_sigmoid,"All datasets, sigmoid",43,noise,4,48.0,banana,587,0.8551959114139693
+all_sigmoid,"All datasets, sigmoid",43,noise,4,48.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",43,noise,4,48.0,tomato,1015,0.8699507389162562
+all_softmax,"All datasets, softmax",43,clean,0,,all,1677,0.9230769230769231
+all_softmax,"All datasets, softmax",43,clean,0,,old4,655,0.8702290076335878
+all_softmax,"All datasets, softmax",43,clean,0,,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",43,clean,0,,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",43,clean,0,,mango,75,0.96
+all_softmax,"All datasets, softmax",43,clean,0,,tomato,1015,0.9349753694581281
+all_softmax,"All datasets, softmax",43,jpeg,1,40.0,all,1677,0.91711389385808
+all_softmax,"All datasets, softmax",43,jpeg,1,40.0,old4,655,0.8641221374045801
+all_softmax,"All datasets, softmax",43,jpeg,1,40.0,new,1022,0.9510763209393346
+all_softmax,"All datasets, softmax",43,jpeg,1,40.0,banana,587,0.8909710391822828
+all_softmax,"All datasets, softmax",43,jpeg,1,40.0,mango,75,0.96
+all_softmax,"All datasets, softmax",43,jpeg,1,40.0,tomato,1015,0.929064039408867
+all_softmax,"All datasets, softmax",43,jpeg,2,20.0,all,1677,0.9105545617173524
+all_softmax,"All datasets, softmax",43,jpeg,2,20.0,old4,655,0.8427480916030534
+all_softmax,"All datasets, softmax",43,jpeg,2,20.0,new,1022,0.9540117416829745
+all_softmax,"All datasets, softmax",43,jpeg,2,20.0,banana,587,0.8773424190800682
+all_softmax,"All datasets, softmax",43,jpeg,2,20.0,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",43,jpeg,2,20.0,tomato,1015,0.9270935960591133
+all_softmax,"All datasets, softmax",43,jpeg,3,10.0,all,1677,0.8771615980918307
+all_softmax,"All datasets, softmax",43,jpeg,3,10.0,old4,655,0.7801526717557252
+all_softmax,"All datasets, softmax",43,jpeg,3,10.0,new,1022,0.9393346379647749
+all_softmax,"All datasets, softmax",43,jpeg,3,10.0,banana,587,0.8398637137989778
+all_softmax,"All datasets, softmax",43,jpeg,3,10.0,mango,75,0.96
+all_softmax,"All datasets, softmax",43,jpeg,3,10.0,tomato,1015,0.8926108374384236
+all_softmax,"All datasets, softmax",43,jpeg,4,5.0,all,1677,0.8014311270125224
+all_softmax,"All datasets, softmax",43,jpeg,4,5.0,old4,655,0.6580152671755726
+all_softmax,"All datasets, softmax",43,jpeg,4,5.0,new,1022,0.8933463796477495
+all_softmax,"All datasets, softmax",43,jpeg,4,5.0,banana,587,0.747870528109029
+all_softmax,"All datasets, softmax",43,jpeg,4,5.0,mango,75,0.92
+all_softmax,"All datasets, softmax",43,jpeg,4,5.0,tomato,1015,0.8236453201970443
+all_softmax,"All datasets, softmax",43,pixelate,1,2.0,all,1677,0.9200954084675015
+all_softmax,"All datasets, softmax",43,pixelate,1,2.0,old4,655,0.8687022900763359
+all_softmax,"All datasets, softmax",43,pixelate,1,2.0,new,1022,0.9530332681017613
+all_softmax,"All datasets, softmax",43,pixelate,1,2.0,banana,587,0.8926746166950597
+all_softmax,"All datasets, softmax",43,pixelate,1,2.0,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",43,pixelate,1,2.0,tomato,1015,0.9339901477832512
+all_softmax,"All datasets, softmax",43,pixelate,2,4.0,all,1677,0.8980322003577818
+all_softmax,"All datasets, softmax",43,pixelate,2,4.0,old4,655,0.8442748091603054
+all_softmax,"All datasets, softmax",43,pixelate,2,4.0,new,1022,0.9324853228962818
+all_softmax,"All datasets, softmax",43,pixelate,2,4.0,banana,587,0.8807495741056218
+all_softmax,"All datasets, softmax",43,pixelate,2,4.0,mango,75,0.96
+all_softmax,"All datasets, softmax",43,pixelate,2,4.0,tomato,1015,0.903448275862069
+all_softmax,"All datasets, softmax",43,pixelate,3,8.0,all,1677,0.7465712581991651
+all_softmax,"All datasets, softmax",43,pixelate,3,8.0,old4,655,0.7297709923664122
+all_softmax,"All datasets, softmax",43,pixelate,3,8.0,new,1022,0.7573385518590998
+all_softmax,"All datasets, softmax",43,pixelate,3,8.0,banana,587,0.696763202725724
+all_softmax,"All datasets, softmax",43,pixelate,3,8.0,mango,75,0.9333333333333333
+all_softmax,"All datasets, softmax",43,pixelate,3,8.0,tomato,1015,0.761576354679803
+all_softmax,"All datasets, softmax",43,pixelate,4,16.0,all,1677,0.6422182468694096
+all_softmax,"All datasets, softmax",43,pixelate,4,16.0,old4,655,0.6442748091603053
+all_softmax,"All datasets, softmax",43,pixelate,4,16.0,new,1022,0.6409001956947162
+all_softmax,"All datasets, softmax",43,pixelate,4,16.0,banana,587,0.5281090289608177
+all_softmax,"All datasets, softmax",43,pixelate,4,16.0,mango,75,0.8
+all_softmax,"All datasets, softmax",43,pixelate,4,16.0,tomato,1015,0.696551724137931
+all_softmax,"All datasets, softmax",43,blur,1,1.0,all,1677,0.9189028026237328
+all_softmax,"All datasets, softmax",43,blur,1,1.0,old4,655,0.8625954198473282
+all_softmax,"All datasets, softmax",43,blur,1,1.0,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",43,blur,1,1.0,banana,587,0.889267461669506
+all_softmax,"All datasets, softmax",43,blur,1,1.0,mango,75,0.96
+all_softmax,"All datasets, softmax",43,blur,1,1.0,tomato,1015,0.9330049261083744
+all_softmax,"All datasets, softmax",43,blur,2,2.0,all,1677,0.9051878354203936
+all_softmax,"All datasets, softmax",43,blur,2,2.0,old4,655,0.8534351145038168
+all_softmax,"All datasets, softmax",43,blur,2,2.0,new,1022,0.9383561643835616
+all_softmax,"All datasets, softmax",43,blur,2,2.0,banana,587,0.8824531516183987
+all_softmax,"All datasets, softmax",43,blur,2,2.0,mango,75,0.9333333333333333
+all_softmax,"All datasets, softmax",43,blur,2,2.0,tomato,1015,0.916256157635468
+all_softmax,"All datasets, softmax",43,blur,3,4.0,all,1677,0.8318425760286225
+all_softmax,"All datasets, softmax",43,blur,3,4.0,old4,655,0.7770992366412214
+all_softmax,"All datasets, softmax",43,blur,3,4.0,new,1022,0.8669275929549902
+all_softmax,"All datasets, softmax",43,blur,3,4.0,banana,587,0.8091993185689949
+all_softmax,"All datasets, softmax",43,blur,3,4.0,mango,75,0.8666666666666667
+all_softmax,"All datasets, softmax",43,blur,3,4.0,tomato,1015,0.8423645320197044
+all_softmax,"All datasets, softmax",43,blur,4,6.0,all,1677,0.7155635062611807
+all_softmax,"All datasets, softmax",43,blur,4,6.0,old4,655,0.7053435114503817
+all_softmax,"All datasets, softmax",43,blur,4,6.0,new,1022,0.7221135029354208
+all_softmax,"All datasets, softmax",43,blur,4,6.0,banana,587,0.6916524701873935
+all_softmax,"All datasets, softmax",43,blur,4,6.0,mango,75,0.8
+all_softmax,"All datasets, softmax",43,blur,4,6.0,tomato,1015,0.723152709359606
+all_softmax,"All datasets, softmax",43,dark,1,0.8,all,1677,0.9212880143112702
+all_softmax,"All datasets, softmax",43,dark,1,0.8,old4,655,0.8717557251908397
+all_softmax,"All datasets, softmax",43,dark,1,0.8,new,1022,0.9530332681017613
+all_softmax,"All datasets, softmax",43,dark,1,0.8,banana,587,0.899488926746167
+all_softmax,"All datasets, softmax",43,dark,1,0.8,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",43,dark,1,0.8,tomato,1015,0.9320197044334976
+all_softmax,"All datasets, softmax",43,dark,2,0.6,all,1677,0.9236732259988074
+all_softmax,"All datasets, softmax",43,dark,2,0.6,old4,655,0.8717557251908397
+all_softmax,"All datasets, softmax",43,dark,2,0.6,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",43,dark,2,0.6,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",43,dark,2,0.6,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",43,dark,2,0.6,tomato,1015,0.9369458128078818
+all_softmax,"All datasets, softmax",43,dark,3,0.4,all,1677,0.91711389385808
+all_softmax,"All datasets, softmax",43,dark,3,0.4,old4,655,0.8610687022900764
+all_softmax,"All datasets, softmax",43,dark,3,0.4,new,1022,0.9530332681017613
+all_softmax,"All datasets, softmax",43,dark,3,0.4,banana,587,0.8875638841567292
+all_softmax,"All datasets, softmax",43,dark,3,0.4,mango,75,0.96
+all_softmax,"All datasets, softmax",43,dark,3,0.4,tomato,1015,0.9310344827586207
+all_softmax,"All datasets, softmax",43,dark,4,0.25,all,1677,0.9105545617173524
+all_softmax,"All datasets, softmax",43,dark,4,0.25,old4,655,0.8412213740458016
+all_softmax,"All datasets, softmax",43,dark,4,0.25,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",43,dark,4,0.25,banana,587,0.8637137989778535
+all_softmax,"All datasets, softmax",43,dark,4,0.25,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",43,dark,4,0.25,tomato,1015,0.9330049261083744
+all_softmax,"All datasets, softmax",43,bright,1,1.25,all,1677,0.924865831842576
+all_softmax,"All datasets, softmax",43,bright,1,1.25,old4,655,0.8702290076335878
+all_softmax,"All datasets, softmax",43,bright,1,1.25,new,1022,0.9598825831702544
+all_softmax,"All datasets, softmax",43,bright,1,1.25,banana,587,0.8960817717206133
+all_softmax,"All datasets, softmax",43,bright,1,1.25,mango,75,0.96
+all_softmax,"All datasets, softmax",43,bright,1,1.25,tomato,1015,0.9389162561576355
+all_softmax,"All datasets, softmax",43,bright,2,1.5,all,1677,0.915324985092427
+all_softmax,"All datasets, softmax",43,bright,2,1.5,old4,655,0.850381679389313
+all_softmax,"All datasets, softmax",43,bright,2,1.5,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",43,bright,2,1.5,banana,587,0.8807495741056218
+all_softmax,"All datasets, softmax",43,bright,2,1.5,mango,75,0.9066666666666666
+all_softmax,"All datasets, softmax",43,bright,2,1.5,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",43,bright,3,1.8,all,1677,0.898628503279666
+all_softmax,"All datasets, softmax",43,bright,3,1.8,old4,655,0.815267175572519
+all_softmax,"All datasets, softmax",43,bright,3,1.8,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",43,bright,3,1.8,banana,587,0.8620102214650767
+all_softmax,"All datasets, softmax",43,bright,3,1.8,mango,75,0.76
+all_softmax,"All datasets, softmax",43,bright,3,1.8,tomato,1015,0.9300492610837439
+all_softmax,"All datasets, softmax",43,bright,4,2.2,all,1677,0.8658318425760286
+all_softmax,"All datasets, softmax",43,bright,4,2.2,old4,655,0.751145038167939
+all_softmax,"All datasets, softmax",43,bright,4,2.2,new,1022,0.9393346379647749
+all_softmax,"All datasets, softmax",43,bright,4,2.2,banana,587,0.8109028960817717
+all_softmax,"All datasets, softmax",43,bright,4,2.2,mango,75,0.6666666666666666
+all_softmax,"All datasets, softmax",43,bright,4,2.2,tomato,1015,0.9123152709359605
+all_softmax,"All datasets, softmax",43,warm,1,0.1,all,1677,0.9206917113893858
+all_softmax,"All datasets, softmax",43,warm,1,0.1,old4,655,0.8610687022900764
+all_softmax,"All datasets, softmax",43,warm,1,0.1,new,1022,0.958904109589041
+all_softmax,"All datasets, softmax",43,warm,1,0.1,banana,587,0.8960817717206133
+all_softmax,"All datasets, softmax",43,warm,1,0.1,mango,75,0.96
+all_softmax,"All datasets, softmax",43,warm,1,0.1,tomato,1015,0.9320197044334976
+all_softmax,"All datasets, softmax",43,warm,2,0.2,all,1677,0.915324985092427
+all_softmax,"All datasets, softmax",43,warm,2,0.2,old4,655,0.850381679389313
+all_softmax,"All datasets, softmax",43,warm,2,0.2,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",43,warm,2,0.2,banana,587,0.889267461669506
+all_softmax,"All datasets, softmax",43,warm,2,0.2,mango,75,0.96
+all_softmax,"All datasets, softmax",43,warm,2,0.2,tomato,1015,0.9270935960591133
+all_softmax,"All datasets, softmax",43,warm,3,0.3,all,1677,0.9075730471079309
+all_softmax,"All datasets, softmax",43,warm,3,0.3,old4,655,0.833587786259542
+all_softmax,"All datasets, softmax",43,warm,3,0.3,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",43,warm,3,0.3,banana,587,0.8739352640545145
+all_softmax,"All datasets, softmax",43,warm,3,0.3,mango,75,0.92
+all_softmax,"All datasets, softmax",43,warm,3,0.3,tomato,1015,0.9261083743842364
+all_softmax,"All datasets, softmax",43,warm,4,0.4,all,1677,0.8974358974358975
+all_softmax,"All datasets, softmax",43,warm,4,0.4,old4,655,0.815267175572519
+all_softmax,"All datasets, softmax",43,warm,4,0.4,new,1022,0.9500978473581213
+all_softmax,"All datasets, softmax",43,warm,4,0.4,banana,587,0.8637137989778535
+all_softmax,"All datasets, softmax",43,warm,4,0.4,mango,75,0.8533333333333334
+all_softmax,"All datasets, softmax",43,warm,4,0.4,tomato,1015,0.9201970443349754
+all_softmax,"All datasets, softmax",43,cool,1,0.1,all,1677,0.9242695289206917
+all_softmax,"All datasets, softmax",43,cool,1,0.1,old4,655,0.8748091603053435
+all_softmax,"All datasets, softmax",43,cool,1,0.1,new,1022,0.9559686888454012
+all_softmax,"All datasets, softmax",43,cool,1,0.1,banana,587,0.8960817717206133
+all_softmax,"All datasets, softmax",43,cool,1,0.1,mango,75,0.96
+all_softmax,"All datasets, softmax",43,cool,1,0.1,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",43,cool,2,0.2,all,1677,0.9230769230769231
+all_softmax,"All datasets, softmax",43,cool,2,0.2,old4,655,0.8687022900763359
+all_softmax,"All datasets, softmax",43,cool,2,0.2,new,1022,0.9579256360078278
+all_softmax,"All datasets, softmax",43,cool,2,0.2,banana,587,0.889267461669506
+all_softmax,"All datasets, softmax",43,cool,2,0.2,mango,75,0.96
+all_softmax,"All datasets, softmax",43,cool,2,0.2,tomato,1015,0.9399014778325123
+all_softmax,"All datasets, softmax",43,cool,3,0.3,all,1677,0.9123434704830053
+all_softmax,"All datasets, softmax",43,cool,3,0.3,old4,655,0.8442748091603054
+all_softmax,"All datasets, softmax",43,cool,3,0.3,new,1022,0.9559686888454012
+all_softmax,"All datasets, softmax",43,cool,3,0.3,banana,587,0.8620102214650767
+all_softmax,"All datasets, softmax",43,cool,3,0.3,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",43,cool,3,0.3,tomato,1015,0.9389162561576355
+all_softmax,"All datasets, softmax",43,cool,4,0.4,all,1677,0.8884913536076327
+all_softmax,"All datasets, softmax",43,cool,4,0.4,old4,655,0.7923664122137405
+all_softmax,"All datasets, softmax",43,cool,4,0.4,new,1022,0.9500978473581213
+all_softmax,"All datasets, softmax",43,cool,4,0.4,banana,587,0.8126064735945485
+all_softmax,"All datasets, softmax",43,cool,4,0.4,mango,75,0.9066666666666666
+all_softmax,"All datasets, softmax",43,cool,4,0.4,tomato,1015,0.9310344827586207
+all_softmax,"All datasets, softmax",43,noise,1,8.0,all,1677,0.9212880143112702
+all_softmax,"All datasets, softmax",43,noise,1,8.0,old4,655,0.867175572519084
+all_softmax,"All datasets, softmax",43,noise,1,8.0,new,1022,0.9559686888454012
+all_softmax,"All datasets, softmax",43,noise,1,8.0,banana,587,0.8943781942078365
+all_softmax,"All datasets, softmax",43,noise,1,8.0,mango,75,0.96
+all_softmax,"All datasets, softmax",43,noise,1,8.0,tomato,1015,0.9339901477832512
+all_softmax,"All datasets, softmax",43,noise,2,16.0,all,1677,0.9141323792486583
+all_softmax,"All datasets, softmax",43,noise,2,16.0,old4,655,0.8519083969465648
+all_softmax,"All datasets, softmax",43,noise,2,16.0,new,1022,0.9540117416829745
+all_softmax,"All datasets, softmax",43,noise,2,16.0,banana,587,0.8858603066439523
+all_softmax,"All datasets, softmax",43,noise,2,16.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",43,noise,2,16.0,tomato,1015,0.9261083743842364
+all_softmax,"All datasets, softmax",43,noise,3,32.0,all,1677,0.8938580799045915
+all_softmax,"All datasets, softmax",43,noise,3,32.0,old4,655,0.8122137404580153
+all_softmax,"All datasets, softmax",43,noise,3,32.0,new,1022,0.9461839530332681
+all_softmax,"All datasets, softmax",43,noise,3,32.0,banana,587,0.858603066439523
+all_softmax,"All datasets, softmax",43,noise,3,32.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",43,noise,3,32.0,tomato,1015,0.9083743842364532
+all_softmax,"All datasets, softmax",43,noise,4,48.0,all,1677,0.8723911747167561
+all_softmax,"All datasets, softmax",43,noise,4,48.0,old4,655,0.76793893129771
+all_softmax,"All datasets, softmax",43,noise,4,48.0,new,1022,0.9393346379647749
+all_softmax,"All datasets, softmax",43,noise,4,48.0,banana,587,0.8449744463373083
+all_softmax,"All datasets, softmax",43,noise,4,48.0,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",43,noise,4,48.0,tomato,1015,0.8827586206896552
+old4_sigmoid,"Four old datasets only, sigmoid",43,clean,0,,all,1677,0.7149672033392963
+old4_sigmoid,"Four old datasets only, sigmoid",43,clean,0,,old4,655,0.8900763358778626
+old4_sigmoid,"Four old datasets only, sigmoid",43,clean,0,,new,1022,0.6027397260273972
+old4_sigmoid,"Four old datasets only, sigmoid",43,clean,0,,banana,587,0.8620102214650767
+old4_sigmoid,"Four old datasets only, sigmoid",43,clean,0,,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",43,clean,0,,tomato,1015,0.6088669950738916
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,1,40.0,all,1677,0.7149672033392963
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,1,40.0,old4,655,0.8778625954198473
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,1,40.0,new,1022,0.6105675146771037
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,1,40.0,banana,587,0.858603066439523
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,1,40.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,1,40.0,tomato,1015,0.6118226600985222
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,2,20.0,all,1677,0.7137745974955277
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,2,20.0,old4,655,0.8809160305343512
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,2,20.0,new,1022,0.6066536203522505
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,2,20.0,banana,587,0.8415672913117547
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,2,20.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,2,20.0,tomato,1015,0.6206896551724138
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,3,10.0,all,1677,0.6952892069171139
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,3,10.0,old4,655,0.7984732824427481
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,3,10.0,new,1022,0.6291585127201565
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,3,10.0,banana,587,0.7989778534923339
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,3,10.0,mango,75,0.9333333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,3,10.0,tomato,1015,0.6177339901477833
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,4,5.0,all,1677,0.6118067978533095
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,4,5.0,old4,655,0.6778625954198473
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,4,5.0,new,1022,0.5694716242661448
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,4,5.0,banana,587,0.6848381601362862
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,4,5.0,mango,75,0.88
+old4_sigmoid,"Four old datasets only, sigmoid",43,jpeg,4,5.0,tomato,1015,0.5497536945812808
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,1,2.0,all,1677,0.7423971377459749
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,1,2.0,old4,655,0.8809160305343512
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,1,2.0,new,1022,0.6536203522504892
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,1,2.0,banana,587,0.8654173764906303
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,1,2.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,1,2.0,tomato,1015,0.6541871921182266
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,2,4.0,all,1677,0.7710196779964222
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,2,4.0,old4,655,0.8198473282442749
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,2,4.0,new,1022,0.7397260273972602
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,2,4.0,banana,587,0.8143100511073254
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,2,4.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,2,4.0,tomato,1015,0.7310344827586207
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,3,8.0,all,1677,0.6392367322599881
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,3,8.0,old4,655,0.7053435114503817
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,3,8.0,new,1022,0.5968688845401174
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,3,8.0,banana,587,0.6252129471890971
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,3,8.0,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,3,8.0,tomato,1015,0.6246305418719211
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,4,16.0,all,1677,0.5474060822898033
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,4,16.0,old4,655,0.5893129770992367
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,4,16.0,new,1022,0.5205479452054794
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,4,16.0,banana,587,0.5229982964224872
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,4,16.0,mango,75,0.7866666666666666
+old4_sigmoid,"Four old datasets only, sigmoid",43,pixelate,4,16.0,tomato,1015,0.5438423645320197
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,1,1.0,all,1677,0.7316636851520573
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,1,1.0,old4,655,0.8854961832061069
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,1,1.0,new,1022,0.6330724070450098
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,1,1.0,banana,587,0.8637137989778535
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,1,1.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,1,1.0,tomato,1015,0.6364532019704433
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,2,2.0,all,1677,0.753726893261777
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,2,2.0,old4,655,0.8580152671755725
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,2,2.0,new,1022,0.6868884540117417
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,2,2.0,banana,587,0.8449744463373083
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,2,2.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,2,2.0,tomato,1015,0.6847290640394089
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,3,4.0,all,1677,0.7382230172927847
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,3,4.0,old4,655,0.7862595419847328
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,3,4.0,new,1022,0.7074363992172211
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,3,4.0,banana,587,0.7768313458262351
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,3,4.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,3,4.0,tomato,1015,0.6985221674876847
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,4,6.0,all,1677,0.7030411449016101
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,4,6.0,old4,655,0.716030534351145
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,4,6.0,new,1022,0.6947162426614482
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,4,6.0,banana,587,0.6814310051107325
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,4,6.0,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",43,blur,4,6.0,tomato,1015,0.696551724137931
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,1,0.8,all,1677,0.7262969588550984
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,1,0.8,old4,655,0.8916030534351145
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,1,0.8,new,1022,0.6203522504892368
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,1,0.8,banana,587,0.8637137989778535
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,1,0.8,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,1,0.8,tomato,1015,0.6266009852216748
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,2,0.6,all,1677,0.7280858676207513
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,2,0.6,old4,655,0.8916030534351145
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,2,0.6,new,1022,0.6232876712328768
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,2,0.6,banana,587,0.8722316865417377
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,2,0.6,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,2,0.6,tomato,1015,0.625615763546798
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,3,0.4,all,1677,0.7262969588550984
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,3,0.4,old4,655,0.8793893129770992
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,3,0.4,new,1022,0.6281800391389433
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,3,0.4,banana,587,0.8637137989778535
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,3,0.4,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,3,0.4,tomato,1015,0.6275862068965518
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,4,0.25,all,1677,0.7185450208706022
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,4,0.25,old4,655,0.8687022900763359
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,4,0.25,new,1022,0.6223091976516634
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,4,0.25,banana,587,0.8654173764906303
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,4,0.25,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,dark,4,0.25,tomato,1015,0.6147783251231527
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,1,1.25,all,1677,0.7096004770423375
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,1,1.25,old4,655,0.8854961832061069
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,1,1.25,new,1022,0.5968688845401174
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,1,1.25,banana,587,0.8620102214650767
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,1,1.25,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,1,1.25,tomato,1015,0.6
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,2,1.5,all,1677,0.7078115682766846
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,2,1.5,old4,655,0.8748091603053435
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,2,1.5,new,1022,0.6007827788649707
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,2,1.5,banana,587,0.858603066439523
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,2,1.5,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,2,1.5,tomato,1015,0.6029556650246305
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,3,1.8,all,1677,0.7054263565891473
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,3,1.8,old4,655,0.8564885496183207
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,3,1.8,new,1022,0.6086105675146771
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,3,1.8,banana,587,0.8534923339011925
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,3,1.8,mango,75,0.84
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,3,1.8,tomato,1015,0.6098522167487684
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,4,2.2,all,1677,0.6791890280262374
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,4,2.2,old4,655,0.8
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,4,2.2,new,1022,0.601761252446184
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,4,2.2,banana,587,0.8143100511073254
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,4,2.2,mango,75,0.6666666666666666
+old4_sigmoid,"Four old datasets only, sigmoid",43,bright,4,2.2,tomato,1015,0.6019704433497537
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,1,0.1,all,1677,0.7090041741204532
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,1,0.1,old4,655,0.8854961832061069
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,1,0.1,new,1022,0.5958904109589042
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,1,0.1,banana,587,0.8637137989778535
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,1,0.1,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,1,0.1,tomato,1015,0.5980295566502463
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,2,0.2,all,1677,0.6970781156827669
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,2,0.2,old4,655,0.8809160305343512
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,2,0.2,new,1022,0.5792563600782779
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,2,0.2,banana,587,0.868824531516184
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,2,0.2,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,2,0.2,tomato,1015,0.5763546798029556
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,3,0.3,all,1677,0.6803816338700059
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,3,0.3,old4,655,0.8732824427480916
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,3,0.3,new,1022,0.5567514677103719
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,3,0.3,banana,587,0.8620102214650767
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,3,0.3,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,3,0.3,tomato,1015,0.554679802955665
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,4,0.4,all,1677,0.6607036374478235
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,4,0.4,old4,655,0.8656488549618321
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,4,0.4,new,1022,0.5293542074363993
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,4,0.4,banana,587,0.8517887563884157
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,4,0.4,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,warm,4,0.4,tomato,1015,0.529064039408867
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,1,0.1,all,1677,0.7239117471675611
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,1,0.1,old4,655,0.8839694656488549
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,1,0.1,new,1022,0.6213307240704501
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,1,0.1,banana,587,0.8568994889267462
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,1,0.1,mango,75,1.0
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,1,0.1,tomato,1015,0.6266009852216748
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,2,0.2,all,1677,0.7245080500894454
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,2,0.2,old4,655,0.8687022900763359
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,2,0.2,new,1022,0.6320939334637965
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,2,0.2,banana,587,0.8432708688245315
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,2,0.2,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,2,0.2,tomato,1015,0.6374384236453202
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,3,0.3,all,1677,0.7185450208706022
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,3,0.3,old4,655,0.8519083969465648
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,3,0.3,new,1022,0.6330724070450098
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,3,0.3,banana,587,0.8296422487223168
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,3,0.3,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,3,0.3,tomato,1015,0.6374384236453202
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,4,0.4,all,1677,0.7113893858079905
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,4,0.4,old4,655,0.8137404580152672
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,4,0.4,new,1022,0.6457925636007827
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,4,0.4,banana,587,0.7887563884156729
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,4,0.4,mango,75,0.92
+old4_sigmoid,"Four old datasets only, sigmoid",43,cool,4,0.4,tomato,1015,0.6512315270935961
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,1,8.0,all,1677,0.7286821705426356
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,1,8.0,old4,655,0.8854961832061069
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,1,8.0,new,1022,0.6281800391389433
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,1,8.0,banana,587,0.8620102214650767
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,1,8.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,1,8.0,tomato,1015,0.632512315270936
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,2,16.0,all,1677,0.7304710793082886
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,2,16.0,old4,655,0.8748091603053435
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,2,16.0,new,1022,0.6379647749510763
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,2,16.0,banana,587,0.8603066439522998
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,2,16.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,2,16.0,tomato,1015,0.6364532019704433
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,3,32.0,all,1677,0.7084078711985689
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,3,32.0,old4,655,0.8458015267175573
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,3,32.0,new,1022,0.6203522504892368
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,3,32.0,banana,587,0.8517887563884157
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,3,32.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,3,32.0,tomato,1015,0.6049261083743842
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,4,48.0,all,1677,0.6839594514013119
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,4,48.0,old4,655,0.8091603053435115
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,4,48.0,new,1022,0.6037181996086106
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,4,48.0,banana,587,0.8211243611584327
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,4,48.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",43,noise,4,48.0,tomato,1015,0.5822660098522168
+all_sigmoid,"All datasets, sigmoid",44,clean,0,,all,1677,0.9272510435301133
+all_sigmoid,"All datasets, sigmoid",44,clean,0,,old4,655,0.8809160305343512
+all_sigmoid,"All datasets, sigmoid",44,clean,0,,new,1022,0.9569471624266145
+all_sigmoid,"All datasets, sigmoid",44,clean,0,,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",44,clean,0,,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,clean,0,,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",44,jpeg,1,40.0,all,1677,0.9224806201550387
+all_sigmoid,"All datasets, sigmoid",44,jpeg,1,40.0,old4,655,0.8717557251908397
+all_sigmoid,"All datasets, sigmoid",44,jpeg,1,40.0,new,1022,0.9549902152641878
+all_sigmoid,"All datasets, sigmoid",44,jpeg,1,40.0,banana,587,0.8943781942078365
+all_sigmoid,"All datasets, sigmoid",44,jpeg,1,40.0,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,jpeg,1,40.0,tomato,1015,0.9379310344827586
+all_sigmoid,"All datasets, sigmoid",44,jpeg,2,20.0,all,1677,0.9159212880143113
+all_sigmoid,"All datasets, sigmoid",44,jpeg,2,20.0,old4,655,0.8610687022900764
+all_sigmoid,"All datasets, sigmoid",44,jpeg,2,20.0,new,1022,0.9510763209393346
+all_sigmoid,"All datasets, sigmoid",44,jpeg,2,20.0,banana,587,0.8858603066439523
+all_sigmoid,"All datasets, sigmoid",44,jpeg,2,20.0,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,jpeg,2,20.0,tomato,1015,0.9320197044334976
+all_sigmoid,"All datasets, sigmoid",44,jpeg,3,10.0,all,1677,0.8753726893261777
+all_sigmoid,"All datasets, sigmoid",44,jpeg,3,10.0,old4,655,0.7923664122137405
+all_sigmoid,"All datasets, sigmoid",44,jpeg,3,10.0,new,1022,0.9285714285714286
+all_sigmoid,"All datasets, sigmoid",44,jpeg,3,10.0,banana,587,0.8500851788756388
+all_sigmoid,"All datasets, sigmoid",44,jpeg,3,10.0,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",44,jpeg,3,10.0,tomato,1015,0.8847290640394089
+all_sigmoid,"All datasets, sigmoid",44,jpeg,4,5.0,all,1677,0.7740011926058438
+all_sigmoid,"All datasets, sigmoid",44,jpeg,4,5.0,old4,655,0.7129770992366412
+all_sigmoid,"All datasets, sigmoid",44,jpeg,4,5.0,new,1022,0.8131115459882583
+all_sigmoid,"All datasets, sigmoid",44,jpeg,4,5.0,banana,587,0.7751277683134583
+all_sigmoid,"All datasets, sigmoid",44,jpeg,4,5.0,mango,75,0.8533333333333334
+all_sigmoid,"All datasets, sigmoid",44,jpeg,4,5.0,tomato,1015,0.767487684729064
+all_sigmoid,"All datasets, sigmoid",44,pixelate,1,2.0,all,1677,0.9224806201550387
+all_sigmoid,"All datasets, sigmoid",44,pixelate,1,2.0,old4,655,0.8702290076335878
+all_sigmoid,"All datasets, sigmoid",44,pixelate,1,2.0,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",44,pixelate,1,2.0,banana,587,0.899488926746167
+all_sigmoid,"All datasets, sigmoid",44,pixelate,1,2.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,pixelate,1,2.0,tomato,1015,0.9359605911330049
+all_sigmoid,"All datasets, sigmoid",44,pixelate,2,4.0,all,1677,0.9063804412641622
+all_sigmoid,"All datasets, sigmoid",44,pixelate,2,4.0,old4,655,0.8564885496183207
+all_sigmoid,"All datasets, sigmoid",44,pixelate,2,4.0,new,1022,0.9383561643835616
+all_sigmoid,"All datasets, sigmoid",44,pixelate,2,4.0,banana,587,0.8722316865417377
+all_sigmoid,"All datasets, sigmoid",44,pixelate,2,4.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",44,pixelate,2,4.0,tomato,1015,0.9211822660098522
+all_sigmoid,"All datasets, sigmoid",44,pixelate,3,8.0,all,1677,0.7507453786523554
+all_sigmoid,"All datasets, sigmoid",44,pixelate,3,8.0,old4,655,0.7251908396946565
+all_sigmoid,"All datasets, sigmoid",44,pixelate,3,8.0,new,1022,0.7671232876712328
+all_sigmoid,"All datasets, sigmoid",44,pixelate,3,8.0,banana,587,0.7052810902896082
+all_sigmoid,"All datasets, sigmoid",44,pixelate,3,8.0,mango,75,0.9733333333333334
+all_sigmoid,"All datasets, sigmoid",44,pixelate,3,8.0,tomato,1015,0.7605911330049261
+all_sigmoid,"All datasets, sigmoid",44,pixelate,4,16.0,all,1677,0.6493738819320215
+all_sigmoid,"All datasets, sigmoid",44,pixelate,4,16.0,old4,655,0.6580152671755726
+all_sigmoid,"All datasets, sigmoid",44,pixelate,4,16.0,new,1022,0.6438356164383562
+all_sigmoid,"All datasets, sigmoid",44,pixelate,4,16.0,banana,587,0.5400340715502555
+all_sigmoid,"All datasets, sigmoid",44,pixelate,4,16.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,pixelate,4,16.0,tomato,1015,0.6926108374384237
+all_sigmoid,"All datasets, sigmoid",44,blur,1,1.0,all,1677,0.9189028026237328
+all_sigmoid,"All datasets, sigmoid",44,blur,1,1.0,old4,655,0.8641221374045801
+all_sigmoid,"All datasets, sigmoid",44,blur,1,1.0,new,1022,0.9540117416829745
+all_sigmoid,"All datasets, sigmoid",44,blur,1,1.0,banana,587,0.8943781942078365
+all_sigmoid,"All datasets, sigmoid",44,blur,1,1.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,blur,1,1.0,tomato,1015,0.9330049261083744
+all_sigmoid,"All datasets, sigmoid",44,blur,2,2.0,all,1677,0.9105545617173524
+all_sigmoid,"All datasets, sigmoid",44,blur,2,2.0,old4,655,0.850381679389313
+all_sigmoid,"All datasets, sigmoid",44,blur,2,2.0,new,1022,0.949119373776908
+all_sigmoid,"All datasets, sigmoid",44,blur,2,2.0,banana,587,0.8807495741056218
+all_sigmoid,"All datasets, sigmoid",44,blur,2,2.0,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",44,blur,2,2.0,tomato,1015,0.9251231527093596
+all_sigmoid,"All datasets, sigmoid",44,blur,3,4.0,all,1677,0.8342277877161598
+all_sigmoid,"All datasets, sigmoid",44,blur,3,4.0,old4,655,0.7541984732824427
+all_sigmoid,"All datasets, sigmoid",44,blur,3,4.0,new,1022,0.8855185909980431
+all_sigmoid,"All datasets, sigmoid",44,blur,3,4.0,banana,587,0.7614991482112436
+all_sigmoid,"All datasets, sigmoid",44,blur,3,4.0,mango,75,0.9866666666666667
+all_sigmoid,"All datasets, sigmoid",44,blur,3,4.0,tomato,1015,0.865024630541872
+all_sigmoid,"All datasets, sigmoid",44,blur,4,6.0,all,1677,0.7435897435897436
+all_sigmoid,"All datasets, sigmoid",44,blur,4,6.0,old4,655,0.6732824427480916
+all_sigmoid,"All datasets, sigmoid",44,blur,4,6.0,new,1022,0.7886497064579256
+all_sigmoid,"All datasets, sigmoid",44,blur,4,6.0,banana,587,0.645655877342419
+all_sigmoid,"All datasets, sigmoid",44,blur,4,6.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,blur,4,6.0,tomato,1015,0.787192118226601
+all_sigmoid,"All datasets, sigmoid",44,dark,1,0.8,all,1677,0.9254621347644604
+all_sigmoid,"All datasets, sigmoid",44,dark,1,0.8,old4,655,0.8763358778625954
+all_sigmoid,"All datasets, sigmoid",44,dark,1,0.8,new,1022,0.9569471624266145
+all_sigmoid,"All datasets, sigmoid",44,dark,1,0.8,banana,587,0.9011925042589438
+all_sigmoid,"All datasets, sigmoid",44,dark,1,0.8,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,dark,1,0.8,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",44,dark,2,0.6,all,1677,0.9236732259988074
+all_sigmoid,"All datasets, sigmoid",44,dark,2,0.6,old4,655,0.8702290076335878
+all_sigmoid,"All datasets, sigmoid",44,dark,2,0.6,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",44,dark,2,0.6,banana,587,0.9011925042589438
+all_sigmoid,"All datasets, sigmoid",44,dark,2,0.6,mango,75,0.8933333333333333
+all_sigmoid,"All datasets, sigmoid",44,dark,2,0.6,tomato,1015,0.9389162561576355
+all_sigmoid,"All datasets, sigmoid",44,dark,3,0.4,all,1677,0.9272510435301133
+all_sigmoid,"All datasets, sigmoid",44,dark,3,0.4,old4,655,0.8778625954198473
+all_sigmoid,"All datasets, sigmoid",44,dark,3,0.4,new,1022,0.958904109589041
+all_sigmoid,"All datasets, sigmoid",44,dark,3,0.4,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",44,dark,3,0.4,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,dark,3,0.4,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",44,dark,4,0.25,all,1677,0.9218843172331544
+all_sigmoid,"All datasets, sigmoid",44,dark,4,0.25,old4,655,0.8748091603053435
+all_sigmoid,"All datasets, sigmoid",44,dark,4,0.25,new,1022,0.952054794520548
+all_sigmoid,"All datasets, sigmoid",44,dark,4,0.25,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",44,dark,4,0.25,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",44,dark,4,0.25,tomato,1015,0.9339901477832512
+all_sigmoid,"All datasets, sigmoid",44,bright,1,1.25,all,1677,0.9266547406082289
+all_sigmoid,"All datasets, sigmoid",44,bright,1,1.25,old4,655,0.8839694656488549
+all_sigmoid,"All datasets, sigmoid",44,bright,1,1.25,new,1022,0.9540117416829745
+all_sigmoid,"All datasets, sigmoid",44,bright,1,1.25,banana,587,0.9045996592844975
+all_sigmoid,"All datasets, sigmoid",44,bright,1,1.25,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",44,bright,1,1.25,tomato,1015,0.9379310344827586
+all_sigmoid,"All datasets, sigmoid",44,bright,2,1.5,all,1677,0.9194991055456172
+all_sigmoid,"All datasets, sigmoid",44,bright,2,1.5,old4,655,0.8687022900763359
+all_sigmoid,"All datasets, sigmoid",44,bright,2,1.5,new,1022,0.952054794520548
+all_sigmoid,"All datasets, sigmoid",44,bright,2,1.5,banana,587,0.889267461669506
+all_sigmoid,"All datasets, sigmoid",44,bright,2,1.5,mango,75,0.9466666666666667
+all_sigmoid,"All datasets, sigmoid",44,bright,2,1.5,tomato,1015,0.9349753694581281
+all_sigmoid,"All datasets, sigmoid",44,bright,3,1.8,all,1677,0.9099582587954681
+all_sigmoid,"All datasets, sigmoid",44,bright,3,1.8,old4,655,0.850381679389313
+all_sigmoid,"All datasets, sigmoid",44,bright,3,1.8,new,1022,0.9481409001956947
+all_sigmoid,"All datasets, sigmoid",44,bright,3,1.8,banana,587,0.8739352640545145
+all_sigmoid,"All datasets, sigmoid",44,bright,3,1.8,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,bright,3,1.8,tomato,1015,0.9300492610837439
+all_sigmoid,"All datasets, sigmoid",44,bright,4,2.2,all,1677,0.8729874776386404
+all_sigmoid,"All datasets, sigmoid",44,bright,4,2.2,old4,655,0.7801526717557252
+all_sigmoid,"All datasets, sigmoid",44,bright,4,2.2,new,1022,0.9324853228962818
+all_sigmoid,"All datasets, sigmoid",44,bright,4,2.2,banana,587,0.8091993185689949
+all_sigmoid,"All datasets, sigmoid",44,bright,4,2.2,mango,75,0.7866666666666666
+all_sigmoid,"All datasets, sigmoid",44,bright,4,2.2,tomato,1015,0.916256157635468
+all_sigmoid,"All datasets, sigmoid",44,warm,1,0.1,all,1677,0.9206917113893858
+all_sigmoid,"All datasets, sigmoid",44,warm,1,0.1,old4,655,0.867175572519084
+all_sigmoid,"All datasets, sigmoid",44,warm,1,0.1,new,1022,0.9549902152641878
+all_sigmoid,"All datasets, sigmoid",44,warm,1,0.1,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",44,warm,1,0.1,mango,75,0.9066666666666666
+all_sigmoid,"All datasets, sigmoid",44,warm,1,0.1,tomato,1015,0.9359605911330049
+all_sigmoid,"All datasets, sigmoid",44,warm,2,0.2,all,1677,0.9159212880143113
+all_sigmoid,"All datasets, sigmoid",44,warm,2,0.2,old4,655,0.8625954198473282
+all_sigmoid,"All datasets, sigmoid",44,warm,2,0.2,new,1022,0.9500978473581213
+all_sigmoid,"All datasets, sigmoid",44,warm,2,0.2,banana,587,0.8875638841567292
+all_sigmoid,"All datasets, sigmoid",44,warm,2,0.2,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,warm,2,0.2,tomato,1015,0.9310344827586207
+all_sigmoid,"All datasets, sigmoid",44,warm,3,0.3,all,1677,0.9117471675611211
+all_sigmoid,"All datasets, sigmoid",44,warm,3,0.3,old4,655,0.8580152671755725
+all_sigmoid,"All datasets, sigmoid",44,warm,3,0.3,new,1022,0.9461839530332681
+all_sigmoid,"All datasets, sigmoid",44,warm,3,0.3,banana,587,0.889267461669506
+all_sigmoid,"All datasets, sigmoid",44,warm,3,0.3,mango,75,0.8666666666666667
+all_sigmoid,"All datasets, sigmoid",44,warm,3,0.3,tomato,1015,0.9280788177339901
+all_sigmoid,"All datasets, sigmoid",44,warm,4,0.4,all,1677,0.902206320810972
+all_sigmoid,"All datasets, sigmoid",44,warm,4,0.4,old4,655,0.8442748091603054
+all_sigmoid,"All datasets, sigmoid",44,warm,4,0.4,new,1022,0.9393346379647749
+all_sigmoid,"All datasets, sigmoid",44,warm,4,0.4,banana,587,0.8824531516183987
+all_sigmoid,"All datasets, sigmoid",44,warm,4,0.4,mango,75,0.8266666666666667
+all_sigmoid,"All datasets, sigmoid",44,warm,4,0.4,tomato,1015,0.9192118226600985
+all_sigmoid,"All datasets, sigmoid",44,cool,1,0.1,all,1677,0.9236732259988074
+all_sigmoid,"All datasets, sigmoid",44,cool,1,0.1,old4,655,0.8717557251908397
+all_sigmoid,"All datasets, sigmoid",44,cool,1,0.1,new,1022,0.9569471624266145
+all_sigmoid,"All datasets, sigmoid",44,cool,1,0.1,banana,587,0.8977853492333902
+all_sigmoid,"All datasets, sigmoid",44,cool,1,0.1,mango,75,0.9066666666666666
+all_sigmoid,"All datasets, sigmoid",44,cool,1,0.1,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",44,cool,2,0.2,all,1677,0.9206917113893858
+all_sigmoid,"All datasets, sigmoid",44,cool,2,0.2,old4,655,0.8625954198473282
+all_sigmoid,"All datasets, sigmoid",44,cool,2,0.2,new,1022,0.9579256360078278
+all_sigmoid,"All datasets, sigmoid",44,cool,2,0.2,banana,587,0.8909710391822828
+all_sigmoid,"All datasets, sigmoid",44,cool,2,0.2,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,cool,2,0.2,tomato,1015,0.9379310344827586
+all_sigmoid,"All datasets, sigmoid",44,cool,3,0.3,all,1677,0.913536076326774
+all_sigmoid,"All datasets, sigmoid",44,cool,3,0.3,old4,655,0.8473282442748091
+all_sigmoid,"All datasets, sigmoid",44,cool,3,0.3,new,1022,0.9559686888454012
+all_sigmoid,"All datasets, sigmoid",44,cool,3,0.3,banana,587,0.8773424190800682
+all_sigmoid,"All datasets, sigmoid",44,cool,3,0.3,mango,75,0.88
+all_sigmoid,"All datasets, sigmoid",44,cool,3,0.3,tomato,1015,0.9369458128078818
+all_sigmoid,"All datasets, sigmoid",44,cool,4,0.4,all,1677,0.8998211091234347
+all_sigmoid,"All datasets, sigmoid",44,cool,4,0.4,old4,655,0.8259541984732824
+all_sigmoid,"All datasets, sigmoid",44,cool,4,0.4,new,1022,0.9471624266144814
+all_sigmoid,"All datasets, sigmoid",44,cool,4,0.4,banana,587,0.8568994889267462
+all_sigmoid,"All datasets, sigmoid",44,cool,4,0.4,mango,75,0.84
+all_sigmoid,"All datasets, sigmoid",44,cool,4,0.4,tomato,1015,0.929064039408867
+all_sigmoid,"All datasets, sigmoid",44,noise,1,8.0,all,1677,0.9236732259988074
+all_sigmoid,"All datasets, sigmoid",44,noise,1,8.0,old4,655,0.8763358778625954
+all_sigmoid,"All datasets, sigmoid",44,noise,1,8.0,new,1022,0.9540117416829745
+all_sigmoid,"All datasets, sigmoid",44,noise,1,8.0,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",44,noise,1,8.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,noise,1,8.0,tomato,1015,0.9399014778325123
+all_sigmoid,"All datasets, sigmoid",44,noise,2,16.0,all,1677,0.9189028026237328
+all_sigmoid,"All datasets, sigmoid",44,noise,2,16.0,old4,655,0.8732824427480916
+all_sigmoid,"All datasets, sigmoid",44,noise,2,16.0,new,1022,0.9481409001956947
+all_sigmoid,"All datasets, sigmoid",44,noise,2,16.0,banana,587,0.8960817717206133
+all_sigmoid,"All datasets, sigmoid",44,noise,2,16.0,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,noise,2,16.0,tomato,1015,0.9310344827586207
+all_sigmoid,"All datasets, sigmoid",44,noise,3,32.0,all,1677,0.9075730471079309
+all_sigmoid,"All datasets, sigmoid",44,noise,3,32.0,old4,655,0.8534351145038168
+all_sigmoid,"All datasets, sigmoid",44,noise,3,32.0,new,1022,0.9422700587084148
+all_sigmoid,"All datasets, sigmoid",44,noise,3,32.0,banana,587,0.8824531516183987
+all_sigmoid,"All datasets, sigmoid",44,noise,3,32.0,mango,75,0.9333333333333333
+all_sigmoid,"All datasets, sigmoid",44,noise,3,32.0,tomato,1015,0.9201970443349754
+all_sigmoid,"All datasets, sigmoid",44,noise,4,48.0,all,1677,0.8872987477638641
+all_sigmoid,"All datasets, sigmoid",44,noise,4,48.0,old4,655,0.8381679389312977
+all_sigmoid,"All datasets, sigmoid",44,noise,4,48.0,new,1022,0.9187866927592955
+all_sigmoid,"All datasets, sigmoid",44,noise,4,48.0,banana,587,0.8705281090289608
+all_sigmoid,"All datasets, sigmoid",44,noise,4,48.0,mango,75,0.92
+all_sigmoid,"All datasets, sigmoid",44,noise,4,48.0,tomato,1015,0.8945812807881773
+all_softmax,"All datasets, softmax",44,clean,0,,all,1677,0.9272510435301133
+all_softmax,"All datasets, softmax",44,clean,0,,old4,655,0.8839694656488549
+all_softmax,"All datasets, softmax",44,clean,0,,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",44,clean,0,,banana,587,0.9028960817717206
+all_softmax,"All datasets, softmax",44,clean,0,,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",44,clean,0,,tomato,1015,0.9369458128078818
+all_softmax,"All datasets, softmax",44,jpeg,1,40.0,all,1677,0.9194991055456172
+all_softmax,"All datasets, softmax",44,jpeg,1,40.0,old4,655,0.8717557251908397
+all_softmax,"All datasets, softmax",44,jpeg,1,40.0,new,1022,0.9500978473581213
+all_softmax,"All datasets, softmax",44,jpeg,1,40.0,banana,587,0.8926746166950597
+all_softmax,"All datasets, softmax",44,jpeg,1,40.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,jpeg,1,40.0,tomato,1015,0.9310344827586207
+all_softmax,"All datasets, softmax",44,jpeg,2,20.0,all,1677,0.9165175909361956
+all_softmax,"All datasets, softmax",44,jpeg,2,20.0,old4,655,0.8625954198473282
+all_softmax,"All datasets, softmax",44,jpeg,2,20.0,new,1022,0.9510763209393346
+all_softmax,"All datasets, softmax",44,jpeg,2,20.0,banana,587,0.8841567291311755
+all_softmax,"All datasets, softmax",44,jpeg,2,20.0,mango,75,0.96
+all_softmax,"All datasets, softmax",44,jpeg,2,20.0,tomato,1015,0.9320197044334976
+all_softmax,"All datasets, softmax",44,jpeg,3,10.0,all,1677,0.8706022659511031
+all_softmax,"All datasets, softmax",44,jpeg,3,10.0,old4,655,0.7877862595419848
+all_softmax,"All datasets, softmax",44,jpeg,3,10.0,new,1022,0.923679060665362
+all_softmax,"All datasets, softmax",44,jpeg,3,10.0,banana,587,0.8245315161839863
+all_softmax,"All datasets, softmax",44,jpeg,3,10.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",44,jpeg,3,10.0,tomato,1015,0.8886699507389163
+all_softmax,"All datasets, softmax",44,jpeg,4,5.0,all,1677,0.7966607036374478
+all_softmax,"All datasets, softmax",44,jpeg,4,5.0,old4,655,0.7038167938931298
+all_softmax,"All datasets, softmax",44,jpeg,4,5.0,new,1022,0.8561643835616438
+all_softmax,"All datasets, softmax",44,jpeg,4,5.0,banana,587,0.7461669505962522
+all_softmax,"All datasets, softmax",44,jpeg,4,5.0,mango,75,0.8933333333333333
+all_softmax,"All datasets, softmax",44,jpeg,4,5.0,tomato,1015,0.81871921182266
+all_softmax,"All datasets, softmax",44,pixelate,1,2.0,all,1677,0.9296362552176506
+all_softmax,"All datasets, softmax",44,pixelate,1,2.0,old4,655,0.8916030534351145
+all_softmax,"All datasets, softmax",44,pixelate,1,2.0,new,1022,0.9540117416829745
+all_softmax,"All datasets, softmax",44,pixelate,1,2.0,banana,587,0.9080068143100511
+all_softmax,"All datasets, softmax",44,pixelate,1,2.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",44,pixelate,1,2.0,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",44,pixelate,2,4.0,all,1677,0.9111508646392368
+all_softmax,"All datasets, softmax",44,pixelate,2,4.0,old4,655,0.8610687022900764
+all_softmax,"All datasets, softmax",44,pixelate,2,4.0,new,1022,0.9432485322896281
+all_softmax,"All datasets, softmax",44,pixelate,2,4.0,banana,587,0.8739352640545145
+all_softmax,"All datasets, softmax",44,pixelate,2,4.0,mango,75,1.0
+all_softmax,"All datasets, softmax",44,pixelate,2,4.0,tomato,1015,0.9261083743842364
+all_softmax,"All datasets, softmax",44,pixelate,3,8.0,all,1677,0.7984496124031008
+all_softmax,"All datasets, softmax",44,pixelate,3,8.0,old4,655,0.7083969465648855
+all_softmax,"All datasets, softmax",44,pixelate,3,8.0,new,1022,0.8561643835616438
+all_softmax,"All datasets, softmax",44,pixelate,3,8.0,banana,587,0.7512776831345827
+all_softmax,"All datasets, softmax",44,pixelate,3,8.0,mango,75,0.9066666666666666
+all_softmax,"All datasets, softmax",44,pixelate,3,8.0,tomato,1015,0.8177339901477833
+all_softmax,"All datasets, softmax",44,pixelate,4,16.0,all,1677,0.6225402504472272
+all_softmax,"All datasets, softmax",44,pixelate,4,16.0,old4,655,0.5984732824427481
+all_softmax,"All datasets, softmax",44,pixelate,4,16.0,new,1022,0.6379647749510763
+all_softmax,"All datasets, softmax",44,pixelate,4,16.0,banana,587,0.5229982964224872
+all_softmax,"All datasets, softmax",44,pixelate,4,16.0,mango,75,0.7733333333333333
+all_softmax,"All datasets, softmax",44,pixelate,4,16.0,tomato,1015,0.6689655172413793
+all_softmax,"All datasets, softmax",44,blur,1,1.0,all,1677,0.9236732259988074
+all_softmax,"All datasets, softmax",44,blur,1,1.0,old4,655,0.8809160305343512
+all_softmax,"All datasets, softmax",44,blur,1,1.0,new,1022,0.9510763209393346
+all_softmax,"All datasets, softmax",44,blur,1,1.0,banana,587,0.9011925042589438
+all_softmax,"All datasets, softmax",44,blur,1,1.0,mango,75,0.96
+all_softmax,"All datasets, softmax",44,blur,1,1.0,tomato,1015,0.9339901477832512
+all_softmax,"All datasets, softmax",44,blur,2,2.0,all,1677,0.91711389385808
+all_softmax,"All datasets, softmax",44,blur,2,2.0,old4,655,0.8748091603053435
+all_softmax,"All datasets, softmax",44,blur,2,2.0,new,1022,0.9442270058708415
+all_softmax,"All datasets, softmax",44,blur,2,2.0,banana,587,0.8875638841567292
+all_softmax,"All datasets, softmax",44,blur,2,2.0,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",44,blur,2,2.0,tomato,1015,0.929064039408867
+all_softmax,"All datasets, softmax",44,blur,3,4.0,all,1677,0.8443649373881932
+all_softmax,"All datasets, softmax",44,blur,3,4.0,old4,655,0.7618320610687023
+all_softmax,"All datasets, softmax",44,blur,3,4.0,new,1022,0.8972602739726028
+all_softmax,"All datasets, softmax",44,blur,3,4.0,banana,587,0.7836456558773425
+all_softmax,"All datasets, softmax",44,blur,3,4.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,blur,3,4.0,tomato,1015,0.8699507389162562
+all_softmax,"All datasets, softmax",44,blur,4,6.0,all,1677,0.8103756708407871
+all_softmax,"All datasets, softmax",44,blur,4,6.0,old4,655,0.7099236641221374
+all_softmax,"All datasets, softmax",44,blur,4,6.0,new,1022,0.8747553816046967
+all_softmax,"All datasets, softmax",44,blur,4,6.0,banana,587,0.7444633730834753
+all_softmax,"All datasets, softmax",44,blur,4,6.0,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",44,blur,4,6.0,tomato,1015,0.8384236453201971
+all_softmax,"All datasets, softmax",44,dark,1,0.8,all,1677,0.9266547406082289
+all_softmax,"All datasets, softmax",44,dark,1,0.8,old4,655,0.8824427480916031
+all_softmax,"All datasets, softmax",44,dark,1,0.8,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",44,dark,1,0.8,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",44,dark,1,0.8,mango,75,1.0
+all_softmax,"All datasets, softmax",44,dark,1,0.8,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",44,dark,2,0.6,all,1677,0.9266547406082289
+all_softmax,"All datasets, softmax",44,dark,2,0.6,old4,655,0.8793893129770992
+all_softmax,"All datasets, softmax",44,dark,2,0.6,new,1022,0.9569471624266145
+all_softmax,"All datasets, softmax",44,dark,2,0.6,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",44,dark,2,0.6,mango,75,1.0
+all_softmax,"All datasets, softmax",44,dark,2,0.6,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",44,dark,3,0.4,all,1677,0.924865831842576
+all_softmax,"All datasets, softmax",44,dark,3,0.4,old4,655,0.8778625954198473
+all_softmax,"All datasets, softmax",44,dark,3,0.4,new,1022,0.9549902152641878
+all_softmax,"All datasets, softmax",44,dark,3,0.4,banana,587,0.899488926746167
+all_softmax,"All datasets, softmax",44,dark,3,0.4,mango,75,1.0
+all_softmax,"All datasets, softmax",44,dark,3,0.4,tomato,1015,0.9339901477832512
+all_softmax,"All datasets, softmax",44,dark,4,0.25,all,1677,0.9147286821705426
+all_softmax,"All datasets, softmax",44,dark,4,0.25,old4,655,0.867175572519084
+all_softmax,"All datasets, softmax",44,dark,4,0.25,new,1022,0.9452054794520548
+all_softmax,"All datasets, softmax",44,dark,4,0.25,banana,587,0.889267461669506
+all_softmax,"All datasets, softmax",44,dark,4,0.25,mango,75,1.0
+all_softmax,"All datasets, softmax",44,dark,4,0.25,tomato,1015,0.9231527093596059
+all_softmax,"All datasets, softmax",44,bright,1,1.25,all,1677,0.924865831842576
+all_softmax,"All datasets, softmax",44,bright,1,1.25,old4,655,0.8824427480916031
+all_softmax,"All datasets, softmax",44,bright,1,1.25,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",44,bright,1,1.25,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",44,bright,1,1.25,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",44,bright,1,1.25,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",44,bright,2,1.5,all,1677,0.9218843172331544
+all_softmax,"All datasets, softmax",44,bright,2,1.5,old4,655,0.8748091603053435
+all_softmax,"All datasets, softmax",44,bright,2,1.5,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",44,bright,2,1.5,banana,587,0.8943781942078365
+all_softmax,"All datasets, softmax",44,bright,2,1.5,mango,75,0.9466666666666667
+all_softmax,"All datasets, softmax",44,bright,2,1.5,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",44,bright,3,1.8,all,1677,0.9081693500298151
+all_softmax,"All datasets, softmax",44,bright,3,1.8,old4,655,0.8473282442748091
+all_softmax,"All datasets, softmax",44,bright,3,1.8,new,1022,0.9471624266144814
+all_softmax,"All datasets, softmax",44,bright,3,1.8,banana,587,0.8858603066439523
+all_softmax,"All datasets, softmax",44,bright,3,1.8,mango,75,0.84
+all_softmax,"All datasets, softmax",44,bright,3,1.8,tomato,1015,0.9261083743842364
+all_softmax,"All datasets, softmax",44,bright,4,2.2,all,1677,0.8861061419200954
+all_softmax,"All datasets, softmax",44,bright,4,2.2,old4,655,0.8106870229007633
+all_softmax,"All datasets, softmax",44,bright,4,2.2,new,1022,0.9344422700587084
+all_softmax,"All datasets, softmax",44,bright,4,2.2,banana,587,0.858603066439523
+all_softmax,"All datasets, softmax",44,bright,4,2.2,mango,75,0.76
+all_softmax,"All datasets, softmax",44,bright,4,2.2,tomato,1015,0.9113300492610837
+all_softmax,"All datasets, softmax",44,warm,1,0.1,all,1677,0.9236732259988074
+all_softmax,"All datasets, softmax",44,warm,1,0.1,old4,655,0.8732824427480916
+all_softmax,"All datasets, softmax",44,warm,1,0.1,new,1022,0.9559686888454012
+all_softmax,"All datasets, softmax",44,warm,1,0.1,banana,587,0.8926746166950597
+all_softmax,"All datasets, softmax",44,warm,1,0.1,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,warm,1,0.1,tomato,1015,0.9379310344827586
+all_softmax,"All datasets, softmax",44,warm,2,0.2,all,1677,0.9183064997018485
+all_softmax,"All datasets, softmax",44,warm,2,0.2,old4,655,0.8656488549618321
+all_softmax,"All datasets, softmax",44,warm,2,0.2,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",44,warm,2,0.2,banana,587,0.8841567291311755
+all_softmax,"All datasets, softmax",44,warm,2,0.2,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,warm,2,0.2,tomato,1015,0.9339901477832512
+all_softmax,"All datasets, softmax",44,warm,3,0.3,all,1677,0.9117471675611211
+all_softmax,"All datasets, softmax",44,warm,3,0.3,old4,655,0.8580152671755725
+all_softmax,"All datasets, softmax",44,warm,3,0.3,new,1022,0.9461839530332681
+all_softmax,"All datasets, softmax",44,warm,3,0.3,banana,587,0.879045996592845
+all_softmax,"All datasets, softmax",44,warm,3,0.3,mango,75,0.9333333333333333
+all_softmax,"All datasets, softmax",44,warm,3,0.3,tomato,1015,0.929064039408867
+all_softmax,"All datasets, softmax",44,warm,4,0.4,all,1677,0.900417412045319
+all_softmax,"All datasets, softmax",44,warm,4,0.4,old4,655,0.8473282442748091
+all_softmax,"All datasets, softmax",44,warm,4,0.4,new,1022,0.9344422700587084
+all_softmax,"All datasets, softmax",44,warm,4,0.4,banana,587,0.8722316865417377
+all_softmax,"All datasets, softmax",44,warm,4,0.4,mango,75,0.8933333333333333
+all_softmax,"All datasets, softmax",44,warm,4,0.4,tomato,1015,0.9172413793103448
+all_softmax,"All datasets, softmax",44,cool,1,0.1,all,1677,0.9314251639833036
+all_softmax,"All datasets, softmax",44,cool,1,0.1,old4,655,0.8885496183206106
+all_softmax,"All datasets, softmax",44,cool,1,0.1,new,1022,0.958904109589041
+all_softmax,"All datasets, softmax",44,cool,1,0.1,banana,587,0.9063032367972743
+all_softmax,"All datasets, softmax",44,cool,1,0.1,mango,75,0.9866666666666667
+all_softmax,"All datasets, softmax",44,cool,1,0.1,tomato,1015,0.941871921182266
+all_softmax,"All datasets, softmax",44,cool,2,0.2,all,1677,0.9230769230769231
+all_softmax,"All datasets, softmax",44,cool,2,0.2,old4,655,0.8763358778625954
+all_softmax,"All datasets, softmax",44,cool,2,0.2,new,1022,0.9530332681017613
+all_softmax,"All datasets, softmax",44,cool,2,0.2,banana,587,0.8909710391822828
+all_softmax,"All datasets, softmax",44,cool,2,0.2,mango,75,1.0
+all_softmax,"All datasets, softmax",44,cool,2,0.2,tomato,1015,0.9359605911330049
+all_softmax,"All datasets, softmax",44,cool,3,0.3,all,1677,0.9147286821705426
+all_softmax,"All datasets, softmax",44,cool,3,0.3,old4,655,0.8625954198473282
+all_softmax,"All datasets, softmax",44,cool,3,0.3,new,1022,0.9481409001956947
+all_softmax,"All datasets, softmax",44,cool,3,0.3,banana,587,0.8841567291311755
+all_softmax,"All datasets, softmax",44,cool,3,0.3,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,cool,3,0.3,tomato,1015,0.9280788177339901
+all_softmax,"All datasets, softmax",44,cool,4,0.4,all,1677,0.8920691711389386
+all_softmax,"All datasets, softmax",44,cool,4,0.4,old4,655,0.8183206106870229
+all_softmax,"All datasets, softmax",44,cool,4,0.4,new,1022,0.9393346379647749
+all_softmax,"All datasets, softmax",44,cool,4,0.4,banana,587,0.8449744463373083
+all_softmax,"All datasets, softmax",44,cool,4,0.4,mango,75,0.9066666666666666
+all_softmax,"All datasets, softmax",44,cool,4,0.4,tomato,1015,0.9182266009852217
+all_softmax,"All datasets, softmax",44,noise,1,8.0,all,1677,0.9218843172331544
+all_softmax,"All datasets, softmax",44,noise,1,8.0,old4,655,0.8748091603053435
+all_softmax,"All datasets, softmax",44,noise,1,8.0,new,1022,0.952054794520548
+all_softmax,"All datasets, softmax",44,noise,1,8.0,banana,587,0.8977853492333902
+all_softmax,"All datasets, softmax",44,noise,1,8.0,mango,75,0.96
+all_softmax,"All datasets, softmax",44,noise,1,8.0,tomato,1015,0.9330049261083744
+all_softmax,"All datasets, softmax",44,noise,2,16.0,all,1677,0.9117471675611211
+all_softmax,"All datasets, softmax",44,noise,2,16.0,old4,655,0.8595419847328244
+all_softmax,"All datasets, softmax",44,noise,2,16.0,new,1022,0.9452054794520548
+all_softmax,"All datasets, softmax",44,noise,2,16.0,banana,587,0.8807495741056218
+all_softmax,"All datasets, softmax",44,noise,2,16.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,noise,2,16.0,tomato,1015,0.9251231527093596
+all_softmax,"All datasets, softmax",44,noise,3,32.0,all,1677,0.8956469886702445
+all_softmax,"All datasets, softmax",44,noise,3,32.0,old4,655,0.8381679389312977
+all_softmax,"All datasets, softmax",44,noise,3,32.0,new,1022,0.9324853228962818
+all_softmax,"All datasets, softmax",44,noise,3,32.0,banana,587,0.8620102214650767
+all_softmax,"All datasets, softmax",44,noise,3,32.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,noise,3,32.0,tomato,1015,0.90935960591133
+all_softmax,"All datasets, softmax",44,noise,4,48.0,all,1677,0.8795468097793679
+all_softmax,"All datasets, softmax",44,noise,4,48.0,old4,655,0.8122137404580153
+all_softmax,"All datasets, softmax",44,noise,4,48.0,new,1022,0.9227005870841487
+all_softmax,"All datasets, softmax",44,noise,4,48.0,banana,587,0.8432708688245315
+all_softmax,"All datasets, softmax",44,noise,4,48.0,mango,75,0.9733333333333334
+all_softmax,"All datasets, softmax",44,noise,4,48.0,tomato,1015,0.8935960591133005
+old4_sigmoid,"Four old datasets only, sigmoid",44,clean,0,,all,1677,0.7060226595110316
+old4_sigmoid,"Four old datasets only, sigmoid",44,clean,0,,old4,655,0.8839694656488549
+old4_sigmoid,"Four old datasets only, sigmoid",44,clean,0,,new,1022,0.5919765166340509
+old4_sigmoid,"Four old datasets only, sigmoid",44,clean,0,,banana,587,0.8807495741056218
+old4_sigmoid,"Four old datasets only, sigmoid",44,clean,0,,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,clean,0,,tomato,1015,0.5852216748768473
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,1,40.0,all,1677,0.7125819916517591
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,1,40.0,old4,655,0.8885496183206106
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,1,40.0,new,1022,0.5998043052837574
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,1,40.0,banana,587,0.8756388415672913
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,1,40.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,1,40.0,tomato,1015,0.5980295566502463
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,2,20.0,all,1677,0.7119856887298748
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,2,20.0,old4,655,0.8748091603053435
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,2,20.0,new,1022,0.6076320939334638
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,2,20.0,banana,587,0.8517887563884157
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,2,20.0,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,2,20.0,tomato,1015,0.6128078817733991
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,3,10.0,all,1677,0.6791890280262374
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,3,10.0,old4,655,0.8091603053435115
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,3,10.0,new,1022,0.5958904109589042
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,3,10.0,banana,587,0.8330494037478705
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,3,10.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,3,10.0,tomato,1015,0.5684729064039409
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,4,5.0,all,1677,0.5855694692903995
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,4,5.0,old4,655,0.6977099236641221
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,4,5.0,new,1022,0.5136986301369864
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,4,5.0,banana,587,0.7597955706984668
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,4,5.0,mango,75,0.84
+old4_sigmoid,"Four old datasets only, sigmoid",44,jpeg,4,5.0,tomato,1015,0.4660098522167488
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,1,2.0,all,1677,0.731067382230173
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,1,2.0,old4,655,0.8763358778625954
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,1,2.0,new,1022,0.6379647749510763
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,1,2.0,banana,587,0.8722316865417377
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,1,2.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,1,2.0,tomato,1015,0.6315270935960591
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,2,4.0,all,1677,0.8044126416219439
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,2,4.0,old4,655,0.8366412213740458
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,2,4.0,new,1022,0.7837573385518591
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,2,4.0,banana,587,0.8500851788756388
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,2,4.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,2,4.0,tomato,1015,0.7655172413793103
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,3,8.0,all,1677,0.6440071556350626
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,3,8.0,old4,655,0.7053435114503817
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,3,8.0,new,1022,0.6046966731898239
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,3,8.0,banana,587,0.65587734241908
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,3,8.0,mango,75,0.9066666666666666
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,3,8.0,tomato,1015,0.6177339901477833
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,4,16.0,all,1677,0.5855694692903995
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,4,16.0,old4,655,0.6183206106870229
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,4,16.0,new,1022,0.5645792563600783
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,4,16.0,banana,587,0.5110732538330494
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,4,16.0,mango,75,0.7733333333333333
+old4_sigmoid,"Four old datasets only, sigmoid",44,pixelate,4,16.0,tomato,1015,0.6147783251231527
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,1,1.0,all,1677,0.7215265354800239
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,1,1.0,old4,655,0.8778625954198473
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,1,1.0,new,1022,0.6213307240704501
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,1,1.0,banana,587,0.8705281090289608
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,1,1.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,1,1.0,tomato,1015,0.6157635467980296
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,2,2.0,all,1677,0.7483601669648181
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,2,2.0,old4,655,0.8534351145038168
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,2,2.0,new,1022,0.6810176125244618
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,2,2.0,banana,587,0.8517887563884157
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,2,2.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,2,2.0,tomato,1015,0.6719211822660098
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,3,4.0,all,1677,0.7531305903398927
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,3,4.0,old4,655,0.8076335877862595
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,3,4.0,new,1022,0.7181996086105675
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,3,4.0,banana,587,0.797274275979557
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,3,4.0,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,3,4.0,tomato,1015,0.7113300492610838
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,4,6.0,all,1677,0.7251043530113298
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,4,6.0,old4,655,0.732824427480916
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,4,6.0,new,1022,0.7201565557729941
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,4,6.0,banana,587,0.7325383304940375
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,4,6.0,mango,75,0.92
+old4_sigmoid,"Four old datasets only, sigmoid",44,blur,4,6.0,tomato,1015,0.7064039408866996
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,1,0.8,all,1677,0.7078115682766846
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,1,0.8,old4,655,0.8900763358778626
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,1,0.8,new,1022,0.5909980430528375
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,1,0.8,banana,587,0.8841567291311755
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,1,0.8,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,1,0.8,tomato,1015,0.587192118226601
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,2,0.6,all,1677,0.7113893858079905
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,2,0.6,old4,655,0.8839694656488549
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,2,0.6,new,1022,0.6007827788649707
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,2,0.6,banana,587,0.8807495741056218
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,2,0.6,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,2,0.6,tomato,1015,0.5960591133004927
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,3,0.4,all,1677,0.7078115682766846
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,3,0.4,old4,655,0.8732824427480916
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,3,0.4,new,1022,0.601761252446184
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,3,0.4,banana,587,0.8722316865417377
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,3,0.4,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,3,0.4,tomato,1015,0.594088669950739
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,4,0.25,all,1677,0.7119856887298748
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,4,0.25,old4,655,0.8641221374045801
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,4,0.25,new,1022,0.6144814090019569
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,4,0.25,banana,587,0.8637137989778535
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,4,0.25,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",44,dark,4,0.25,tomato,1015,0.6059113300492611
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,1,1.25,all,1677,0.7137745974955277
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,1,1.25,old4,655,0.8885496183206106
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,1,1.25,new,1022,0.601761252446184
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,1,1.25,banana,587,0.8824531516183987
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,1,1.25,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,1,1.25,tomato,1015,0.5960591133004927
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,2,1.5,all,1677,0.7173524150268337
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,2,1.5,old4,655,0.8748091603053435
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,2,1.5,new,1022,0.6164383561643836
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,2,1.5,banana,587,0.8620102214650767
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,2,1.5,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,2,1.5,tomato,1015,0.6167487684729064
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,3,1.8,all,1677,0.6881335718545021
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,3,1.8,old4,655,0.8381679389312977
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,3,1.8,new,1022,0.5919765166340509
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,3,1.8,banana,587,0.8143100511073254
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,3,1.8,mango,75,0.8666666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,3,1.8,tomato,1015,0.6019704433497537
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,4,2.2,all,1677,0.6446034585569469
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,4,2.2,old4,655,0.7618320610687023
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,4,2.2,new,1022,0.5694716242661448
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,4,2.2,banana,587,0.7308347529812607
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,4,2.2,mango,75,0.76
+old4_sigmoid,"Four old datasets only, sigmoid",44,bright,4,2.2,tomato,1015,0.5862068965517241
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,1,0.1,all,1677,0.6982707215265355
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,1,0.1,old4,655,0.8839694656488549
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,1,0.1,new,1022,0.5792563600782779
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,1,0.1,banana,587,0.8807495741056218
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,1,0.1,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,1,0.1,tomato,1015,0.5714285714285714
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,2,0.2,all,1677,0.6839594514013119
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,2,0.2,old4,655,0.8824427480916031
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,2,0.2,new,1022,0.5567514677103719
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,2,0.2,banana,587,0.8705281090289608
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,2,0.2,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,2,0.2,tomato,1015,0.5536945812807882
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,3,0.3,all,1677,0.6708407871198568
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,3,0.3,old4,655,0.8717557251908397
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,3,0.3,new,1022,0.5420743639921722
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,3,0.3,banana,587,0.858603066439523
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,3,0.3,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,3,0.3,tomato,1015,0.5408866995073892
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,4,0.4,all,1677,0.6475849731663685
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,4,0.4,old4,655,0.8488549618320611
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,4,0.4,new,1022,0.5185909980430529
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,4,0.4,banana,587,0.8364565587734242
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,4,0.4,mango,75,0.88
+old4_sigmoid,"Four old datasets only, sigmoid",44,warm,4,0.4,tomato,1015,0.5211822660098522
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,1,0.1,all,1677,0.7125819916517591
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,1,0.1,old4,655,0.8885496183206106
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,1,0.1,new,1022,0.5998043052837574
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,1,0.1,banana,587,0.8807495741056218
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,1,0.1,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,1,0.1,tomato,1015,0.5960591133004927
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,2,0.2,all,1677,0.7084078711985689
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,2,0.2,old4,655,0.8763358778625954
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,2,0.2,new,1022,0.6007827788649707
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,2,0.2,banana,587,0.868824531516184
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,2,0.2,mango,75,0.9733333333333334
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,2,0.2,tomato,1015,0.5960591133004927
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,3,0.3,all,1677,0.716159809183065
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,3,0.3,old4,655,0.8641221374045801
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,3,0.3,new,1022,0.6213307240704501
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,3,0.3,banana,587,0.8534923339011925
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,3,0.3,mango,75,0.96
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,3,0.3,tomato,1015,0.6187192118226601
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,4,0.4,all,1677,0.7101967799642218
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,4,0.4,old4,655,0.8320610687022901
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,4,0.4,new,1022,0.6320939334637965
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,4,0.4,banana,587,0.8211243611584327
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,4,0.4,mango,75,0.9066666666666666
+old4_sigmoid,"Four old datasets only, sigmoid",44,cool,4,0.4,tomato,1015,0.6315270935960591
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,1,8.0,all,1677,0.7233154442456768
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,1,8.0,old4,655,0.8809160305343512
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,1,8.0,new,1022,0.6223091976516634
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,1,8.0,banana,587,0.8739352640545145
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,1,8.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,1,8.0,tomato,1015,0.6167487684729064
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,2,16.0,all,1677,0.7394156231365534
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,2,16.0,old4,655,0.8763358778625954
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,2,16.0,new,1022,0.6516634050880626
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,2,16.0,banana,587,0.8620102214650767
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,2,16.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,2,16.0,tomato,1015,0.6502463054187192
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,3,32.0,all,1677,0.7227191413237924
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,3,32.0,old4,655,0.8595419847328244
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,3,32.0,new,1022,0.6350293542074364
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,3,32.0,banana,587,0.838160136286201
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,3,32.0,mango,75,0.9866666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,3,32.0,tomato,1015,0.6364532019704433
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,4,48.0,all,1677,0.6994633273703041
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,4,48.0,old4,655,0.8442748091603054
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,4,48.0,new,1022,0.6066536203522505
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,4,48.0,banana,587,0.8313458262350937
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,4,48.0,mango,75,0.9466666666666667
+old4_sigmoid,"Four old datasets only, sigmoid",44,noise,4,48.0,tomato,1015,0.6049261083743842
+svm|clean,Colour SVM,0,clean,0,,all,1677,0.8610614192009541
+svm|clean,Colour SVM,0,clean,0,,old4,655,0.7893129770992366
+svm|clean,Colour SVM,0,clean,0,,new,1022,0.9070450097847358
+svm|clean,Colour SVM,0,clean,0,,banana,587,0.8568994889267462
+svm|clean,Colour SVM,0,clean,0,,mango,75,0.8533333333333334
+svm|clean,Colour SVM,0,clean,0,,tomato,1015,0.864039408866995
+svm|aug,"Colour SVM, with augmentation",0,clean,0,,all,1677,0.8485390578413834
+svm|aug,"Colour SVM, with augmentation",0,clean,0,,old4,655,0.7923664122137405
+svm|aug,"Colour SVM, with augmentation",0,clean,0,,new,1022,0.8845401174168297
+svm|aug,"Colour SVM, with augmentation",0,clean,0,,banana,587,0.848381601362862
+svm|aug,"Colour SVM, with augmentation",0,clean,0,,mango,75,0.9066666666666666
+svm|aug,"Colour SVM, with augmentation",0,clean,0,,tomato,1015,0.8443349753694581
+svm|clean,Colour SVM,0,jpeg,1,40.0,all,1677,0.8413834227787717
+svm|clean,Colour SVM,0,jpeg,1,40.0,old4,655,0.7374045801526717
+svm|clean,Colour SVM,0,jpeg,1,40.0,new,1022,0.9080234833659491
+svm|clean,Colour SVM,0,jpeg,1,40.0,banana,587,0.7989778534923339
+svm|clean,Colour SVM,0,jpeg,1,40.0,mango,75,0.8533333333333334
+svm|clean,Colour SVM,0,jpeg,1,40.0,tomato,1015,0.865024630541872
+svm|aug,"Colour SVM, with augmentation",0,jpeg,1,40.0,all,1677,0.8413834227787717
+svm|aug,"Colour SVM, with augmentation",0,jpeg,1,40.0,old4,655,0.7343511450381679
+svm|aug,"Colour SVM, with augmentation",0,jpeg,1,40.0,new,1022,0.9099804305283757
+svm|aug,"Colour SVM, with augmentation",0,jpeg,1,40.0,banana,587,0.7751277683134583
+svm|aug,"Colour SVM, with augmentation",0,jpeg,1,40.0,mango,75,0.9333333333333333
+svm|aug,"Colour SVM, with augmentation",0,jpeg,1,40.0,tomato,1015,0.8729064039408867
+svm|clean,Colour SVM,0,jpeg,2,20.0,all,1677,0.815742397137746
+svm|clean,Colour SVM,0,jpeg,2,20.0,old4,655,0.7129770992366412
+svm|clean,Colour SVM,0,jpeg,2,20.0,new,1022,0.8816046966731899
+svm|clean,Colour SVM,0,jpeg,2,20.0,banana,587,0.75809199318569
+svm|clean,Colour SVM,0,jpeg,2,20.0,mango,75,0.9066666666666666
+svm|clean,Colour SVM,0,jpeg,2,20.0,tomato,1015,0.8423645320197044
+svm|aug,"Colour SVM, with augmentation",0,jpeg,2,20.0,all,1677,0.8199165175909362
+svm|aug,"Colour SVM, with augmentation",0,jpeg,2,20.0,old4,655,0.7022900763358778
+svm|aug,"Colour SVM, with augmentation",0,jpeg,2,20.0,new,1022,0.8953033268101761
+svm|aug,"Colour SVM, with augmentation",0,jpeg,2,20.0,banana,587,0.737649063032368
+svm|aug,"Colour SVM, with augmentation",0,jpeg,2,20.0,mango,75,0.9466666666666667
+svm|aug,"Colour SVM, with augmentation",0,jpeg,2,20.0,tomato,1015,0.858128078817734
+svm|clean,Colour SVM,0,jpeg,3,10.0,all,1677,0.7674418604651163
+svm|clean,Colour SVM,0,jpeg,3,10.0,old4,655,0.6519083969465649
+svm|clean,Colour SVM,0,jpeg,3,10.0,new,1022,0.8414872798434442
+svm|clean,Colour SVM,0,jpeg,3,10.0,banana,587,0.727427597955707
+svm|clean,Colour SVM,0,jpeg,3,10.0,mango,75,0.9066666666666666
+svm|clean,Colour SVM,0,jpeg,3,10.0,tomato,1015,0.780295566502463
+svm|aug,"Colour SVM, with augmentation",0,jpeg,3,10.0,all,1677,0.7847346451997614
+svm|aug,"Colour SVM, with augmentation",0,jpeg,3,10.0,old4,655,0.6809160305343511
+svm|aug,"Colour SVM, with augmentation",0,jpeg,3,10.0,new,1022,0.8512720156555773
+svm|aug,"Colour SVM, with augmentation",0,jpeg,3,10.0,banana,587,0.7206132879045997
+svm|aug,"Colour SVM, with augmentation",0,jpeg,3,10.0,mango,75,0.96
+svm|aug,"Colour SVM, with augmentation",0,jpeg,3,10.0,tomato,1015,0.8088669950738916
+svm|clean,Colour SVM,0,jpeg,4,5.0,all,1677,0.6267143709004174
+svm|clean,Colour SVM,0,jpeg,4,5.0,old4,655,0.500763358778626
+svm|clean,Colour SVM,0,jpeg,4,5.0,new,1022,0.7074363992172211
+svm|clean,Colour SVM,0,jpeg,4,5.0,banana,587,0.6678023850085179
+svm|clean,Colour SVM,0,jpeg,4,5.0,mango,75,0.6133333333333333
+svm|clean,Colour SVM,0,jpeg,4,5.0,tomato,1015,0.6039408866995074
+svm|aug,"Colour SVM, with augmentation",0,jpeg,4,5.0,all,1677,0.7268932617769827
+svm|aug,"Colour SVM, with augmentation",0,jpeg,4,5.0,old4,655,0.6564885496183206
+svm|aug,"Colour SVM, with augmentation",0,jpeg,4,5.0,new,1022,0.7720156555772995
+svm|aug,"Colour SVM, with augmentation",0,jpeg,4,5.0,banana,587,0.686541737649063
+svm|aug,"Colour SVM, with augmentation",0,jpeg,4,5.0,mango,75,0.92
+svm|aug,"Colour SVM, with augmentation",0,jpeg,4,5.0,tomato,1015,0.7359605911330049
+svm|clean,Colour SVM,0,pixelate,1,2.0,all,1677,0.8389982110912343
+svm|clean,Colour SVM,0,pixelate,1,2.0,old4,655,0.7877862595419848
+svm|clean,Colour SVM,0,pixelate,1,2.0,new,1022,0.8718199608610567
+svm|clean,Colour SVM,0,pixelate,1,2.0,banana,587,0.8500851788756388
+svm|clean,Colour SVM,0,pixelate,1,2.0,mango,75,0.8666666666666667
+svm|clean,Colour SVM,0,pixelate,1,2.0,tomato,1015,0.8305418719211822
+svm|aug,"Colour SVM, with augmentation",0,pixelate,1,2.0,all,1677,0.8288610614192009
+svm|aug,"Colour SVM, with augmentation",0,pixelate,1,2.0,old4,655,0.7877862595419848
+svm|aug,"Colour SVM, with augmentation",0,pixelate,1,2.0,new,1022,0.8551859099804305
+svm|aug,"Colour SVM, with augmentation",0,pixelate,1,2.0,banana,587,0.8415672913117547
+svm|aug,"Colour SVM, with augmentation",0,pixelate,1,2.0,mango,75,0.9066666666666666
+svm|aug,"Colour SVM, with augmentation",0,pixelate,1,2.0,tomato,1015,0.8157635467980295
+svm|clean,Colour SVM,0,pixelate,2,4.0,all,1677,0.8413834227787717
+svm|clean,Colour SVM,0,pixelate,2,4.0,old4,655,0.7786259541984732
+svm|clean,Colour SVM,0,pixelate,2,4.0,new,1022,0.8816046966731899
+svm|clean,Colour SVM,0,pixelate,2,4.0,banana,587,0.8500851788756388
+svm|clean,Colour SVM,0,pixelate,2,4.0,mango,75,0.88
+svm|clean,Colour SVM,0,pixelate,2,4.0,tomato,1015,0.8334975369458129
+svm|aug,"Colour SVM, with augmentation",0,pixelate,2,4.0,all,1677,0.8336314847942755
+svm|aug,"Colour SVM, with augmentation",0,pixelate,2,4.0,old4,655,0.7770992366412214
+svm|aug,"Colour SVM, with augmentation",0,pixelate,2,4.0,new,1022,0.8698630136986302
+svm|aug,"Colour SVM, with augmentation",0,pixelate,2,4.0,banana,587,0.8347529812606473
+svm|aug,"Colour SVM, with augmentation",0,pixelate,2,4.0,mango,75,0.9066666666666666
+svm|aug,"Colour SVM, with augmentation",0,pixelate,2,4.0,tomato,1015,0.8275862068965517
+svm|clean,Colour SVM,0,pixelate,3,8.0,all,1677,0.8282647584973166
+svm|clean,Colour SVM,0,pixelate,3,8.0,old4,655,0.7603053435114504
+svm|clean,Colour SVM,0,pixelate,3,8.0,new,1022,0.8718199608610567
+svm|clean,Colour SVM,0,pixelate,3,8.0,banana,587,0.8347529812606473
+svm|clean,Colour SVM,0,pixelate,3,8.0,mango,75,0.8933333333333333
+svm|clean,Colour SVM,0,pixelate,3,8.0,tomato,1015,0.819704433497537
+svm|aug,"Colour SVM, with augmentation",0,pixelate,3,8.0,all,1677,0.8205128205128205
+svm|aug,"Colour SVM, with augmentation",0,pixelate,3,8.0,old4,655,0.7648854961832061
+svm|aug,"Colour SVM, with augmentation",0,pixelate,3,8.0,new,1022,0.8561643835616438
+svm|aug,"Colour SVM, with augmentation",0,pixelate,3,8.0,banana,587,0.8091993185689949
+svm|aug,"Colour SVM, with augmentation",0,pixelate,3,8.0,mango,75,0.9066666666666666
+svm|aug,"Colour SVM, with augmentation",0,pixelate,3,8.0,tomato,1015,0.8206896551724138
+svm|clean,Colour SVM,0,pixelate,4,16.0,all,1677,0.802623732856291
+svm|clean,Colour SVM,0,pixelate,4,16.0,old4,655,0.7419847328244275
+svm|clean,Colour SVM,0,pixelate,4,16.0,new,1022,0.8414872798434442
+svm|clean,Colour SVM,0,pixelate,4,16.0,banana,587,0.7887563884156729
+svm|clean,Colour SVM,0,pixelate,4,16.0,mango,75,0.92
+svm|clean,Colour SVM,0,pixelate,4,16.0,tomato,1015,0.8019704433497536
+svm|aug,"Colour SVM, with augmentation",0,pixelate,4,16.0,all,1677,0.800834824090638
+svm|aug,"Colour SVM, with augmentation",0,pixelate,4,16.0,old4,655,0.7435114503816794
+svm|aug,"Colour SVM, with augmentation",0,pixelate,4,16.0,new,1022,0.837573385518591
+svm|aug,"Colour SVM, with augmentation",0,pixelate,4,16.0,banana,587,0.7904599659284497
+svm|aug,"Colour SVM, with augmentation",0,pixelate,4,16.0,mango,75,0.92
+svm|aug,"Colour SVM, with augmentation",0,pixelate,4,16.0,tomato,1015,0.7980295566502463
+svm|clean,Colour SVM,0,blur,1,1.0,all,1677,0.8205128205128205
+svm|clean,Colour SVM,0,blur,1,1.0,old4,655,0.7740458015267175
+svm|clean,Colour SVM,0,blur,1,1.0,new,1022,0.850293542074364
+svm|clean,Colour SVM,0,blur,1,1.0,banana,587,0.848381601362862
+svm|clean,Colour SVM,0,blur,1,1.0,mango,75,0.8666666666666667
+svm|clean,Colour SVM,0,blur,1,1.0,tomato,1015,0.8009852216748768
+svm|aug,"Colour SVM, with augmentation",0,blur,1,1.0,all,1677,0.813953488372093
+svm|aug,"Colour SVM, with augmentation",0,blur,1,1.0,old4,655,0.7847328244274809
+svm|aug,"Colour SVM, with augmentation",0,blur,1,1.0,new,1022,0.8326810176125244
+svm|aug,"Colour SVM, with augmentation",0,blur,1,1.0,banana,587,0.8313458262350937
+svm|aug,"Colour SVM, with augmentation",0,blur,1,1.0,mango,75,0.92
+svm|aug,"Colour SVM, with augmentation",0,blur,1,1.0,tomato,1015,0.7960591133004926
+svm|clean,Colour SVM,0,blur,2,2.0,all,1677,0.7942754919499105
+svm|clean,Colour SVM,0,blur,2,2.0,old4,655,0.7557251908396947
+svm|clean,Colour SVM,0,blur,2,2.0,new,1022,0.8189823874755382
+svm|clean,Colour SVM,0,blur,2,2.0,banana,587,0.8296422487223168
+svm|clean,Colour SVM,0,blur,2,2.0,mango,75,0.8266666666666667
+svm|clean,Colour SVM,0,blur,2,2.0,tomato,1015,0.7714285714285715
+svm|aug,"Colour SVM, with augmentation",0,blur,2,2.0,all,1677,0.7960644007155635
+svm|aug,"Colour SVM, with augmentation",0,blur,2,2.0,old4,655,0.7618320610687023
+svm|aug,"Colour SVM, with augmentation",0,blur,2,2.0,new,1022,0.8180039138943248
+svm|aug,"Colour SVM, with augmentation",0,blur,2,2.0,banana,587,0.8143100511073254
+svm|aug,"Colour SVM, with augmentation",0,blur,2,2.0,mango,75,0.92
+svm|aug,"Colour SVM, with augmentation",0,blur,2,2.0,tomato,1015,0.7763546798029557
+svm|clean,Colour SVM,0,blur,3,4.0,all,1677,0.7841383422778772
+svm|clean,Colour SVM,0,blur,3,4.0,old4,655,0.7450381679389313
+svm|clean,Colour SVM,0,blur,3,4.0,new,1022,0.8091976516634051
+svm|clean,Colour SVM,0,blur,3,4.0,banana,587,0.7904599659284497
+svm|clean,Colour SVM,0,blur,3,4.0,mango,75,0.8533333333333334
+svm|clean,Colour SVM,0,blur,3,4.0,tomato,1015,0.7753694581280788
+svm|aug,"Colour SVM, with augmentation",0,blur,3,4.0,all,1677,0.7734048896839595
+svm|aug,"Colour SVM, with augmentation",0,blur,3,4.0,old4,655,0.7206106870229008
+svm|aug,"Colour SVM, with augmentation",0,blur,3,4.0,new,1022,0.8072407045009785
+svm|aug,"Colour SVM, with augmentation",0,blur,3,4.0,banana,587,0.7444633730834753
+svm|aug,"Colour SVM, with augmentation",0,blur,3,4.0,mango,75,0.92
+svm|aug,"Colour SVM, with augmentation",0,blur,3,4.0,tomato,1015,0.7793103448275862
+svm|clean,Colour SVM,0,blur,4,6.0,all,1677,0.7716159809183065
+svm|clean,Colour SVM,0,blur,4,6.0,old4,655,0.7251908396946565
+svm|clean,Colour SVM,0,blur,4,6.0,new,1022,0.8013698630136986
+svm|clean,Colour SVM,0,blur,4,6.0,banana,587,0.7495741056218058
+svm|clean,Colour SVM,0,blur,4,6.0,mango,75,0.88
+svm|clean,Colour SVM,0,blur,4,6.0,tomato,1015,0.7763546798029557
+svm|aug,"Colour SVM, with augmentation",0,blur,4,6.0,all,1677,0.7447823494335122
+svm|aug,"Colour SVM, with augmentation",0,blur,4,6.0,old4,655,0.6610687022900763
+svm|aug,"Colour SVM, with augmentation",0,blur,4,6.0,new,1022,0.7984344422700587
+svm|aug,"Colour SVM, with augmentation",0,blur,4,6.0,banana,587,0.6575809199318569
+svm|aug,"Colour SVM, with augmentation",0,blur,4,6.0,mango,75,0.92
+svm|aug,"Colour SVM, with augmentation",0,blur,4,6.0,tomato,1015,0.7822660098522167
+svm|clean,Colour SVM,0,dark,1,0.8,all,1677,0.6744186046511628
+svm|clean,Colour SVM,0,dark,1,0.8,old4,655,0.5343511450381679
+svm|clean,Colour SVM,0,dark,1,0.8,new,1022,0.764187866927593
+svm|clean,Colour SVM,0,dark,1,0.8,banana,587,0.4906303236797274
+svm|clean,Colour SVM,0,dark,1,0.8,mango,75,0.6933333333333334
+svm|clean,Colour SVM,0,dark,1,0.8,tomato,1015,0.7793103448275862
+svm|aug,"Colour SVM, with augmentation",0,dark,1,0.8,all,1677,0.8199165175909362
+svm|aug,"Colour SVM, with augmentation",0,dark,1,0.8,old4,655,0.7465648854961832
+svm|aug,"Colour SVM, with augmentation",0,dark,1,0.8,new,1022,0.8669275929549902
+svm|aug,"Colour SVM, with augmentation",0,dark,1,0.8,banana,587,0.7921635434412265
+svm|aug,"Colour SVM, with augmentation",0,dark,1,0.8,mango,75,0.9066666666666666
+svm|aug,"Colour SVM, with augmentation",0,dark,1,0.8,tomato,1015,0.8295566502463054
+svm|clean,Colour SVM,0,dark,2,0.6,all,1677,0.5217650566487776
+svm|clean,Colour SVM,0,dark,2,0.6,old4,655,0.4366412213740458
+svm|clean,Colour SVM,0,dark,2,0.6,new,1022,0.576320939334638
+svm|clean,Colour SVM,0,dark,2,0.6,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,dark,2,0.6,mango,75,0.48
+svm|clean,Colour SVM,0,dark,2,0.6,tomato,1015,0.6581280788177339
+svm|aug,"Colour SVM, with augmentation",0,dark,2,0.6,all,1677,0.789505068574836
+svm|aug,"Colour SVM, with augmentation",0,dark,2,0.6,old4,655,0.6961832061068702
+svm|aug,"Colour SVM, with augmentation",0,dark,2,0.6,new,1022,0.8493150684931506
+svm|aug,"Colour SVM, with augmentation",0,dark,2,0.6,banana,587,0.7512776831345827
+svm|aug,"Colour SVM, with augmentation",0,dark,2,0.6,mango,75,0.8933333333333333
+svm|aug,"Colour SVM, with augmentation",0,dark,2,0.6,tomato,1015,0.8039408866995074
+svm|clean,Colour SVM,0,dark,3,0.4,all,1677,0.4162194394752534
+svm|clean,Colour SVM,0,dark,3,0.4,old4,655,0.44274809160305345
+svm|clean,Colour SVM,0,dark,3,0.4,new,1022,0.39921722113502933
+svm|clean,Colour SVM,0,dark,3,0.4,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,dark,3,0.4,mango,75,0.48
+svm|clean,Colour SVM,0,dark,3,0.4,tomato,1015,0.483743842364532
+svm|aug,"Colour SVM, with augmentation",0,dark,3,0.4,all,1677,0.689922480620155
+svm|aug,"Colour SVM, with augmentation",0,dark,3,0.4,old4,655,0.5709923664122137
+svm|aug,"Colour SVM, with augmentation",0,dark,3,0.4,new,1022,0.7661448140900196
+svm|aug,"Colour SVM, with augmentation",0,dark,3,0.4,banana,587,0.6439522998296422
+svm|aug,"Colour SVM, with augmentation",0,dark,3,0.4,mango,75,0.64
+svm|aug,"Colour SVM, with augmentation",0,dark,3,0.4,tomato,1015,0.7201970443349753
+svm|clean,Colour SVM,0,dark,4,0.25,all,1677,0.4394752534287418
+svm|clean,Colour SVM,0,dark,4,0.25,old4,655,0.44274809160305345
+svm|clean,Colour SVM,0,dark,4,0.25,new,1022,0.43737769080234834
+svm|clean,Colour SVM,0,dark,4,0.25,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,dark,4,0.25,mango,75,0.48
+svm|clean,Colour SVM,0,dark,4,0.25,tomato,1015,0.5221674876847291
+svm|aug,"Colour SVM, with augmentation",0,dark,4,0.25,all,1677,0.5152057245080501
+svm|aug,"Colour SVM, with augmentation",0,dark,4,0.25,old4,655,0.3297709923664122
+svm|aug,"Colour SVM, with augmentation",0,dark,4,0.25,new,1022,0.6340508806262231
+svm|aug,"Colour SVM, with augmentation",0,dark,4,0.25,banana,587,0.3321976149914821
+svm|aug,"Colour SVM, with augmentation",0,dark,4,0.25,mango,75,0.28
+svm|aug,"Colour SVM, with augmentation",0,dark,4,0.25,tomato,1015,0.638423645320197
+svm|clean,Colour SVM,0,bright,1,1.25,all,1677,0.7054263565891473
+svm|clean,Colour SVM,0,bright,1,1.25,old4,655,0.6564885496183206
+svm|clean,Colour SVM,0,bright,1,1.25,new,1022,0.7367906066536204
+svm|clean,Colour SVM,0,bright,1,1.25,banana,587,0.7342419080068143
+svm|clean,Colour SVM,0,bright,1,1.25,mango,75,0.6933333333333334
+svm|clean,Colour SVM,0,bright,1,1.25,tomato,1015,0.6896551724137931
+svm|aug,"Colour SVM, with augmentation",0,bright,1,1.25,all,1677,0.8419797257006559
+svm|aug,"Colour SVM, with augmentation",0,bright,1,1.25,old4,655,0.749618320610687
+svm|aug,"Colour SVM, with augmentation",0,bright,1,1.25,new,1022,0.901174168297456
+svm|aug,"Colour SVM, with augmentation",0,bright,1,1.25,banana,587,0.807495741056218
+svm|aug,"Colour SVM, with augmentation",0,bright,1,1.25,mango,75,0.88
+svm|aug,"Colour SVM, with augmentation",0,bright,1,1.25,tomato,1015,0.8591133004926108
+svm|clean,Colour SVM,0,bright,2,1.5,all,1677,0.6177698270721527
+svm|clean,Colour SVM,0,bright,2,1.5,old4,655,0.5343511450381679
+svm|clean,Colour SVM,0,bright,2,1.5,new,1022,0.6712328767123288
+svm|clean,Colour SVM,0,bright,2,1.5,banana,587,0.5894378194207837
+svm|clean,Colour SVM,0,bright,2,1.5,mango,75,0.68
+svm|clean,Colour SVM,0,bright,2,1.5,tomato,1015,0.6295566502463055
+svm|aug,"Colour SVM, with augmentation",0,bright,2,1.5,all,1677,0.815742397137746
+svm|aug,"Colour SVM, with augmentation",0,bright,2,1.5,old4,655,0.6885496183206107
+svm|aug,"Colour SVM, with augmentation",0,bright,2,1.5,new,1022,0.8972602739726028
+svm|aug,"Colour SVM, with augmentation",0,bright,2,1.5,banana,587,0.7546848381601363
+svm|aug,"Colour SVM, with augmentation",0,bright,2,1.5,mango,75,0.8133333333333334
+svm|aug,"Colour SVM, with augmentation",0,bright,2,1.5,tomato,1015,0.8512315270935961
+svm|clean,Colour SVM,0,bright,3,1.8,all,1677,0.6416219439475254
+svm|clean,Colour SVM,0,bright,3,1.8,old4,655,0.549618320610687
+svm|clean,Colour SVM,0,bright,3,1.8,new,1022,0.700587084148728
+svm|clean,Colour SVM,0,bright,3,1.8,banana,587,0.637137989778535
+svm|clean,Colour SVM,0,bright,3,1.8,mango,75,0.5866666666666667
+svm|clean,Colour SVM,0,bright,3,1.8,tomato,1015,0.6482758620689655
+svm|aug,"Colour SVM, with augmentation",0,bright,3,1.8,all,1677,0.7418008348240906
+svm|aug,"Colour SVM, with augmentation",0,bright,3,1.8,old4,655,0.6396946564885496
+svm|aug,"Colour SVM, with augmentation",0,bright,3,1.8,new,1022,0.8072407045009785
+svm|aug,"Colour SVM, with augmentation",0,bright,3,1.8,banana,587,0.7052810902896082
+svm|aug,"Colour SVM, with augmentation",0,bright,3,1.8,mango,75,0.6666666666666666
+svm|aug,"Colour SVM, with augmentation",0,bright,3,1.8,tomato,1015,0.7684729064039408
+svm|clean,Colour SVM,0,bright,4,2.2,all,1677,0.6493738819320215
+svm|clean,Colour SVM,0,bright,4,2.2,old4,655,0.5251908396946565
+svm|clean,Colour SVM,0,bright,4,2.2,new,1022,0.7289628180039139
+svm|clean,Colour SVM,0,bright,4,2.2,banana,587,0.6337308347529813
+svm|clean,Colour SVM,0,bright,4,2.2,mango,75,0.49333333333333335
+svm|clean,Colour SVM,0,bright,4,2.2,tomato,1015,0.6699507389162561
+svm|aug,"Colour SVM, with augmentation",0,bright,4,2.2,all,1677,0.6803816338700059
+svm|aug,"Colour SVM, with augmentation",0,bright,4,2.2,old4,655,0.5465648854961832
+svm|aug,"Colour SVM, with augmentation",0,bright,4,2.2,new,1022,0.7661448140900196
+svm|aug,"Colour SVM, with augmentation",0,bright,4,2.2,banana,587,0.65587734241908
+svm|aug,"Colour SVM, with augmentation",0,bright,4,2.2,mango,75,0.48
+svm|aug,"Colour SVM, with augmentation",0,bright,4,2.2,tomato,1015,0.7093596059113301
+svm|clean,Colour SVM,0,warm,1,0.1,all,1677,0.3321407274895647
+svm|clean,Colour SVM,0,warm,1,0.1,old4,655,0.4305343511450382
+svm|clean,Colour SVM,0,warm,1,0.1,new,1022,0.2690802348336595
+svm|clean,Colour SVM,0,warm,1,0.1,banana,587,0.30153321976149916
+svm|clean,Colour SVM,0,warm,1,0.1,mango,75,0.6933333333333334
+svm|clean,Colour SVM,0,warm,1,0.1,tomato,1015,0.32315270935960594
+svm|aug,"Colour SVM, with augmentation",0,warm,1,0.1,all,1677,0.727489564698867
+svm|aug,"Colour SVM, with augmentation",0,warm,1,0.1,old4,655,0.5923664122137404
+svm|aug,"Colour SVM, with augmentation",0,warm,1,0.1,new,1022,0.8140900195694716
+svm|aug,"Colour SVM, with augmentation",0,warm,1,0.1,banana,587,0.7137989778534923
+svm|aug,"Colour SVM, with augmentation",0,warm,1,0.1,mango,75,0.8666666666666667
+svm|aug,"Colour SVM, with augmentation",0,warm,1,0.1,tomato,1015,0.7251231527093596
+svm|clean,Colour SVM,0,warm,2,0.2,all,1677,0.45855694692904
+svm|clean,Colour SVM,0,warm,2,0.2,old4,655,0.30229007633587784
+svm|clean,Colour SVM,0,warm,2,0.2,new,1022,0.5587084148727984
+svm|clean,Colour SVM,0,warm,2,0.2,banana,587,0.293015332197615
+svm|clean,Colour SVM,0,warm,2,0.2,mango,75,0.5333333333333333
+svm|clean,Colour SVM,0,warm,2,0.2,tomato,1015,0.548768472906404
+svm|aug,"Colour SVM, with augmentation",0,warm,2,0.2,all,1677,0.7072152653548003
+svm|aug,"Colour SVM, with augmentation",0,warm,2,0.2,old4,655,0.5786259541984733
+svm|aug,"Colour SVM, with augmentation",0,warm,2,0.2,new,1022,0.7896281800391389
+svm|aug,"Colour SVM, with augmentation",0,warm,2,0.2,banana,587,0.7001703577512777
+svm|aug,"Colour SVM, with augmentation",0,warm,2,0.2,mango,75,0.7466666666666667
+svm|aug,"Colour SVM, with augmentation",0,warm,2,0.2,tomato,1015,0.7083743842364532
+svm|clean,Colour SVM,0,warm,3,0.3,all,1677,0.4883720930232558
+svm|clean,Colour SVM,0,warm,3,0.3,old4,655,0.44122137404580153
+svm|clean,Colour SVM,0,warm,3,0.3,new,1022,0.5185909980430529
+svm|clean,Colour SVM,0,warm,3,0.3,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,warm,3,0.3,mango,75,0.48
+svm|clean,Colour SVM,0,warm,3,0.3,tomato,1015,0.6029556650246305
+svm|aug,"Colour SVM, with augmentation",0,warm,3,0.3,all,1677,0.3118664281454979
+svm|aug,"Colour SVM, with augmentation",0,warm,3,0.3,old4,655,0.26717557251908397
+svm|aug,"Colour SVM, with augmentation",0,warm,3,0.3,new,1022,0.3405088062622309
+svm|aug,"Colour SVM, with augmentation",0,warm,3,0.3,banana,587,0.3339011925042589
+svm|aug,"Colour SVM, with augmentation",0,warm,3,0.3,mango,75,0.26666666666666666
+svm|aug,"Colour SVM, with augmentation",0,warm,3,0.3,tomato,1015,0.3024630541871921
+svm|clean,Colour SVM,0,warm,4,0.4,all,1677,0.3601669648181276
+svm|clean,Colour SVM,0,warm,4,0.4,old4,655,0.2931297709923664
+svm|clean,Colour SVM,0,warm,4,0.4,new,1022,0.40313111545988256
+svm|clean,Colour SVM,0,warm,4,0.4,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,warm,4,0.4,mango,75,0.48
+svm|clean,Colour SVM,0,warm,4,0.4,tomato,1015,0.39113300492610836
+svm|aug,"Colour SVM, with augmentation",0,warm,4,0.4,all,1677,0.4824090638044126
+svm|aug,"Colour SVM, with augmentation",0,warm,4,0.4,old4,655,0.3267175572519084
+svm|aug,"Colour SVM, with augmentation",0,warm,4,0.4,new,1022,0.5821917808219178
+svm|aug,"Colour SVM, with augmentation",0,warm,4,0.4,banana,587,0.3339011925042589
+svm|aug,"Colour SVM, with augmentation",0,warm,4,0.4,mango,75,0.28
+svm|aug,"Colour SVM, with augmentation",0,warm,4,0.4,tomato,1015,0.5832512315270936
+svm|clean,Colour SVM,0,cool,1,0.1,all,1677,0.6207513416815742
+svm|clean,Colour SVM,0,cool,1,0.1,old4,655,0.4900763358778626
+svm|clean,Colour SVM,0,cool,1,0.1,new,1022,0.7045009784735812
+svm|clean,Colour SVM,0,cool,1,0.1,banana,587,0.4906303236797274
+svm|clean,Colour SVM,0,cool,1,0.1,mango,75,0.6266666666666667
+svm|clean,Colour SVM,0,cool,1,0.1,tomato,1015,0.6955665024630542
+svm|aug,"Colour SVM, with augmentation",0,cool,1,0.1,all,1677,0.7686344663088849
+svm|aug,"Colour SVM, with augmentation",0,cool,1,0.1,old4,655,0.683969465648855
+svm|aug,"Colour SVM, with augmentation",0,cool,1,0.1,new,1022,0.8228962818003914
+svm|aug,"Colour SVM, with augmentation",0,cool,1,0.1,banana,587,0.7120954003407155
+svm|aug,"Colour SVM, with augmentation",0,cool,1,0.1,mango,75,0.8533333333333334
+svm|aug,"Colour SVM, with augmentation",0,cool,1,0.1,tomato,1015,0.7950738916256158
+svm|clean,Colour SVM,0,cool,2,0.2,all,1677,0.5152057245080501
+svm|clean,Colour SVM,0,cool,2,0.2,old4,655,0.4015267175572519
+svm|clean,Colour SVM,0,cool,2,0.2,new,1022,0.5880626223091977
+svm|clean,Colour SVM,0,cool,2,0.2,banana,587,0.27427597955706984
+svm|clean,Colour SVM,0,cool,2,0.2,mango,75,0.48
+svm|clean,Colour SVM,0,cool,2,0.2,tomato,1015,0.6571428571428571
+svm|aug,"Colour SVM, with augmentation",0,cool,2,0.2,all,1677,0.774597495527728
+svm|aug,"Colour SVM, with augmentation",0,cool,2,0.2,old4,655,0.7038167938931298
+svm|aug,"Colour SVM, with augmentation",0,cool,2,0.2,new,1022,0.8199608610567515
+svm|aug,"Colour SVM, with augmentation",0,cool,2,0.2,banana,587,0.7393526405451448
+svm|aug,"Colour SVM, with augmentation",0,cool,2,0.2,mango,75,0.72
+svm|aug,"Colour SVM, with augmentation",0,cool,2,0.2,tomato,1015,0.7990147783251231
+svm|clean,Colour SVM,0,cool,3,0.3,all,1677,0.4991055456171735
+svm|clean,Colour SVM,0,cool,3,0.3,old4,655,0.44274809160305345
+svm|clean,Colour SVM,0,cool,3,0.3,new,1022,0.5352250489236791
+svm|clean,Colour SVM,0,cool,3,0.3,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,cool,3,0.3,mango,75,0.48
+svm|clean,Colour SVM,0,cool,3,0.3,tomato,1015,0.6206896551724138
+svm|aug,"Colour SVM, with augmentation",0,cool,3,0.3,all,1677,0.5295169946332737
+svm|aug,"Colour SVM, with augmentation",0,cool,3,0.3,old4,655,0.26106870229007634
+svm|aug,"Colour SVM, with augmentation",0,cool,3,0.3,new,1022,0.7015655577299413
+svm|aug,"Colour SVM, with augmentation",0,cool,3,0.3,banana,587,0.3424190800681431
+svm|aug,"Colour SVM, with augmentation",0,cool,3,0.3,mango,75,0.30666666666666664
+svm|aug,"Colour SVM, with augmentation",0,cool,3,0.3,tomato,1015,0.6541871921182266
+svm|clean,Colour SVM,0,cool,4,0.4,all,1677,0.47346451997614786
+svm|clean,Colour SVM,0,cool,4,0.4,old4,655,0.44274809160305345
+svm|clean,Colour SVM,0,cool,4,0.4,new,1022,0.4931506849315068
+svm|clean,Colour SVM,0,cool,4,0.4,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,cool,4,0.4,mango,75,0.48
+svm|clean,Colour SVM,0,cool,4,0.4,tomato,1015,0.5783251231527093
+svm|aug,"Colour SVM, with augmentation",0,cool,4,0.4,all,1677,0.3780560524746571
+svm|aug,"Colour SVM, with augmentation",0,cool,4,0.4,old4,655,0.24274809160305344
+svm|aug,"Colour SVM, with augmentation",0,cool,4,0.4,new,1022,0.46477495107632094
+svm|aug,"Colour SVM, with augmentation",0,cool,4,0.4,banana,587,0.3321976149914821
+svm|aug,"Colour SVM, with augmentation",0,cool,4,0.4,mango,75,0.28
+svm|aug,"Colour SVM, with augmentation",0,cool,4,0.4,tomato,1015,0.41182266009852214
+svm|clean,Colour SVM,0,noise,1,8.0,all,1677,0.7996422182468694
+svm|clean,Colour SVM,0,noise,1,8.0,old4,655,0.6931297709923664
+svm|clean,Colour SVM,0,noise,1,8.0,new,1022,0.8679060665362035
+svm|clean,Colour SVM,0,noise,1,8.0,banana,587,0.7393526405451448
+svm|clean,Colour SVM,0,noise,1,8.0,mango,75,0.7066666666666667
+svm|clean,Colour SVM,0,noise,1,8.0,tomato,1015,0.8413793103448276
+svm|aug,"Colour SVM, with augmentation",0,noise,1,8.0,all,1677,0.8461538461538461
+svm|aug,"Colour SVM, with augmentation",0,noise,1,8.0,old4,655,0.7541984732824427
+svm|aug,"Colour SVM, with augmentation",0,noise,1,8.0,new,1022,0.9050880626223092
+svm|aug,"Colour SVM, with augmentation",0,noise,1,8.0,banana,587,0.7751277683134583
+svm|aug,"Colour SVM, with augmentation",0,noise,1,8.0,mango,75,0.9333333333333333
+svm|aug,"Colour SVM, with augmentation",0,noise,1,8.0,tomato,1015,0.8807881773399014
+svm|clean,Colour SVM,0,noise,2,16.0,all,1677,0.616577221228384
+svm|clean,Colour SVM,0,noise,2,16.0,old4,655,0.6458015267175573
+svm|clean,Colour SVM,0,noise,2,16.0,new,1022,0.5978473581213307
+svm|clean,Colour SVM,0,noise,2,16.0,banana,587,0.7155025553662692
+svm|clean,Colour SVM,0,noise,2,16.0,mango,75,0.48
+svm|clean,Colour SVM,0,noise,2,16.0,tomato,1015,0.5694581280788177
+svm|aug,"Colour SVM, with augmentation",0,noise,2,16.0,all,1677,0.8425760286225402
+svm|aug,"Colour SVM, with augmentation",0,noise,2,16.0,old4,655,0.7618320610687023
+svm|aug,"Colour SVM, with augmentation",0,noise,2,16.0,new,1022,0.8943248532289628
+svm|aug,"Colour SVM, with augmentation",0,noise,2,16.0,banana,587,0.7853492333901193
+svm|aug,"Colour SVM, with augmentation",0,noise,2,16.0,mango,75,0.9066666666666666
+svm|aug,"Colour SVM, with augmentation",0,noise,2,16.0,tomato,1015,0.870935960591133
+svm|clean,Colour SVM,0,noise,3,32.0,all,1677,0.32379248658318427
+svm|clean,Colour SVM,0,noise,3,32.0,old4,655,0.29465648854961835
+svm|clean,Colour SVM,0,noise,3,32.0,new,1022,0.3424657534246575
+svm|clean,Colour SVM,0,noise,3,32.0,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,noise,3,32.0,mango,75,0.48
+svm|clean,Colour SVM,0,noise,3,32.0,tomato,1015,0.3310344827586207
+svm|aug,"Colour SVM, with augmentation",0,noise,3,32.0,all,1677,0.6302921884317233
+svm|aug,"Colour SVM, with augmentation",0,noise,3,32.0,old4,655,0.5206106870229008
+svm|aug,"Colour SVM, with augmentation",0,noise,3,32.0,new,1022,0.700587084148728
+svm|aug,"Colour SVM, with augmentation",0,noise,3,32.0,banana,587,0.534923339011925
+svm|aug,"Colour SVM, with augmentation",0,noise,3,32.0,mango,75,0.4666666666666667
+svm|aug,"Colour SVM, with augmentation",0,noise,3,32.0,tomato,1015,0.6975369458128079
+svm|clean,Colour SVM,0,noise,4,48.0,all,1677,0.22182468694096602
+svm|clean,Colour SVM,0,noise,4,48.0,old4,655,0.29465648854961835
+svm|clean,Colour SVM,0,noise,4,48.0,new,1022,0.175146771037182
+svm|clean,Colour SVM,0,noise,4,48.0,banana,587,0.29131175468483816
+svm|clean,Colour SVM,0,noise,4,48.0,mango,75,0.48
+svm|clean,Colour SVM,0,noise,4,48.0,tomato,1015,0.1625615763546798
+svm|aug,"Colour SVM, with augmentation",0,noise,4,48.0,all,1677,0.2564102564102564
+svm|aug,"Colour SVM, with augmentation",0,noise,4,48.0,old4,655,0.19389312977099238
+svm|aug,"Colour SVM, with augmentation",0,noise,4,48.0,new,1022,0.2964774951076321
+svm|aug,"Colour SVM, with augmentation",0,noise,4,48.0,banana,587,0.32367972742759793
+svm|aug,"Colour SVM, with augmentation",0,noise,4,48.0,mango,75,0.28
+svm|aug,"Colour SVM, with augmentation",0,noise,4,48.0,tomato,1015,0.21576354679802956

@@ -1,0 +1,1585 @@
+model,label,damage,level,value,subset,n,accuracy
+effnet_sigmoid,CNN effnet_sigmoid,clean,0,,all,655,0.8320610687022901
+effnet_sigmoid,CNN effnet_sigmoid,clean,0,,banana,407,0.7862407862407862
+effnet_sigmoid,CNN effnet_sigmoid,clean,0,,mango,75,0.9733333333333334
+effnet_sigmoid,CNN effnet_sigmoid,clean,0,,tomato,173,0.8786127167630058
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,1,40.0,all,655,0.8213740458015267
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,1,40.0,banana,407,0.7813267813267813
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,1,40.0,mango,75,0.9733333333333334
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,1,40.0,tomato,173,0.8497109826589595
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,2,20.0,all,655,0.7862595419847328
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,2,20.0,banana,407,0.7493857493857494
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,2,20.0,mango,75,0.96
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,2,20.0,tomato,173,0.7976878612716763
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,3,10.0,all,655,0.6458015267175573
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,3,10.0,banana,407,0.5945945945945946
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,3,10.0,mango,75,0.8666666666666667
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,3,10.0,tomato,173,0.6705202312138728
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,4,5.0,all,655,0.549618320610687
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,4,5.0,banana,407,0.47665847665847666
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,4,5.0,mango,75,0.7866666666666666
+effnet_sigmoid,CNN effnet_sigmoid,jpeg,4,5.0,tomato,173,0.6184971098265896
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,1,2.0,all,655,0.8320610687022901
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,1,2.0,banana,407,0.7837837837837838
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,1,2.0,mango,75,0.9733333333333334
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,1,2.0,tomato,173,0.884393063583815
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,2,4.0,all,655,0.6641221374045801
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,2,4.0,banana,407,0.6044226044226044
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,2,4.0,mango,75,0.9066666666666666
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,2,4.0,tomato,173,0.6994219653179191
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,3,8.0,all,655,0.5480916030534351
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,3,8.0,banana,407,0.44471744471744473
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,3,8.0,mango,75,0.92
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,3,8.0,tomato,173,0.630057803468208
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,4,16.0,all,655,0.4152671755725191
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,4,16.0,banana,407,0.4176904176904177
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,4,16.0,mango,75,0.9466666666666667
+effnet_sigmoid,CNN effnet_sigmoid,pixelate,4,16.0,tomato,173,0.1791907514450867
+effnet_sigmoid,CNN effnet_sigmoid,blur,1,1.0,all,655,0.833587786259542
+effnet_sigmoid,CNN effnet_sigmoid,blur,1,1.0,banana,407,0.7911547911547911
+effnet_sigmoid,CNN effnet_sigmoid,blur,1,1.0,mango,75,0.9866666666666667
+effnet_sigmoid,CNN effnet_sigmoid,blur,1,1.0,tomato,173,0.8670520231213873
+effnet_sigmoid,CNN effnet_sigmoid,blur,2,2.0,all,655,0.8030534351145038
+effnet_sigmoid,CNN effnet_sigmoid,blur,2,2.0,banana,407,0.7371007371007371
+effnet_sigmoid,CNN effnet_sigmoid,blur,2,2.0,mango,75,0.9866666666666667
+effnet_sigmoid,CNN effnet_sigmoid,blur,2,2.0,tomato,173,0.8786127167630058
+effnet_sigmoid,CNN effnet_sigmoid,blur,3,4.0,all,655,0.7175572519083969
+effnet_sigmoid,CNN effnet_sigmoid,blur,3,4.0,banana,407,0.628992628992629
+effnet_sigmoid,CNN effnet_sigmoid,blur,3,4.0,mango,75,0.88
+effnet_sigmoid,CNN effnet_sigmoid,blur,3,4.0,tomato,173,0.8554913294797688
+effnet_sigmoid,CNN effnet_sigmoid,blur,4,6.0,all,655,0.6122137404580152
+effnet_sigmoid,CNN effnet_sigmoid,blur,4,6.0,banana,407,0.5626535626535627
+effnet_sigmoid,CNN effnet_sigmoid,blur,4,6.0,mango,75,0.8
+effnet_sigmoid,CNN effnet_sigmoid,blur,4,6.0,tomato,173,0.6473988439306358
+effnet_sigmoid,CNN effnet_sigmoid,dark,1,0.8,all,655,0.816793893129771
+effnet_sigmoid,CNN effnet_sigmoid,dark,1,0.8,banana,407,0.7665847665847666
+effnet_sigmoid,CNN effnet_sigmoid,dark,1,0.8,mango,75,0.9466666666666667
+effnet_sigmoid,CNN effnet_sigmoid,dark,1,0.8,tomato,173,0.8786127167630058
+effnet_sigmoid,CNN effnet_sigmoid,dark,2,0.6,all,655,0.8198473282442749
+effnet_sigmoid,CNN effnet_sigmoid,dark,2,0.6,banana,407,0.7911547911547911
+effnet_sigmoid,CNN effnet_sigmoid,dark,2,0.6,mango,75,0.88
+effnet_sigmoid,CNN effnet_sigmoid,dark,2,0.6,tomato,173,0.861271676300578
+effnet_sigmoid,CNN effnet_sigmoid,dark,3,0.4,all,655,0.7587786259541984
+effnet_sigmoid,CNN effnet_sigmoid,dark,3,0.4,banana,407,0.7321867321867321
+effnet_sigmoid,CNN effnet_sigmoid,dark,3,0.4,mango,75,0.8
+effnet_sigmoid,CNN effnet_sigmoid,dark,3,0.4,tomato,173,0.8034682080924855
+effnet_sigmoid,CNN effnet_sigmoid,dark,4,0.25,all,655,0.5816793893129771
+effnet_sigmoid,CNN effnet_sigmoid,dark,4,0.25,banana,407,0.515970515970516
+effnet_sigmoid,CNN effnet_sigmoid,dark,4,0.25,mango,75,0.6266666666666667
+effnet_sigmoid,CNN effnet_sigmoid,dark,4,0.25,tomato,173,0.7167630057803468
+effnet_sigmoid,CNN effnet_sigmoid,bright,1,1.25,all,655,0.8213740458015267
+effnet_sigmoid,CNN effnet_sigmoid,bright,1,1.25,banana,407,0.7665847665847666
+effnet_sigmoid,CNN effnet_sigmoid,bright,1,1.25,mango,75,0.9866666666666667
+effnet_sigmoid,CNN effnet_sigmoid,bright,1,1.25,tomato,173,0.8786127167630058
+effnet_sigmoid,CNN effnet_sigmoid,bright,2,1.5,all,655,0.7725190839694657
+effnet_sigmoid,CNN effnet_sigmoid,bright,2,1.5,banana,407,0.7469287469287469
+effnet_sigmoid,CNN effnet_sigmoid,bright,2,1.5,mango,75,0.76
+effnet_sigmoid,CNN effnet_sigmoid,bright,2,1.5,tomato,173,0.838150289017341
+effnet_sigmoid,CNN effnet_sigmoid,bright,3,1.8,all,655,0.7038167938931298
+effnet_sigmoid,CNN effnet_sigmoid,bright,3,1.8,banana,407,0.687960687960688
+effnet_sigmoid,CNN effnet_sigmoid,bright,3,1.8,mango,75,0.5066666666666667
+effnet_sigmoid,CNN effnet_sigmoid,bright,3,1.8,tomato,173,0.8265895953757225
+effnet_sigmoid,CNN effnet_sigmoid,bright,4,2.2,all,655,0.6061068702290077
+effnet_sigmoid,CNN effnet_sigmoid,bright,4,2.2,banana,407,0.5749385749385749
+effnet_sigmoid,CNN effnet_sigmoid,bright,4,2.2,mango,75,0.3466666666666667
+effnet_sigmoid,CNN effnet_sigmoid,bright,4,2.2,tomato,173,0.791907514450867
+effnet_sigmoid,CNN effnet_sigmoid,warm,1,0.1,all,655,0.7389312977099237
+effnet_sigmoid,CNN effnet_sigmoid,warm,1,0.1,banana,407,0.6437346437346437
+effnet_sigmoid,CNN effnet_sigmoid,warm,1,0.1,mango,75,0.9466666666666667
+effnet_sigmoid,CNN effnet_sigmoid,warm,1,0.1,tomato,173,0.8728323699421965
+effnet_sigmoid,CNN effnet_sigmoid,warm,2,0.2,all,655,0.6442748091603053
+effnet_sigmoid,CNN effnet_sigmoid,warm,2,0.2,banana,407,0.48402948402948404
+effnet_sigmoid,CNN effnet_sigmoid,warm,2,0.2,mango,75,0.9466666666666667
+effnet_sigmoid,CNN effnet_sigmoid,warm,2,0.2,tomato,173,0.8901734104046243
+effnet_sigmoid,CNN effnet_sigmoid,warm,3,0.3,all,655,0.6641221374045801
+effnet_sigmoid,CNN effnet_sigmoid,warm,3,0.3,banana,407,0.542997542997543
+effnet_sigmoid,CNN effnet_sigmoid,warm,3,0.3,mango,75,0.8933333333333333
+effnet_sigmoid,CNN effnet_sigmoid,warm,3,0.3,tomato,173,0.8497109826589595
+effnet_sigmoid,CNN effnet_sigmoid,warm,4,0.4,all,655,0.7282442748091603
+effnet_sigmoid,CNN effnet_sigmoid,warm,4,0.4,banana,407,0.6486486486486487
+effnet_sigmoid,CNN effnet_sigmoid,warm,4,0.4,mango,75,0.8666666666666667
+effnet_sigmoid,CNN effnet_sigmoid,warm,4,0.4,tomato,173,0.8554913294797688
+effnet_sigmoid,CNN effnet_sigmoid,cool,1,0.1,all,655,0.8
+effnet_sigmoid,CNN effnet_sigmoid,cool,1,0.1,banana,407,0.7518427518427518
+effnet_sigmoid,CNN effnet_sigmoid,cool,1,0.1,mango,75,0.9333333333333333
+effnet_sigmoid,CNN effnet_sigmoid,cool,1,0.1,tomato,173,0.8554913294797688
+effnet_sigmoid,CNN effnet_sigmoid,cool,2,0.2,all,655,0.6534351145038167
+effnet_sigmoid,CNN effnet_sigmoid,cool,2,0.2,banana,407,0.5700245700245701
+effnet_sigmoid,CNN effnet_sigmoid,cool,2,0.2,mango,75,0.6933333333333334
+effnet_sigmoid,CNN effnet_sigmoid,cool,2,0.2,tomato,173,0.8323699421965318
+effnet_sigmoid,CNN effnet_sigmoid,cool,3,0.3,all,655,0.601526717557252
+effnet_sigmoid,CNN effnet_sigmoid,cool,3,0.3,banana,407,0.5307125307125307
+effnet_sigmoid,CNN effnet_sigmoid,cool,3,0.3,mango,75,0.56
+effnet_sigmoid,CNN effnet_sigmoid,cool,3,0.3,tomato,173,0.7861271676300579
+effnet_sigmoid,CNN effnet_sigmoid,cool,4,0.4,all,655,0.5801526717557252
+effnet_sigmoid,CNN effnet_sigmoid,cool,4,0.4,banana,407,0.4987714987714988
+effnet_sigmoid,CNN effnet_sigmoid,cool,4,0.4,mango,75,0.48
+effnet_sigmoid,CNN effnet_sigmoid,cool,4,0.4,tomato,173,0.815028901734104
+effnet_sigmoid,CNN effnet_sigmoid,noise,1,8.0,all,655,0.3893129770992366
+effnet_sigmoid,CNN effnet_sigmoid,noise,1,8.0,banana,407,0.36609336609336607
+effnet_sigmoid,CNN effnet_sigmoid,noise,1,8.0,mango,75,0.4666666666666667
+effnet_sigmoid,CNN effnet_sigmoid,noise,1,8.0,tomato,173,0.41040462427745666
+effnet_sigmoid,CNN effnet_sigmoid,noise,2,16.0,all,655,0.38625954198473283
+effnet_sigmoid,CNN effnet_sigmoid,noise,2,16.0,banana,407,0.32432432432432434
+effnet_sigmoid,CNN effnet_sigmoid,noise,2,16.0,mango,75,0.26666666666666666
+effnet_sigmoid,CNN effnet_sigmoid,noise,2,16.0,tomato,173,0.5838150289017341
+effnet_sigmoid,CNN effnet_sigmoid,noise,3,32.0,all,655,0.33435114503816793
+effnet_sigmoid,CNN effnet_sigmoid,noise,3,32.0,banana,407,0.3464373464373464
+effnet_sigmoid,CNN effnet_sigmoid,noise,3,32.0,mango,75,0.25333333333333335
+effnet_sigmoid,CNN effnet_sigmoid,noise,3,32.0,tomato,173,0.34104046242774566
+effnet_sigmoid,CNN effnet_sigmoid,noise,4,48.0,all,655,0.3480916030534351
+effnet_sigmoid,CNN effnet_sigmoid,noise,4,48.0,banana,407,0.33906633906633904
+effnet_sigmoid,CNN effnet_sigmoid,noise,4,48.0,mango,75,0.21333333333333335
+effnet_sigmoid,CNN effnet_sigmoid,noise,4,48.0,tomato,173,0.4277456647398844
+effnet_softmax,CNN effnet_softmax,clean,0,,all,655,0.8778625954198473
+effnet_softmax,CNN effnet_softmax,clean,0,,banana,407,0.8452088452088452
+effnet_softmax,CNN effnet_softmax,clean,0,,mango,75,0.9733333333333334
+effnet_softmax,CNN effnet_softmax,clean,0,,tomato,173,0.9132947976878613
+effnet_softmax,CNN effnet_softmax,jpeg,1,40.0,all,655,0.8732824427480916
+effnet_softmax,CNN effnet_softmax,jpeg,1,40.0,banana,407,0.8476658476658476
+effnet_softmax,CNN effnet_softmax,jpeg,1,40.0,mango,75,0.9733333333333334
+effnet_softmax,CNN effnet_softmax,jpeg,1,40.0,tomato,173,0.8901734104046243
+effnet_softmax,CNN effnet_softmax,jpeg,2,20.0,all,655,0.8366412213740458
+effnet_softmax,CNN effnet_softmax,jpeg,2,20.0,banana,407,0.8378378378378378
+effnet_softmax,CNN effnet_softmax,jpeg,2,20.0,mango,75,0.96
+effnet_softmax,CNN effnet_softmax,jpeg,2,20.0,tomato,173,0.7803468208092486
+effnet_softmax,CNN effnet_softmax,jpeg,3,10.0,all,655,0.7190839694656489
+effnet_softmax,CNN effnet_softmax,jpeg,3,10.0,banana,407,0.7321867321867321
+effnet_softmax,CNN effnet_softmax,jpeg,3,10.0,mango,75,0.9066666666666666
+effnet_softmax,CNN effnet_softmax,jpeg,3,10.0,tomato,173,0.6069364161849711
+effnet_softmax,CNN effnet_softmax,jpeg,4,5.0,all,655,0.5587786259541985
+effnet_softmax,CNN effnet_softmax,jpeg,4,5.0,banana,407,0.5036855036855037
+effnet_softmax,CNN effnet_softmax,jpeg,4,5.0,mango,75,0.68
+effnet_softmax,CNN effnet_softmax,jpeg,4,5.0,tomato,173,0.6358381502890174
+effnet_softmax,CNN effnet_softmax,pixelate,1,2.0,all,655,0.8961832061068702
+effnet_softmax,CNN effnet_softmax,pixelate,1,2.0,banana,407,0.8771498771498771
+effnet_softmax,CNN effnet_softmax,pixelate,1,2.0,mango,75,0.9866666666666667
+effnet_softmax,CNN effnet_softmax,pixelate,1,2.0,tomato,173,0.9017341040462428
+effnet_softmax,CNN effnet_softmax,pixelate,2,4.0,all,655,0.8198473282442749
+effnet_softmax,CNN effnet_softmax,pixelate,2,4.0,banana,407,0.7764127764127764
+effnet_softmax,CNN effnet_softmax,pixelate,2,4.0,mango,75,0.9866666666666667
+effnet_softmax,CNN effnet_softmax,pixelate,2,4.0,tomato,173,0.8497109826589595
+effnet_softmax,CNN effnet_softmax,pixelate,3,8.0,all,655,0.6274809160305344
+effnet_softmax,CNN effnet_softmax,pixelate,3,8.0,banana,407,0.6167076167076168
+effnet_softmax,CNN effnet_softmax,pixelate,3,8.0,mango,75,0.9466666666666667
+effnet_softmax,CNN effnet_softmax,pixelate,3,8.0,tomato,173,0.5144508670520231
+effnet_softmax,CNN effnet_softmax,pixelate,4,16.0,all,655,0.5862595419847328
+effnet_softmax,CNN effnet_softmax,pixelate,4,16.0,banana,407,0.5528255528255528
+effnet_softmax,CNN effnet_softmax,pixelate,4,16.0,mango,75,0.8266666666666667
+effnet_softmax,CNN effnet_softmax,pixelate,4,16.0,tomato,173,0.5606936416184971
+effnet_softmax,CNN effnet_softmax,blur,1,1.0,all,655,0.8946564885496183
+effnet_softmax,CNN effnet_softmax,blur,1,1.0,banana,407,0.8869778869778869
+effnet_softmax,CNN effnet_softmax,blur,1,1.0,mango,75,0.9466666666666667
+effnet_softmax,CNN effnet_softmax,blur,1,1.0,tomato,173,0.8901734104046243
+effnet_softmax,CNN effnet_softmax,blur,2,2.0,all,655,0.8824427480916031
+effnet_softmax,CNN effnet_softmax,blur,2,2.0,banana,407,0.8697788697788698
+effnet_softmax,CNN effnet_softmax,blur,2,2.0,mango,75,0.9733333333333334
+effnet_softmax,CNN effnet_softmax,blur,2,2.0,tomato,173,0.8728323699421965
+effnet_softmax,CNN effnet_softmax,blur,3,4.0,all,655,0.749618320610687
+effnet_softmax,CNN effnet_softmax,blur,3,4.0,banana,407,0.6855036855036855
+effnet_softmax,CNN effnet_softmax,blur,3,4.0,mango,75,0.92
+effnet_softmax,CNN effnet_softmax,blur,3,4.0,tomato,173,0.8265895953757225
+effnet_softmax,CNN effnet_softmax,blur,4,6.0,all,655,0.6992366412213741
+effnet_softmax,CNN effnet_softmax,blur,4,6.0,banana,407,0.6339066339066339
+effnet_softmax,CNN effnet_softmax,blur,4,6.0,mango,75,0.8666666666666667
+effnet_softmax,CNN effnet_softmax,blur,4,6.0,tomato,173,0.7803468208092486
+effnet_softmax,CNN effnet_softmax,dark,1,0.8,all,655,0.867175572519084
+effnet_softmax,CNN effnet_softmax,dark,1,0.8,banana,407,0.8255528255528255
+effnet_softmax,CNN effnet_softmax,dark,1,0.8,mango,75,0.96
+effnet_softmax,CNN effnet_softmax,dark,1,0.8,tomato,173,0.9248554913294798
+effnet_softmax,CNN effnet_softmax,dark,2,0.6,all,655,0.8458015267175573
+effnet_softmax,CNN effnet_softmax,dark,2,0.6,banana,407,0.8132678132678133
+effnet_softmax,CNN effnet_softmax,dark,2,0.6,mango,75,0.88
+effnet_softmax,CNN effnet_softmax,dark,2,0.6,tomato,173,0.9075144508670521
+effnet_softmax,CNN effnet_softmax,dark,3,0.4,all,655,0.7893129770992366
+effnet_softmax,CNN effnet_softmax,dark,3,0.4,banana,407,0.7493857493857494
+effnet_softmax,CNN effnet_softmax,dark,3,0.4,mango,75,0.8133333333333334
+effnet_softmax,CNN effnet_softmax,dark,3,0.4,tomato,173,0.8728323699421965
+effnet_softmax,CNN effnet_softmax,dark,4,0.25,all,655,0.6152671755725191
+effnet_softmax,CNN effnet_softmax,dark,4,0.25,banana,407,0.5626535626535627
+effnet_softmax,CNN effnet_softmax,dark,4,0.25,mango,75,0.6933333333333334
+effnet_softmax,CNN effnet_softmax,dark,4,0.25,tomato,173,0.7052023121387283
+effnet_softmax,CNN effnet_softmax,bright,1,1.25,all,655,0.8793893129770992
+effnet_softmax,CNN effnet_softmax,bright,1,1.25,banana,407,0.8402948402948403
+effnet_softmax,CNN effnet_softmax,bright,1,1.25,mango,75,0.9866666666666667
+effnet_softmax,CNN effnet_softmax,bright,1,1.25,tomato,173,0.9248554913294798
+effnet_softmax,CNN effnet_softmax,bright,2,1.5,all,655,0.8305343511450382
+effnet_softmax,CNN effnet_softmax,bright,2,1.5,banana,407,0.800982800982801
+effnet_softmax,CNN effnet_softmax,bright,2,1.5,mango,75,0.8666666666666667
+effnet_softmax,CNN effnet_softmax,bright,2,1.5,tomato,173,0.884393063583815
+effnet_softmax,CNN effnet_softmax,bright,3,1.8,all,655,0.7404580152671756
+effnet_softmax,CNN effnet_softmax,bright,3,1.8,banana,407,0.7100737100737101
+effnet_softmax,CNN effnet_softmax,bright,3,1.8,mango,75,0.64
+effnet_softmax,CNN effnet_softmax,bright,3,1.8,tomato,173,0.8554913294797688
+effnet_softmax,CNN effnet_softmax,bright,4,2.2,all,655,0.6
+effnet_softmax,CNN effnet_softmax,bright,4,2.2,banana,407,0.5577395577395577
+effnet_softmax,CNN effnet_softmax,bright,4,2.2,mango,75,0.4266666666666667
+effnet_softmax,CNN effnet_softmax,bright,4,2.2,tomato,173,0.7745664739884393
+effnet_softmax,CNN effnet_softmax,warm,1,0.1,all,655,0.7923664122137405
+effnet_softmax,CNN effnet_softmax,warm,1,0.1,banana,407,0.7125307125307125
+effnet_softmax,CNN effnet_softmax,warm,1,0.1,mango,75,0.9733333333333334
+effnet_softmax,CNN effnet_softmax,warm,1,0.1,tomato,173,0.9017341040462428
+effnet_softmax,CNN effnet_softmax,warm,2,0.2,all,655,0.7267175572519083
+effnet_softmax,CNN effnet_softmax,warm,2,0.2,banana,407,0.6191646191646192
+effnet_softmax,CNN effnet_softmax,warm,2,0.2,mango,75,0.96
+effnet_softmax,CNN effnet_softmax,warm,2,0.2,tomato,173,0.8786127167630058
+effnet_softmax,CNN effnet_softmax,warm,3,0.3,all,655,0.7282442748091603
+effnet_softmax,CNN effnet_softmax,warm,3,0.3,banana,407,0.628992628992629
+effnet_softmax,CNN effnet_softmax,warm,3,0.3,mango,75,0.9466666666666667
+effnet_softmax,CNN effnet_softmax,warm,3,0.3,tomato,173,0.8670520231213873
+effnet_softmax,CNN effnet_softmax,warm,4,0.4,all,655,0.7236641221374046
+effnet_softmax,CNN effnet_softmax,warm,4,0.4,banana,407,0.6240786240786241
+effnet_softmax,CNN effnet_softmax,warm,4,0.4,mango,75,0.92
+effnet_softmax,CNN effnet_softmax,warm,4,0.4,tomato,173,0.8728323699421965
+effnet_softmax,CNN effnet_softmax,cool,1,0.1,all,655,0.7847328244274809
+effnet_softmax,CNN effnet_softmax,cool,1,0.1,banana,407,0.7297297297297297
+effnet_softmax,CNN effnet_softmax,cool,1,0.1,mango,75,0.8666666666666667
+effnet_softmax,CNN effnet_softmax,cool,1,0.1,tomato,173,0.8786127167630058
+effnet_softmax,CNN effnet_softmax,cool,2,0.2,all,655,0.6961832061068702
+effnet_softmax,CNN effnet_softmax,cool,2,0.2,banana,407,0.6437346437346437
+effnet_softmax,CNN effnet_softmax,cool,2,0.2,mango,75,0.6266666666666667
+effnet_softmax,CNN effnet_softmax,cool,2,0.2,tomato,173,0.8497109826589595
+effnet_softmax,CNN effnet_softmax,cool,3,0.3,all,655,0.6580152671755726
+effnet_softmax,CNN effnet_softmax,cool,3,0.3,banana,407,0.597051597051597
+effnet_softmax,CNN effnet_softmax,cool,3,0.3,mango,75,0.5733333333333334
+effnet_softmax,CNN effnet_softmax,cool,3,0.3,tomato,173,0.838150289017341
+effnet_softmax,CNN effnet_softmax,cool,4,0.4,all,655,0.648854961832061
+effnet_softmax,CNN effnet_softmax,cool,4,0.4,banana,407,0.5945945945945946
+effnet_softmax,CNN effnet_softmax,cool,4,0.4,mango,75,0.48
+effnet_softmax,CNN effnet_softmax,cool,4,0.4,tomato,173,0.8497109826589595
+effnet_softmax,CNN effnet_softmax,noise,1,8.0,all,655,0.6625954198473283
+effnet_softmax,CNN effnet_softmax,noise,1,8.0,banana,407,0.6683046683046683
+effnet_softmax,CNN effnet_softmax,noise,1,8.0,mango,75,0.9333333333333333
+effnet_softmax,CNN effnet_softmax,noise,1,8.0,tomato,173,0.5317919075144508
+effnet_softmax,CNN effnet_softmax,noise,2,16.0,all,655,0.31297709923664124
+effnet_softmax,CNN effnet_softmax,noise,2,16.0,banana,407,0.31695331695331697
+effnet_softmax,CNN effnet_softmax,noise,2,16.0,mango,75,0.21333333333333335
+effnet_softmax,CNN effnet_softmax,noise,2,16.0,tomato,173,0.3468208092485549
+effnet_softmax,CNN effnet_softmax,noise,3,32.0,all,655,0.183206106870229
+effnet_softmax,CNN effnet_softmax,noise,3,32.0,banana,407,0.20884520884520885
+effnet_softmax,CNN effnet_softmax,noise,3,32.0,mango,75,0.22666666666666666
+effnet_softmax,CNN effnet_softmax,noise,3,32.0,tomato,173,0.10404624277456648
+effnet_softmax,CNN effnet_softmax,noise,4,48.0,all,655,0.22290076335877862
+effnet_softmax,CNN effnet_softmax,noise,4,48.0,banana,407,0.23832923832923833
+effnet_softmax,CNN effnet_softmax,noise,4,48.0,mango,75,0.26666666666666666
+effnet_softmax,CNN effnet_softmax,noise,4,48.0,tomato,173,0.1676300578034682
+resnet50_sigmoid,CNN resnet50_sigmoid,clean,0,,all,655,0.8732824427480916
+resnet50_sigmoid,CNN resnet50_sigmoid,clean,0,,banana,407,0.855036855036855
+resnet50_sigmoid,CNN resnet50_sigmoid,clean,0,,mango,75,0.9866666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,clean,0,,tomato,173,0.8670520231213873
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,1,40.0,all,655,0.8641221374045801
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,1,40.0,banana,407,0.8452088452088452
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,1,40.0,mango,75,0.9866666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,1,40.0,tomato,173,0.8554913294797688
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,2,20.0,all,655,0.8488549618320611
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,2,20.0,banana,407,0.8255528255528255
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,2,20.0,mango,75,0.9466666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,2,20.0,tomato,173,0.861271676300578
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,3,10.0,all,655,0.749618320610687
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,3,10.0,banana,407,0.7223587223587223
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,3,10.0,mango,75,0.92
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,3,10.0,tomato,173,0.7398843930635838
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,4,5.0,all,655,0.5190839694656488
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,4,5.0,banana,407,0.48157248157248156
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,4,5.0,mango,75,0.4666666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,jpeg,4,5.0,tomato,173,0.630057803468208
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,1,2.0,all,655,0.8549618320610687
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,1,2.0,banana,407,0.828009828009828
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,1,2.0,mango,75,0.9733333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,1,2.0,tomato,173,0.8670520231213873
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,2,4.0,all,655,0.7541984732824427
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,2,4.0,banana,407,0.7100737100737101
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,2,4.0,mango,75,0.96
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,2,4.0,tomato,173,0.7687861271676301
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,3,8.0,all,655,0.5312977099236641
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,3,8.0,banana,407,0.5184275184275184
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,3,8.0,mango,75,0.5333333333333333
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,3,8.0,tomato,173,0.5606936416184971
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,4,16.0,all,655,0.5435114503816794
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,4,16.0,banana,407,0.4692874692874693
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,4,16.0,mango,75,0.7466666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,pixelate,4,16.0,tomato,173,0.630057803468208
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,1,1.0,all,655,0.8580152671755725
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,1,1.0,banana,407,0.8255528255528255
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,1,1.0,mango,75,0.9866666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,1,1.0,tomato,173,0.8786127167630058
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,2,2.0,all,655,0.8351145038167939
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,2,2.0,banana,407,0.7936117936117936
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,2,2.0,mango,75,0.9733333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,2,2.0,tomato,173,0.8728323699421965
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,3,4.0,all,655,0.732824427480916
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,3,4.0,banana,407,0.6633906633906634
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,3,4.0,mango,75,0.8533333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,3,4.0,tomato,173,0.8439306358381503
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,4,6.0,all,655,0.6534351145038167
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,4,6.0,banana,407,0.5773955773955773
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,4,6.0,mango,75,0.7733333333333333
+resnet50_sigmoid,CNN resnet50_sigmoid,blur,4,6.0,tomato,173,0.7803468208092486
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,1,0.8,all,655,0.8702290076335878
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,1,0.8,banana,407,0.855036855036855
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,1,0.8,mango,75,0.9733333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,1,0.8,tomato,173,0.861271676300578
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,2,0.6,all,655,0.8564885496183207
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,2,0.6,banana,407,0.8525798525798526
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,2,0.6,mango,75,0.9333333333333333
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,2,0.6,tomato,173,0.8323699421965318
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,3,0.4,all,655,0.7053435114503817
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,3,0.4,banana,407,0.8181818181818182
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,3,0.4,mango,75,0.9066666666666666
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,3,0.4,tomato,173,0.35260115606936415
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,4,0.25,all,655,0.5572519083969466
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,4,0.25,banana,407,0.6511056511056511
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,4,0.25,mango,75,0.64
+resnet50_sigmoid,CNN resnet50_sigmoid,dark,4,0.25,tomato,173,0.30057803468208094
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,1,1.25,all,655,0.8687022900763359
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,1,1.25,banana,407,0.8525798525798526
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,1,1.25,mango,75,0.9733333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,1,1.25,tomato,173,0.861271676300578
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,2,1.5,all,655,0.8427480916030534
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,2,1.5,banana,407,0.8230958230958231
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,2,1.5,mango,75,0.8666666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,2,1.5,tomato,173,0.8786127167630058
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,3,1.8,all,655,0.8
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,3,1.8,banana,407,0.7837837837837838
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,3,1.8,mango,75,0.72
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,3,1.8,tomato,173,0.8728323699421965
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,4,2.2,all,655,0.6992366412213741
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,4,2.2,banana,407,0.6707616707616708
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,4,2.2,mango,75,0.52
+resnet50_sigmoid,CNN resnet50_sigmoid,bright,4,2.2,tomato,173,0.8439306358381503
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,1,0.1,all,655,0.8656488549618321
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,1,0.1,banana,407,0.8402948402948403
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,1,0.1,mango,75,0.9733333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,1,0.1,tomato,173,0.8786127167630058
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,2,0.2,all,655,0.8580152671755725
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,2,0.2,banana,407,0.8304668304668305
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,2,0.2,mango,75,0.96
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,2,0.2,tomato,173,0.8786127167630058
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,3,0.3,all,655,0.8381679389312977
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,3,0.3,banana,407,0.8255528255528255
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,3,0.3,mango,75,0.8133333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,3,0.3,tomato,173,0.8786127167630058
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,4,0.4,all,655,0.7923664122137405
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,4,0.4,banana,407,0.8058968058968059
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,4,0.4,mango,75,0.48
+resnet50_sigmoid,CNN resnet50_sigmoid,warm,4,0.4,tomato,173,0.8959537572254336
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,1,0.1,all,655,0.8427480916030534
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,1,0.1,banana,407,0.8108108108108109
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,1,0.1,mango,75,0.9466666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,1,0.1,tomato,173,0.8728323699421965
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,2,0.2,all,655,0.783206106870229
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,2,0.2,banana,407,0.7321867321867321
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,2,0.2,mango,75,0.88
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,2,0.2,tomato,173,0.861271676300578
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,3,0.3,all,655,0.6916030534351145
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,3,0.3,banana,407,0.6265356265356266
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,3,0.3,mango,75,0.6933333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,3,0.3,tomato,173,0.8439306358381503
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,4,0.4,all,655,0.6381679389312978
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,4,0.4,banana,407,0.5503685503685504
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,4,0.4,mango,75,0.5733333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,cool,4,0.4,tomato,173,0.8728323699421965
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,1,8.0,all,655,0.8625954198473282
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,1,8.0,banana,407,0.8329238329238329
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,1,8.0,mango,75,0.9866666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,1,8.0,tomato,173,0.8786127167630058
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,2,16.0,all,655,0.8381679389312977
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,2,16.0,banana,407,0.8034398034398035
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,2,16.0,mango,75,0.9466666666666667
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,2,16.0,tomato,173,0.8728323699421965
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,3,32.0,all,655,0.7603053435114504
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,3,32.0,banana,407,0.773955773955774
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,3,32.0,mango,75,0.8133333333333334
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,3,32.0,tomato,173,0.7052023121387283
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,4,48.0,all,655,0.6091603053435114
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,4,48.0,banana,407,0.5872235872235873
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,4,48.0,mango,75,0.44
+resnet50_sigmoid,CNN resnet50_sigmoid,noise,4,48.0,tomato,173,0.7341040462427746
+convnext_sigmoid,CNN convnext_sigmoid,clean,0,,all,655,0.9068702290076336
+convnext_sigmoid,CNN convnext_sigmoid,clean,0,,banana,407,0.8869778869778869
+convnext_sigmoid,CNN convnext_sigmoid,clean,0,,mango,75,0.9866666666666667
+convnext_sigmoid,CNN convnext_sigmoid,clean,0,,tomato,173,0.9190751445086706
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,1,40.0,all,655,0.8870229007633588
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,1,40.0,banana,407,0.8648648648648649
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,1,40.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,1,40.0,tomato,173,0.9017341040462428
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,2,20.0,all,655,0.8793893129770992
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,2,20.0,banana,407,0.855036855036855
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,2,20.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,2,20.0,tomato,173,0.8959537572254336
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,3,10.0,all,655,0.7480916030534351
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,3,10.0,banana,407,0.7714987714987716
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,3,10.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,3,10.0,tomato,173,0.5953757225433526
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,4,5.0,all,655,0.6366412213740458
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,4,5.0,banana,407,0.6388206388206388
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,4,5.0,mango,75,0.8666666666666667
+convnext_sigmoid,CNN convnext_sigmoid,jpeg,4,5.0,tomato,173,0.5317919075144508
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,1,2.0,all,655,0.8961832061068702
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,1,2.0,banana,407,0.8746928746928747
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,1,2.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,1,2.0,tomato,173,0.9132947976878613
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,2,4.0,all,655,0.8366412213740458
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,2,4.0,banana,407,0.8034398034398035
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,2,4.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,2,4.0,tomato,173,0.8554913294797688
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,3,8.0,all,655,0.6809160305343511
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,3,8.0,banana,407,0.6363636363636364
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,3,8.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,3,8.0,tomato,173,0.6589595375722543
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,4,16.0,all,655,0.6641221374045801
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,4,16.0,banana,407,0.6265356265356266
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,4,16.0,mango,75,0.92
+convnext_sigmoid,CNN convnext_sigmoid,pixelate,4,16.0,tomato,173,0.6416184971098265
+convnext_sigmoid,CNN convnext_sigmoid,blur,1,1.0,all,655,0.9038167938931297
+convnext_sigmoid,CNN convnext_sigmoid,blur,1,1.0,banana,407,0.8746928746928747
+convnext_sigmoid,CNN convnext_sigmoid,blur,1,1.0,mango,75,0.9866666666666667
+convnext_sigmoid,CNN convnext_sigmoid,blur,1,1.0,tomato,173,0.9364161849710982
+convnext_sigmoid,CNN convnext_sigmoid,blur,2,2.0,all,655,0.8610687022900764
+convnext_sigmoid,CNN convnext_sigmoid,blur,2,2.0,banana,407,0.828009828009828
+convnext_sigmoid,CNN convnext_sigmoid,blur,2,2.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,blur,2,2.0,tomato,173,0.8901734104046243
+convnext_sigmoid,CNN convnext_sigmoid,blur,3,4.0,all,655,0.7770992366412214
+convnext_sigmoid,CNN convnext_sigmoid,blur,3,4.0,banana,407,0.7444717444717445
+convnext_sigmoid,CNN convnext_sigmoid,blur,3,4.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,blur,3,4.0,tomato,173,0.7687861271676301
+convnext_sigmoid,CNN convnext_sigmoid,blur,4,6.0,all,655,0.6977099236641221
+convnext_sigmoid,CNN convnext_sigmoid,blur,4,6.0,banana,407,0.6609336609336609
+convnext_sigmoid,CNN convnext_sigmoid,blur,4,6.0,mango,75,0.9333333333333333
+convnext_sigmoid,CNN convnext_sigmoid,blur,4,6.0,tomato,173,0.6820809248554913
+convnext_sigmoid,CNN convnext_sigmoid,dark,1,0.8,all,655,0.9022900763358779
+convnext_sigmoid,CNN convnext_sigmoid,dark,1,0.8,banana,407,0.8869778869778869
+convnext_sigmoid,CNN convnext_sigmoid,dark,1,0.8,mango,75,0.9466666666666667
+convnext_sigmoid,CNN convnext_sigmoid,dark,1,0.8,tomato,173,0.9190751445086706
+convnext_sigmoid,CNN convnext_sigmoid,dark,2,0.6,all,655,0.8854961832061069
+convnext_sigmoid,CNN convnext_sigmoid,dark,2,0.6,banana,407,0.8697788697788698
+convnext_sigmoid,CNN convnext_sigmoid,dark,2,0.6,mango,75,0.8933333333333333
+convnext_sigmoid,CNN convnext_sigmoid,dark,2,0.6,tomato,173,0.9190751445086706
+convnext_sigmoid,CNN convnext_sigmoid,dark,3,0.4,all,655,0.8488549618320611
+convnext_sigmoid,CNN convnext_sigmoid,dark,3,0.4,banana,407,0.828009828009828
+convnext_sigmoid,CNN convnext_sigmoid,dark,3,0.4,mango,75,0.8533333333333334
+convnext_sigmoid,CNN convnext_sigmoid,dark,3,0.4,tomato,173,0.8959537572254336
+convnext_sigmoid,CNN convnext_sigmoid,dark,4,0.25,all,655,0.7648854961832061
+convnext_sigmoid,CNN convnext_sigmoid,dark,4,0.25,banana,407,0.7297297297297297
+convnext_sigmoid,CNN convnext_sigmoid,dark,4,0.25,mango,75,0.6666666666666666
+convnext_sigmoid,CNN convnext_sigmoid,dark,4,0.25,tomato,173,0.8901734104046243
+convnext_sigmoid,CNN convnext_sigmoid,bright,1,1.25,all,655,0.8931297709923665
+convnext_sigmoid,CNN convnext_sigmoid,bright,1,1.25,banana,407,0.8722358722358723
+convnext_sigmoid,CNN convnext_sigmoid,bright,1,1.25,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,bright,1,1.25,tomato,173,0.9075144508670521
+convnext_sigmoid,CNN convnext_sigmoid,bright,2,1.5,all,655,0.8824427480916031
+convnext_sigmoid,CNN convnext_sigmoid,bright,2,1.5,banana,407,0.85995085995086
+convnext_sigmoid,CNN convnext_sigmoid,bright,2,1.5,mango,75,0.9333333333333333
+convnext_sigmoid,CNN convnext_sigmoid,bright,2,1.5,tomato,173,0.9132947976878613
+convnext_sigmoid,CNN convnext_sigmoid,bright,3,1.8,all,655,0.8458015267175573
+convnext_sigmoid,CNN convnext_sigmoid,bright,3,1.8,banana,407,0.8353808353808354
+convnext_sigmoid,CNN convnext_sigmoid,bright,3,1.8,mango,75,0.8266666666666667
+convnext_sigmoid,CNN convnext_sigmoid,bright,3,1.8,tomato,173,0.8786127167630058
+convnext_sigmoid,CNN convnext_sigmoid,bright,4,2.2,all,655,0.7526717557251908
+convnext_sigmoid,CNN convnext_sigmoid,bright,4,2.2,banana,407,0.7395577395577395
+convnext_sigmoid,CNN convnext_sigmoid,bright,4,2.2,mango,75,0.6533333333333333
+convnext_sigmoid,CNN convnext_sigmoid,bright,4,2.2,tomato,173,0.8265895953757225
+convnext_sigmoid,CNN convnext_sigmoid,warm,1,0.1,all,655,0.9022900763358779
+convnext_sigmoid,CNN convnext_sigmoid,warm,1,0.1,banana,407,0.8796068796068796
+convnext_sigmoid,CNN convnext_sigmoid,warm,1,0.1,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,warm,1,0.1,tomato,173,0.9248554913294798
+convnext_sigmoid,CNN convnext_sigmoid,warm,2,0.2,all,655,0.8870229007633588
+convnext_sigmoid,CNN convnext_sigmoid,warm,2,0.2,banana,407,0.8574938574938575
+convnext_sigmoid,CNN convnext_sigmoid,warm,2,0.2,mango,75,0.96
+convnext_sigmoid,CNN convnext_sigmoid,warm,2,0.2,tomato,173,0.9248554913294798
+convnext_sigmoid,CNN convnext_sigmoid,warm,3,0.3,all,655,0.8625954198473282
+convnext_sigmoid,CNN convnext_sigmoid,warm,3,0.3,banana,407,0.8329238329238329
+convnext_sigmoid,CNN convnext_sigmoid,warm,3,0.3,mango,75,0.8933333333333333
+convnext_sigmoid,CNN convnext_sigmoid,warm,3,0.3,tomato,173,0.9190751445086706
+convnext_sigmoid,CNN convnext_sigmoid,warm,4,0.4,all,655,0.8076335877862595
+convnext_sigmoid,CNN convnext_sigmoid,warm,4,0.4,banana,407,0.7788697788697788
+convnext_sigmoid,CNN convnext_sigmoid,warm,4,0.4,mango,75,0.7466666666666667
+convnext_sigmoid,CNN convnext_sigmoid,warm,4,0.4,tomato,173,0.9017341040462428
+convnext_sigmoid,CNN convnext_sigmoid,cool,1,0.1,all,655,0.8900763358778626
+convnext_sigmoid,CNN convnext_sigmoid,cool,1,0.1,banana,407,0.8697788697788698
+convnext_sigmoid,CNN convnext_sigmoid,cool,1,0.1,mango,75,0.96
+convnext_sigmoid,CNN convnext_sigmoid,cool,1,0.1,tomato,173,0.9075144508670521
+convnext_sigmoid,CNN convnext_sigmoid,cool,2,0.2,all,655,0.8458015267175573
+convnext_sigmoid,CNN convnext_sigmoid,cool,2,0.2,banana,407,0.8206388206388207
+convnext_sigmoid,CNN convnext_sigmoid,cool,2,0.2,mango,75,0.8933333333333333
+convnext_sigmoid,CNN convnext_sigmoid,cool,2,0.2,tomato,173,0.884393063583815
+convnext_sigmoid,CNN convnext_sigmoid,cool,3,0.3,all,655,0.7633587786259542
+convnext_sigmoid,CNN convnext_sigmoid,cool,3,0.3,banana,407,0.7371007371007371
+convnext_sigmoid,CNN convnext_sigmoid,cool,3,0.3,mango,75,0.64
+convnext_sigmoid,CNN convnext_sigmoid,cool,3,0.3,tomato,173,0.8786127167630058
+convnext_sigmoid,CNN convnext_sigmoid,cool,4,0.4,all,655,0.6595419847328244
+convnext_sigmoid,CNN convnext_sigmoid,cool,4,0.4,banana,407,0.5921375921375921
+convnext_sigmoid,CNN convnext_sigmoid,cool,4,0.4,mango,75,0.5333333333333333
+convnext_sigmoid,CNN convnext_sigmoid,cool,4,0.4,tomato,173,0.8728323699421965
+convnext_sigmoid,CNN convnext_sigmoid,noise,1,8.0,all,655,0.8916030534351145
+convnext_sigmoid,CNN convnext_sigmoid,noise,1,8.0,banana,407,0.8722358722358723
+convnext_sigmoid,CNN convnext_sigmoid,noise,1,8.0,mango,75,0.9733333333333334
+convnext_sigmoid,CNN convnext_sigmoid,noise,1,8.0,tomato,173,0.9017341040462428
+convnext_sigmoid,CNN convnext_sigmoid,noise,2,16.0,all,655,0.8763358778625954
+convnext_sigmoid,CNN convnext_sigmoid,noise,2,16.0,banana,407,0.855036855036855
+convnext_sigmoid,CNN convnext_sigmoid,noise,2,16.0,mango,75,0.9866666666666667
+convnext_sigmoid,CNN convnext_sigmoid,noise,2,16.0,tomato,173,0.8786127167630058
+convnext_sigmoid,CNN convnext_sigmoid,noise,3,32.0,all,655,0.7862595419847328
+convnext_sigmoid,CNN convnext_sigmoid,noise,3,32.0,banana,407,0.8083538083538083
+convnext_sigmoid,CNN convnext_sigmoid,noise,3,32.0,mango,75,0.9333333333333333
+convnext_sigmoid,CNN convnext_sigmoid,noise,3,32.0,tomato,173,0.6705202312138728
+convnext_sigmoid,CNN convnext_sigmoid,noise,4,48.0,all,655,0.6717557251908397
+convnext_sigmoid,CNN convnext_sigmoid,noise,4,48.0,banana,407,0.7518427518427518
+convnext_sigmoid,CNN convnext_sigmoid,noise,4,48.0,mango,75,0.9066666666666666
+convnext_sigmoid,CNN convnext_sigmoid,noise,4,48.0,tomato,173,0.3815028901734104
+logreg_L2|clean,Logistic regression (L2),clean,0,,all,655,0.7908396946564885
+logreg_L2|clean,Logistic regression (L2),clean,0,,banana,407,0.7567567567567568
+logreg_L2|clean,Logistic regression (L2),clean,0,,mango,75,0.9066666666666666
+logreg_L2|clean,Logistic regression (L2),clean,0,,tomato,173,0.8208092485549133
+logreg_L1|clean,Logistic regression (L1),clean,0,,all,655,0.7984732824427481
+logreg_L1|clean,Logistic regression (L1),clean,0,,banana,407,0.773955773955774
+logreg_L1|clean,Logistic regression (L1),clean,0,,mango,75,0.88
+logreg_L1|clean,Logistic regression (L1),clean,0,,tomato,173,0.8208092485549133
+svm_rbf|clean,SVM (RBF kernel),clean,0,,all,655,0.8213740458015267
+svm_rbf|clean,SVM (RBF kernel),clean,0,,banana,407,0.8427518427518428
+svm_rbf|clean,SVM (RBF kernel),clean,0,,mango,75,0.8533333333333334
+svm_rbf|clean,SVM (RBF kernel),clean,0,,tomato,173,0.7572254335260116
+knn|clean,k-nearest neighbours,clean,0,,all,655,0.8259541984732824
+knn|clean,k-nearest neighbours,clean,0,,banana,407,0.8304668304668305
+knn|clean,k-nearest neighbours,clean,0,,mango,75,0.9066666666666666
+knn|clean,k-nearest neighbours,clean,0,,tomato,173,0.7803468208092486
+logreg_L2|aug,"Logistic regression (L2), with augmentation",clean,0,,all,655,0.76793893129771
+logreg_L2|aug,"Logistic regression (L2), with augmentation",clean,0,,banana,407,0.7346437346437347
+logreg_L2|aug,"Logistic regression (L2), with augmentation",clean,0,,mango,75,0.88
+logreg_L2|aug,"Logistic regression (L2), with augmentation",clean,0,,tomato,173,0.7976878612716763
+logreg_L1|aug,"Logistic regression (L1), with augmentation",clean,0,,all,655,0.7709923664122137
+logreg_L1|aug,"Logistic regression (L1), with augmentation",clean,0,,banana,407,0.7346437346437347
+logreg_L1|aug,"Logistic regression (L1), with augmentation",clean,0,,mango,75,0.9066666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",clean,0,,tomato,173,0.7976878612716763
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",clean,0,,all,655,0.7984732824427481
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",clean,0,,banana,407,0.8058968058968059
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",clean,0,,mango,75,0.8666666666666667
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",clean,0,,tomato,173,0.7514450867052023
+knn|aug,"k-nearest neighbours, with augmentation",clean,0,,all,655,0.8045801526717558
+knn|aug,"k-nearest neighbours, with augmentation",clean,0,,banana,407,0.8083538083538083
+knn|aug,"k-nearest neighbours, with augmentation",clean,0,,mango,75,0.8666666666666667
+knn|aug,"k-nearest neighbours, with augmentation",clean,0,,tomato,173,0.7687861271676301
+logreg_L2|clean,Logistic regression (L2),jpeg,1,40.0,all,655,0.7297709923664122
+logreg_L2|clean,Logistic regression (L2),jpeg,1,40.0,banana,407,0.683046683046683
+logreg_L2|clean,Logistic regression (L2),jpeg,1,40.0,mango,75,0.88
+logreg_L2|clean,Logistic regression (L2),jpeg,1,40.0,tomato,173,0.7745664739884393
+logreg_L1|clean,Logistic regression (L1),jpeg,1,40.0,all,655,0.7404580152671756
+logreg_L1|clean,Logistic regression (L1),jpeg,1,40.0,banana,407,0.6928746928746928
+logreg_L1|clean,Logistic regression (L1),jpeg,1,40.0,mango,75,0.9066666666666666
+logreg_L1|clean,Logistic regression (L1),jpeg,1,40.0,tomato,173,0.7803468208092486
+svm_rbf|clean,SVM (RBF kernel),jpeg,1,40.0,all,655,0.7435114503816794
+svm_rbf|clean,SVM (RBF kernel),jpeg,1,40.0,banana,407,0.7518427518427518
+svm_rbf|clean,SVM (RBF kernel),jpeg,1,40.0,mango,75,0.8533333333333334
+svm_rbf|clean,SVM (RBF kernel),jpeg,1,40.0,tomato,173,0.6763005780346821
+knn|clean,k-nearest neighbours,jpeg,1,40.0,all,655,0.6732824427480916
+knn|clean,k-nearest neighbours,jpeg,1,40.0,banana,407,0.5872235872235873
+knn|clean,k-nearest neighbours,jpeg,1,40.0,mango,75,0.92
+knn|clean,k-nearest neighbours,jpeg,1,40.0,tomato,173,0.7687861271676301
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,1,40.0,all,655,0.7129770992366412
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,1,40.0,banana,407,0.6437346437346437
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,1,40.0,mango,75,0.8933333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,1,40.0,tomato,173,0.7976878612716763
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,1,40.0,all,655,0.7175572519083969
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,1,40.0,banana,407,0.6461916461916462
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,1,40.0,mango,75,0.92
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,1,40.0,tomato,173,0.7976878612716763
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,1,40.0,all,655,0.7618320610687023
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,1,40.0,banana,407,0.7592137592137592
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,1,40.0,mango,75,0.8933333333333333
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,1,40.0,tomato,173,0.7109826589595376
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,1,40.0,all,655,0.7068702290076336
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,1,40.0,banana,407,0.6756756756756757
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,1,40.0,mango,75,0.8533333333333334
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,1,40.0,tomato,173,0.7167630057803468
+logreg_L2|clean,Logistic regression (L2),jpeg,2,20.0,all,655,0.7129770992366412
+logreg_L2|clean,Logistic regression (L2),jpeg,2,20.0,banana,407,0.6609336609336609
+logreg_L2|clean,Logistic regression (L2),jpeg,2,20.0,mango,75,0.92
+logreg_L2|clean,Logistic regression (L2),jpeg,2,20.0,tomato,173,0.7456647398843931
+logreg_L1|clean,Logistic regression (L1),jpeg,2,20.0,all,655,0.6900763358778625
+logreg_L1|clean,Logistic regression (L1),jpeg,2,20.0,banana,407,0.6339066339066339
+logreg_L1|clean,Logistic regression (L1),jpeg,2,20.0,mango,75,0.9333333333333333
+logreg_L1|clean,Logistic regression (L1),jpeg,2,20.0,tomato,173,0.7167630057803468
+svm_rbf|clean,SVM (RBF kernel),jpeg,2,20.0,all,655,0.716030534351145
+svm_rbf|clean,SVM (RBF kernel),jpeg,2,20.0,banana,407,0.6953316953316954
+svm_rbf|clean,SVM (RBF kernel),jpeg,2,20.0,mango,75,0.9066666666666666
+svm_rbf|clean,SVM (RBF kernel),jpeg,2,20.0,tomato,173,0.6820809248554913
+knn|clean,k-nearest neighbours,jpeg,2,20.0,all,655,0.6183206106870229
+knn|clean,k-nearest neighbours,jpeg,2,20.0,banana,407,0.5233415233415234
+knn|clean,k-nearest neighbours,jpeg,2,20.0,mango,75,0.8666666666666667
+knn|clean,k-nearest neighbours,jpeg,2,20.0,tomato,173,0.7341040462427746
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,2,20.0,all,655,0.6717557251908397
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,2,20.0,banana,407,0.5823095823095823
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,2,20.0,mango,75,0.8666666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,2,20.0,tomato,173,0.7976878612716763
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,2,20.0,all,655,0.6778625954198473
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,2,20.0,banana,407,0.5896805896805897
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,2,20.0,mango,75,0.8933333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,2,20.0,tomato,173,0.791907514450867
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,2,20.0,all,655,0.6885496183206107
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,2,20.0,banana,407,0.6977886977886978
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,2,20.0,mango,75,0.8933333333333333
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,2,20.0,tomato,173,0.5780346820809249
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,2,20.0,all,655,0.6534351145038167
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,2,20.0,banana,407,0.5995085995085995
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,2,20.0,mango,75,0.8266666666666667
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,2,20.0,tomato,173,0.7052023121387283
+logreg_L2|clean,Logistic regression (L2),jpeg,3,10.0,all,655,0.665648854961832
+logreg_L2|clean,Logistic regression (L2),jpeg,3,10.0,banana,407,0.6388206388206388
+logreg_L2|clean,Logistic regression (L2),jpeg,3,10.0,mango,75,0.8266666666666667
+logreg_L2|clean,Logistic regression (L2),jpeg,3,10.0,tomato,173,0.6589595375722543
+logreg_L1|clean,Logistic regression (L1),jpeg,3,10.0,all,655,0.6320610687022901
+logreg_L1|clean,Logistic regression (L1),jpeg,3,10.0,banana,407,0.6167076167076168
+logreg_L1|clean,Logistic regression (L1),jpeg,3,10.0,mango,75,0.96
+logreg_L1|clean,Logistic regression (L1),jpeg,3,10.0,tomato,173,0.5260115606936416
+svm_rbf|clean,SVM (RBF kernel),jpeg,3,10.0,all,655,0.6763358778625954
+svm_rbf|clean,SVM (RBF kernel),jpeg,3,10.0,banana,407,0.6363636363636364
+svm_rbf|clean,SVM (RBF kernel),jpeg,3,10.0,mango,75,0.9066666666666666
+svm_rbf|clean,SVM (RBF kernel),jpeg,3,10.0,tomato,173,0.6705202312138728
+knn|clean,k-nearest neighbours,jpeg,3,10.0,all,655,0.6076335877862595
+knn|clean,k-nearest neighbours,jpeg,3,10.0,banana,407,0.5135135135135135
+knn|clean,k-nearest neighbours,jpeg,3,10.0,mango,75,0.92
+knn|clean,k-nearest neighbours,jpeg,3,10.0,tomato,173,0.6936416184971098
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,3,10.0,all,655,0.6320610687022901
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,3,10.0,banana,407,0.5331695331695332
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,3,10.0,mango,75,0.8666666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,3,10.0,tomato,173,0.7630057803468208
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,3,10.0,all,655,0.6427480916030535
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,3,10.0,banana,407,0.542997542997543
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,3,10.0,mango,75,0.88
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,3,10.0,tomato,173,0.7745664739884393
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,3,10.0,all,655,0.6885496183206107
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,3,10.0,banana,407,0.6805896805896806
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,3,10.0,mango,75,0.9466666666666667
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,3,10.0,tomato,173,0.5953757225433526
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,3,10.0,all,655,0.6229007633587786
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,3,10.0,banana,407,0.547911547911548
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,3,10.0,mango,75,0.8666666666666667
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,3,10.0,tomato,173,0.6936416184971098
+logreg_L2|clean,Logistic regression (L2),jpeg,4,5.0,all,655,0.45648854961832064
+logreg_L2|clean,Logistic regression (L2),jpeg,4,5.0,banana,407,0.4914004914004914
+logreg_L2|clean,Logistic regression (L2),jpeg,4,5.0,mango,75,0.72
+logreg_L2|clean,Logistic regression (L2),jpeg,4,5.0,tomato,173,0.26011560693641617
+logreg_L1|clean,Logistic regression (L1),jpeg,4,5.0,all,655,0.48396946564885496
+logreg_L1|clean,Logistic regression (L1),jpeg,4,5.0,banana,407,0.4987714987714988
+logreg_L1|clean,Logistic regression (L1),jpeg,4,5.0,mango,75,0.9066666666666666
+logreg_L1|clean,Logistic regression (L1),jpeg,4,5.0,tomato,173,0.2658959537572254
+svm_rbf|clean,SVM (RBF kernel),jpeg,4,5.0,all,655,0.5740458015267176
+svm_rbf|clean,SVM (RBF kernel),jpeg,4,5.0,banana,407,0.5454545454545454
+svm_rbf|clean,SVM (RBF kernel),jpeg,4,5.0,mango,75,0.6133333333333333
+svm_rbf|clean,SVM (RBF kernel),jpeg,4,5.0,tomato,173,0.6242774566473989
+knn|clean,k-nearest neighbours,jpeg,4,5.0,all,655,0.5450381679389313
+knn|clean,k-nearest neighbours,jpeg,4,5.0,banana,407,0.4619164619164619
+knn|clean,k-nearest neighbours,jpeg,4,5.0,mango,75,0.76
+knn|clean,k-nearest neighbours,jpeg,4,5.0,tomato,173,0.6473988439306358
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,4,5.0,all,655,0.5114503816793893
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,4,5.0,banana,407,0.5331695331695332
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,4,5.0,mango,75,0.68
+logreg_L2|aug,"Logistic regression (L2), with augmentation",jpeg,4,5.0,tomato,173,0.3872832369942196
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,4,5.0,all,655,0.5374045801526718
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,4,5.0,banana,407,0.5528255528255528
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,4,5.0,mango,75,0.7866666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",jpeg,4,5.0,tomato,173,0.3930635838150289
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,4,5.0,all,655,0.5954198473282443
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,4,5.0,banana,407,0.5577395577395577
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,4,5.0,mango,75,0.76
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",jpeg,4,5.0,tomato,173,0.6127167630057804
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,4,5.0,all,655,0.5679389312977099
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,4,5.0,banana,407,0.5110565110565111
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,4,5.0,mango,75,0.76
+knn|aug,"k-nearest neighbours, with augmentation",jpeg,4,5.0,tomato,173,0.6184971098265896
+logreg_L2|clean,Logistic regression (L2),pixelate,1,2.0,all,655,0.7587786259541984
+logreg_L2|clean,Logistic regression (L2),pixelate,1,2.0,banana,407,0.7321867321867321
+logreg_L2|clean,Logistic regression (L2),pixelate,1,2.0,mango,75,0.92
+logreg_L2|clean,Logistic regression (L2),pixelate,1,2.0,tomato,173,0.7514450867052023
+logreg_L1|clean,Logistic regression (L1),pixelate,1,2.0,all,655,0.7435114503816794
+logreg_L1|clean,Logistic regression (L1),pixelate,1,2.0,banana,407,0.7321867321867321
+logreg_L1|clean,Logistic regression (L1),pixelate,1,2.0,mango,75,0.8933333333333333
+logreg_L1|clean,Logistic regression (L1),pixelate,1,2.0,tomato,173,0.7052023121387283
+svm_rbf|clean,SVM (RBF kernel),pixelate,1,2.0,all,655,0.7877862595419848
+svm_rbf|clean,SVM (RBF kernel),pixelate,1,2.0,banana,407,0.7886977886977887
+svm_rbf|clean,SVM (RBF kernel),pixelate,1,2.0,mango,75,0.8666666666666667
+svm_rbf|clean,SVM (RBF kernel),pixelate,1,2.0,tomato,173,0.7514450867052023
+knn|clean,k-nearest neighbours,pixelate,1,2.0,all,655,0.8305343511450382
+knn|clean,k-nearest neighbours,pixelate,1,2.0,banana,407,0.8378378378378378
+knn|clean,k-nearest neighbours,pixelate,1,2.0,mango,75,0.9333333333333333
+knn|clean,k-nearest neighbours,pixelate,1,2.0,tomato,173,0.7687861271676301
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,1,2.0,all,655,0.7786259541984732
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,1,2.0,banana,407,0.7321867321867321
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,1,2.0,mango,75,0.92
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,1,2.0,tomato,173,0.8265895953757225
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,1,2.0,all,655,0.7740458015267175
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,1,2.0,banana,407,0.7272727272727273
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,1,2.0,mango,75,0.9066666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,1,2.0,tomato,173,0.8265895953757225
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,1,2.0,all,655,0.7954198473282442
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,1,2.0,banana,407,0.7886977886977887
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,1,2.0,mango,75,0.92
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,1,2.0,tomato,173,0.7572254335260116
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,1,2.0,all,655,0.7908396946564885
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,1,2.0,banana,407,0.7936117936117936
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,1,2.0,mango,75,0.8533333333333334
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,1,2.0,tomato,173,0.7572254335260116
+logreg_L2|clean,Logistic regression (L2),pixelate,2,4.0,all,655,0.7603053435114504
+logreg_L2|clean,Logistic regression (L2),pixelate,2,4.0,banana,407,0.7518427518427518
+logreg_L2|clean,Logistic regression (L2),pixelate,2,4.0,mango,75,0.9066666666666666
+logreg_L2|clean,Logistic regression (L2),pixelate,2,4.0,tomato,173,0.7167630057803468
+logreg_L1|clean,Logistic regression (L1),pixelate,2,4.0,all,655,0.751145038167939
+logreg_L1|clean,Logistic regression (L1),pixelate,2,4.0,banana,407,0.7493857493857494
+logreg_L1|clean,Logistic regression (L1),pixelate,2,4.0,mango,75,0.8933333333333333
+logreg_L1|clean,Logistic regression (L1),pixelate,2,4.0,tomato,173,0.6936416184971098
+svm_rbf|clean,SVM (RBF kernel),pixelate,2,4.0,all,655,0.7816793893129771
+svm_rbf|clean,SVM (RBF kernel),pixelate,2,4.0,banana,407,0.8058968058968059
+svm_rbf|clean,SVM (RBF kernel),pixelate,2,4.0,mango,75,0.88
+svm_rbf|clean,SVM (RBF kernel),pixelate,2,4.0,tomato,173,0.6820809248554913
+knn|clean,k-nearest neighbours,pixelate,2,4.0,all,655,0.8229007633587786
+knn|clean,k-nearest neighbours,pixelate,2,4.0,banana,407,0.828009828009828
+knn|clean,k-nearest neighbours,pixelate,2,4.0,mango,75,0.9333333333333333
+knn|clean,k-nearest neighbours,pixelate,2,4.0,tomato,173,0.7630057803468208
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,2,4.0,all,655,0.7526717557251908
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,2,4.0,banana,407,0.7051597051597052
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,2,4.0,mango,75,0.9066666666666666
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,2,4.0,tomato,173,0.7976878612716763
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,2,4.0,all,655,0.7526717557251908
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,2,4.0,banana,407,0.7076167076167076
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,2,4.0,mango,75,0.8933333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,2,4.0,tomato,173,0.7976878612716763
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,2,4.0,all,655,0.7633587786259542
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,2,4.0,banana,407,0.7444717444717445
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,2,4.0,mango,75,0.9066666666666666
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,2,4.0,tomato,173,0.7456647398843931
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,2,4.0,all,655,0.7954198473282442
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,2,4.0,banana,407,0.7911547911547911
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,2,4.0,mango,75,0.8666666666666667
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,2,4.0,tomato,173,0.7745664739884393
+logreg_L2|clean,Logistic regression (L2),pixelate,3,8.0,all,655,0.7083969465648855
+logreg_L2|clean,Logistic regression (L2),pixelate,3,8.0,banana,407,0.6756756756756757
+logreg_L2|clean,Logistic regression (L2),pixelate,3,8.0,mango,75,0.9333333333333333
+logreg_L2|clean,Logistic regression (L2),pixelate,3,8.0,tomato,173,0.6878612716763006
+logreg_L1|clean,Logistic regression (L1),pixelate,3,8.0,all,655,0.7435114503816794
+logreg_L1|clean,Logistic regression (L1),pixelate,3,8.0,banana,407,0.742014742014742
+logreg_L1|clean,Logistic regression (L1),pixelate,3,8.0,mango,75,0.88
+logreg_L1|clean,Logistic regression (L1),pixelate,3,8.0,tomato,173,0.6878612716763006
+svm_rbf|clean,SVM (RBF kernel),pixelate,3,8.0,all,655,0.7648854961832061
+svm_rbf|clean,SVM (RBF kernel),pixelate,3,8.0,banana,407,0.7813267813267813
+svm_rbf|clean,SVM (RBF kernel),pixelate,3,8.0,mango,75,0.8933333333333333
+svm_rbf|clean,SVM (RBF kernel),pixelate,3,8.0,tomato,173,0.6705202312138728
+knn|clean,k-nearest neighbours,pixelate,3,8.0,all,655,0.7847328244274809
+knn|clean,k-nearest neighbours,pixelate,3,8.0,banana,407,0.7837837837837838
+knn|clean,k-nearest neighbours,pixelate,3,8.0,mango,75,0.92
+knn|clean,k-nearest neighbours,pixelate,3,8.0,tomato,173,0.7283236994219653
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,3,8.0,all,655,0.7389312977099237
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,3,8.0,banana,407,0.7125307125307125
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,3,8.0,mango,75,0.9333333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,3,8.0,tomato,173,0.7167630057803468
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,3,8.0,all,655,0.7389312977099237
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,3,8.0,banana,407,0.7125307125307125
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,3,8.0,mango,75,0.9333333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,3,8.0,tomato,173,0.7167630057803468
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,3,8.0,all,655,0.7343511450381679
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,3,8.0,banana,407,0.7444717444717445
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,3,8.0,mango,75,0.8933333333333333
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,3,8.0,tomato,173,0.6416184971098265
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,3,8.0,all,655,0.7618320610687023
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,3,8.0,banana,407,0.7592137592137592
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,3,8.0,mango,75,0.8933333333333333
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,3,8.0,tomato,173,0.7109826589595376
+logreg_L2|clean,Logistic regression (L2),pixelate,4,16.0,all,655,0.6152671755725191
+logreg_L2|clean,Logistic regression (L2),pixelate,4,16.0,banana,407,0.5823095823095823
+logreg_L2|clean,Logistic regression (L2),pixelate,4,16.0,mango,75,0.84
+logreg_L2|clean,Logistic regression (L2),pixelate,4,16.0,tomato,173,0.5953757225433526
+logreg_L1|clean,Logistic regression (L1),pixelate,4,16.0,all,655,0.6442748091603053
+logreg_L1|clean,Logistic regression (L1),pixelate,4,16.0,banana,407,0.628992628992629
+logreg_L1|clean,Logistic regression (L1),pixelate,4,16.0,mango,75,0.84
+logreg_L1|clean,Logistic regression (L1),pixelate,4,16.0,tomato,173,0.5953757225433526
+svm_rbf|clean,SVM (RBF kernel),pixelate,4,16.0,all,655,0.6793893129770993
+svm_rbf|clean,SVM (RBF kernel),pixelate,4,16.0,banana,407,0.6535626535626535
+svm_rbf|clean,SVM (RBF kernel),pixelate,4,16.0,mango,75,0.92
+svm_rbf|clean,SVM (RBF kernel),pixelate,4,16.0,tomato,173,0.6358381502890174
+knn|clean,k-nearest neighbours,pixelate,4,16.0,all,655,0.667175572519084
+knn|clean,k-nearest neighbours,pixelate,4,16.0,banana,407,0.683046683046683
+knn|clean,k-nearest neighbours,pixelate,4,16.0,mango,75,0.88
+knn|clean,k-nearest neighbours,pixelate,4,16.0,tomato,173,0.5375722543352601
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,4,16.0,all,655,0.7099236641221374
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,4,16.0,banana,407,0.6977886977886978
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,4,16.0,mango,75,0.9333333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",pixelate,4,16.0,tomato,173,0.6416184971098265
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,4,16.0,all,655,0.7114503816793893
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,4,16.0,banana,407,0.7002457002457002
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,4,16.0,mango,75,0.9066666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",pixelate,4,16.0,tomato,173,0.653179190751445
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,4,16.0,all,655,0.6916030534351145
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,4,16.0,banana,407,0.7125307125307125
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,4,16.0,mango,75,0.9066666666666666
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",pixelate,4,16.0,tomato,173,0.5491329479768786
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,4,16.0,all,655,0.7175572519083969
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,4,16.0,banana,407,0.7297297297297297
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,4,16.0,mango,75,0.88
+knn|aug,"k-nearest neighbours, with augmentation",pixelate,4,16.0,tomato,173,0.6184971098265896
+logreg_L2|clean,Logistic regression (L2),blur,1,1.0,all,655,0.7419847328244275
+logreg_L2|clean,Logistic regression (L2),blur,1,1.0,banana,407,0.7223587223587223
+logreg_L2|clean,Logistic regression (L2),blur,1,1.0,mango,75,0.9066666666666666
+logreg_L2|clean,Logistic regression (L2),blur,1,1.0,tomato,173,0.7167630057803468
+logreg_L1|clean,Logistic regression (L1),blur,1,1.0,all,655,0.7358778625954199
+logreg_L1|clean,Logistic regression (L1),blur,1,1.0,banana,407,0.7321867321867321
+logreg_L1|clean,Logistic regression (L1),blur,1,1.0,mango,75,0.8933333333333333
+logreg_L1|clean,Logistic regression (L1),blur,1,1.0,tomato,173,0.6763005780346821
+svm_rbf|clean,SVM (RBF kernel),blur,1,1.0,all,655,0.7786259541984732
+svm_rbf|clean,SVM (RBF kernel),blur,1,1.0,banana,407,0.7886977886977887
+svm_rbf|clean,SVM (RBF kernel),blur,1,1.0,mango,75,0.8666666666666667
+svm_rbf|clean,SVM (RBF kernel),blur,1,1.0,tomato,173,0.7167630057803468
+knn|clean,k-nearest neighbours,blur,1,1.0,all,655,0.8274809160305343
+knn|clean,k-nearest neighbours,blur,1,1.0,banana,407,0.8353808353808354
+knn|clean,k-nearest neighbours,blur,1,1.0,mango,75,0.9466666666666667
+knn|clean,k-nearest neighbours,blur,1,1.0,tomato,173,0.7572254335260116
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,1,1.0,all,655,0.7709923664122137
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,1,1.0,banana,407,0.7223587223587223
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,1,1.0,mango,75,0.92
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,1,1.0,tomato,173,0.8208092485549133
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,1,1.0,all,655,0.76793893129771
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,1,1.0,banana,407,0.714987714987715
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,1,1.0,mango,75,0.9333333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,1,1.0,tomato,173,0.8208092485549133
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,1,1.0,all,655,0.7847328244274809
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,1,1.0,banana,407,0.7764127764127764
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,1,1.0,mango,75,0.92
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,1,1.0,tomato,173,0.7456647398843931
+knn|aug,"k-nearest neighbours, with augmentation",blur,1,1.0,all,655,0.7923664122137405
+knn|aug,"k-nearest neighbours, with augmentation",blur,1,1.0,banana,407,0.7911547911547911
+knn|aug,"k-nearest neighbours, with augmentation",blur,1,1.0,mango,75,0.88
+knn|aug,"k-nearest neighbours, with augmentation",blur,1,1.0,tomato,173,0.7572254335260116
+logreg_L2|clean,Logistic regression (L2),blur,2,2.0,all,655,0.7312977099236642
+logreg_L2|clean,Logistic regression (L2),blur,2,2.0,banana,407,0.7100737100737101
+logreg_L2|clean,Logistic regression (L2),blur,2,2.0,mango,75,0.8933333333333333
+logreg_L2|clean,Logistic regression (L2),blur,2,2.0,tomato,173,0.7109826589595376
+logreg_L1|clean,Logistic regression (L1),blur,2,2.0,all,655,0.7175572519083969
+logreg_L1|clean,Logistic regression (L1),blur,2,2.0,banana,407,0.7027027027027027
+logreg_L1|clean,Logistic regression (L1),blur,2,2.0,mango,75,0.9066666666666666
+logreg_L1|clean,Logistic regression (L1),blur,2,2.0,tomato,173,0.6705202312138728
+svm_rbf|clean,SVM (RBF kernel),blur,2,2.0,all,655,0.7419847328244275
+svm_rbf|clean,SVM (RBF kernel),blur,2,2.0,banana,407,0.7616707616707616
+svm_rbf|clean,SVM (RBF kernel),blur,2,2.0,mango,75,0.8266666666666667
+svm_rbf|clean,SVM (RBF kernel),blur,2,2.0,tomato,173,0.6589595375722543
+knn|clean,k-nearest neighbours,blur,2,2.0,all,655,0.8106870229007633
+knn|clean,k-nearest neighbours,blur,2,2.0,banana,407,0.8034398034398035
+knn|clean,k-nearest neighbours,blur,2,2.0,mango,75,0.9466666666666667
+knn|clean,k-nearest neighbours,blur,2,2.0,tomato,173,0.7687861271676301
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,2,2.0,all,655,0.7297709923664122
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,2,2.0,banana,407,0.6707616707616708
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,2,2.0,mango,75,0.9333333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,2,2.0,tomato,173,0.7803468208092486
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,2,2.0,all,655,0.732824427480916
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,2,2.0,banana,407,0.6781326781326781
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,2,2.0,mango,75,0.9333333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,2,2.0,tomato,173,0.7745664739884393
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,2,2.0,all,655,0.7267175572519083
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,2,2.0,banana,407,0.7051597051597052
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,2,2.0,mango,75,0.8933333333333333
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,2,2.0,tomato,173,0.7052023121387283
+knn|aug,"k-nearest neighbours, with augmentation",blur,2,2.0,all,655,0.7694656488549618
+knn|aug,"k-nearest neighbours, with augmentation",blur,2,2.0,banana,407,0.769041769041769
+knn|aug,"k-nearest neighbours, with augmentation",blur,2,2.0,mango,75,0.8533333333333334
+knn|aug,"k-nearest neighbours, with augmentation",blur,2,2.0,tomato,173,0.7341040462427746
+logreg_L2|clean,Logistic regression (L2),blur,3,4.0,all,655,0.6900763358778625
+logreg_L2|clean,Logistic regression (L2),blur,3,4.0,banana,407,0.6560196560196561
+logreg_L2|clean,Logistic regression (L2),blur,3,4.0,mango,75,0.8666666666666667
+logreg_L2|clean,Logistic regression (L2),blur,3,4.0,tomato,173,0.6936416184971098
+logreg_L1|clean,Logistic regression (L1),blur,3,4.0,all,655,0.7038167938931298
+logreg_L1|clean,Logistic regression (L1),blur,3,4.0,banana,407,0.6756756756756757
+logreg_L1|clean,Logistic regression (L1),blur,3,4.0,mango,75,0.9066666666666666
+logreg_L1|clean,Logistic regression (L1),blur,3,4.0,tomato,173,0.6820809248554913
+svm_rbf|clean,SVM (RBF kernel),blur,3,4.0,all,655,0.7236641221374046
+svm_rbf|clean,SVM (RBF kernel),blur,3,4.0,banana,407,0.7174447174447175
+svm_rbf|clean,SVM (RBF kernel),blur,3,4.0,mango,75,0.8533333333333334
+svm_rbf|clean,SVM (RBF kernel),blur,3,4.0,tomato,173,0.6820809248554913
+knn|clean,k-nearest neighbours,blur,3,4.0,all,655,0.7297709923664122
+knn|clean,k-nearest neighbours,blur,3,4.0,banana,407,0.7125307125307125
+knn|clean,k-nearest neighbours,blur,3,4.0,mango,75,0.9066666666666666
+knn|clean,k-nearest neighbours,blur,3,4.0,tomato,173,0.6936416184971098
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,3,4.0,all,655,0.6732824427480916
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,3,4.0,banana,407,0.6240786240786241
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,3,4.0,mango,75,0.9066666666666666
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,3,4.0,tomato,173,0.6878612716763006
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,3,4.0,all,655,0.6702290076335878
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,3,4.0,banana,407,0.6191646191646192
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,3,4.0,mango,75,0.9066666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,3,4.0,tomato,173,0.6878612716763006
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,3,4.0,all,655,0.6763358778625954
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,3,4.0,banana,407,0.6683046683046683
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,3,4.0,mango,75,0.8666666666666667
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,3,4.0,tomato,173,0.6127167630057804
+knn|aug,"k-nearest neighbours, with augmentation",blur,3,4.0,all,655,0.7022900763358778
+knn|aug,"k-nearest neighbours, with augmentation",blur,3,4.0,banana,407,0.6904176904176904
+knn|aug,"k-nearest neighbours, with augmentation",blur,3,4.0,mango,75,0.8666666666666667
+knn|aug,"k-nearest neighbours, with augmentation",blur,3,4.0,tomato,173,0.6589595375722543
+logreg_L2|clean,Logistic regression (L2),blur,4,6.0,all,655,0.6244274809160305
+logreg_L2|clean,Logistic regression (L2),blur,4,6.0,banana,407,0.5749385749385749
+logreg_L2|clean,Logistic regression (L2),blur,4,6.0,mango,75,0.8933333333333333
+logreg_L2|clean,Logistic regression (L2),blur,4,6.0,tomato,173,0.6242774566473989
+logreg_L1|clean,Logistic regression (L1),blur,4,6.0,all,655,0.6778625954198473
+logreg_L1|clean,Logistic regression (L1),blur,4,6.0,banana,407,0.6486486486486487
+logreg_L1|clean,Logistic regression (L1),blur,4,6.0,mango,75,0.9066666666666666
+logreg_L1|clean,Logistic regression (L1),blur,4,6.0,tomato,173,0.6473988439306358
+svm_rbf|clean,SVM (RBF kernel),blur,4,6.0,all,655,0.6610687022900763
+svm_rbf|clean,SVM (RBF kernel),blur,4,6.0,banana,407,0.628992628992629
+svm_rbf|clean,SVM (RBF kernel),blur,4,6.0,mango,75,0.88
+svm_rbf|clean,SVM (RBF kernel),blur,4,6.0,tomato,173,0.6416184971098265
+knn|clean,k-nearest neighbours,blur,4,6.0,all,655,0.6412213740458015
+knn|clean,k-nearest neighbours,blur,4,6.0,banana,407,0.6560196560196561
+knn|clean,k-nearest neighbours,blur,4,6.0,mango,75,0.8933333333333333
+knn|clean,k-nearest neighbours,blur,4,6.0,tomato,173,0.49710982658959535
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,4,6.0,all,655,0.6458015267175573
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,4,6.0,banana,407,0.5798525798525799
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,4,6.0,mango,75,0.9066666666666666
+logreg_L2|aug,"Logistic regression (L2), with augmentation",blur,4,6.0,tomato,173,0.6878612716763006
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,4,6.0,all,655,0.6442748091603053
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,4,6.0,banana,407,0.5773955773955773
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,4,6.0,mango,75,0.9066666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",blur,4,6.0,tomato,173,0.6878612716763006
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,4,6.0,all,655,0.6335877862595419
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,4,6.0,banana,407,0.6265356265356266
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,4,6.0,mango,75,0.88
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",blur,4,6.0,tomato,173,0.5433526011560693
+knn|aug,"k-nearest neighbours, with augmentation",blur,4,6.0,all,655,0.683969465648855
+knn|aug,"k-nearest neighbours, with augmentation",blur,4,6.0,banana,407,0.6511056511056511
+knn|aug,"k-nearest neighbours, with augmentation",blur,4,6.0,mango,75,0.8933333333333333
+knn|aug,"k-nearest neighbours, with augmentation",blur,4,6.0,tomato,173,0.6705202312138728
+logreg_L2|clean,Logistic regression (L2),dark,1,0.8,all,655,0.5053435114503817
+logreg_L2|clean,Logistic regression (L2),dark,1,0.8,banana,407,0.40294840294840295
+logreg_L2|clean,Logistic regression (L2),dark,1,0.8,mango,75,0.72
+logreg_L2|clean,Logistic regression (L2),dark,1,0.8,tomato,173,0.653179190751445
+logreg_L1|clean,Logistic regression (L1),dark,1,0.8,all,655,0.5389312977099237
+logreg_L1|clean,Logistic regression (L1),dark,1,0.8,banana,407,0.457002457002457
+logreg_L1|clean,Logistic regression (L1),dark,1,0.8,mango,75,0.68
+logreg_L1|clean,Logistic regression (L1),dark,1,0.8,tomato,173,0.6705202312138728
+svm_rbf|clean,SVM (RBF kernel),dark,1,0.8,all,655,0.4152671755725191
+svm_rbf|clean,SVM (RBF kernel),dark,1,0.8,banana,407,0.2678132678132678
+svm_rbf|clean,SVM (RBF kernel),dark,1,0.8,mango,75,0.6933333333333334
+svm_rbf|clean,SVM (RBF kernel),dark,1,0.8,tomato,173,0.6416184971098265
+knn|clean,k-nearest neighbours,dark,1,0.8,all,655,0.4396946564885496
+knn|clean,k-nearest neighbours,dark,1,0.8,banana,407,0.29238329238329236
+knn|clean,k-nearest neighbours,dark,1,0.8,mango,75,0.7866666666666666
+knn|clean,k-nearest neighbours,dark,1,0.8,tomato,173,0.6358381502890174
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,1,0.8,all,655,0.7648854961832061
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,1,0.8,banana,407,0.7248157248157249
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,1,0.8,mango,75,0.9333333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,1,0.8,tomato,173,0.7861271676300579
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,1,0.8,all,655,0.7709923664122137
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,1,0.8,banana,407,0.7297297297297297
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,1,0.8,mango,75,0.9333333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,1,0.8,tomato,173,0.7976878612716763
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,1,0.8,all,655,0.7435114503816794
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,1,0.8,banana,407,0.7444717444717445
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,1,0.8,mango,75,0.8133333333333334
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,1,0.8,tomato,173,0.7109826589595376
+knn|aug,"k-nearest neighbours, with augmentation",dark,1,0.8,all,655,0.7053435114503817
+knn|aug,"k-nearest neighbours, with augmentation",dark,1,0.8,banana,407,0.683046683046683
+knn|aug,"k-nearest neighbours, with augmentation",dark,1,0.8,mango,75,0.84
+knn|aug,"k-nearest neighbours, with augmentation",dark,1,0.8,tomato,173,0.6994219653179191
+logreg_L2|clean,Logistic regression (L2),dark,2,0.6,all,655,0.22290076335877862
+logreg_L2|clean,Logistic regression (L2),dark,2,0.6,banana,407,0.22113022113022113
+logreg_L2|clean,Logistic regression (L2),dark,2,0.6,mango,75,0.5333333333333333
+logreg_L2|clean,Logistic regression (L2),dark,2,0.6,tomato,173,0.09248554913294797
+logreg_L1|clean,Logistic regression (L1),dark,2,0.6,all,655,0.24427480916030533
+logreg_L1|clean,Logistic regression (L1),dark,2,0.6,banana,407,0.22113022113022113
+logreg_L1|clean,Logistic regression (L1),dark,2,0.6,mango,75,0.64
+logreg_L1|clean,Logistic regression (L1),dark,2,0.6,tomato,173,0.12716763005780346
+svm_rbf|clean,SVM (RBF kernel),dark,2,0.6,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),dark,2,0.6,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),dark,2,0.6,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),dark,2,0.6,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,dark,2,0.6,all,655,0.41068702290076337
+knn|clean,k-nearest neighbours,dark,2,0.6,banana,407,0.26535626535626533
+knn|clean,k-nearest neighbours,dark,2,0.6,mango,75,0.6666666666666666
+knn|clean,k-nearest neighbours,dark,2,0.6,tomato,173,0.6416184971098265
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,2,0.6,all,655,0.5145038167938931
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,2,0.6,banana,407,0.4914004914004914
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,2,0.6,mango,75,0.76
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,2,0.6,tomato,173,0.4624277456647399
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,2,0.6,all,655,0.5587786259541985
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,2,0.6,banana,407,0.5651105651105651
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,2,0.6,mango,75,0.76
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,2,0.6,tomato,173,0.45664739884393063
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,2,0.6,all,655,0.36793893129770994
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,2,0.6,banana,407,0.22604422604422605
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,2,0.6,mango,75,0.6
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,2,0.6,tomato,173,0.6011560693641619
+knn|aug,"k-nearest neighbours, with augmentation",dark,2,0.6,all,655,0.4198473282442748
+knn|aug,"k-nearest neighbours, with augmentation",dark,2,0.6,banana,407,0.2972972972972973
+knn|aug,"k-nearest neighbours, with augmentation",dark,2,0.6,mango,75,0.6666666666666666
+knn|aug,"k-nearest neighbours, with augmentation",dark,2,0.6,tomato,173,0.6011560693641619
+logreg_L2|clean,Logistic regression (L2),dark,3,0.4,all,655,0.21068702290076335
+logreg_L2|clean,Logistic regression (L2),dark,3,0.4,banana,407,0.22113022113022113
+logreg_L2|clean,Logistic regression (L2),dark,3,0.4,mango,75,0.48
+logreg_L2|clean,Logistic regression (L2),dark,3,0.4,tomato,173,0.06936416184971098
+logreg_L1|clean,Logistic regression (L1),dark,3,0.4,all,655,0.22748091603053436
+logreg_L1|clean,Logistic regression (L1),dark,3,0.4,banana,407,0.22113022113022113
+logreg_L1|clean,Logistic regression (L1),dark,3,0.4,mango,75,0.6266666666666667
+logreg_L1|clean,Logistic regression (L1),dark,3,0.4,tomato,173,0.06936416184971098
+svm_rbf|clean,SVM (RBF kernel),dark,3,0.4,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),dark,3,0.4,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),dark,3,0.4,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),dark,3,0.4,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,dark,3,0.4,all,655,0.36793893129770994
+knn|clean,k-nearest neighbours,dark,3,0.4,banana,407,0.2285012285012285
+knn|clean,k-nearest neighbours,dark,3,0.4,mango,75,0.5066666666666667
+knn|clean,k-nearest neighbours,dark,3,0.4,tomato,173,0.6358381502890174
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,3,0.4,all,655,0.26564885496183205
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,3,0.4,banana,407,0.2285012285012285
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,3,0.4,mango,75,0.32
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,3,0.4,tomato,173,0.32947976878612717
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,3,0.4,all,655,0.2824427480916031
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,3,0.4,banana,407,0.22113022113022113
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,3,0.4,mango,75,0.5066666666666667
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,3,0.4,tomato,173,0.32947976878612717
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,3,0.4,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,3,0.4,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,3,0.4,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,3,0.4,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",dark,3,0.4,all,655,0.3603053435114504
+knn|aug,"k-nearest neighbours, with augmentation",dark,3,0.4,banana,407,0.22113022113022113
+knn|aug,"k-nearest neighbours, with augmentation",dark,3,0.4,mango,75,0.48
+knn|aug,"k-nearest neighbours, with augmentation",dark,3,0.4,tomato,173,0.6358381502890174
+logreg_L2|clean,Logistic regression (L2),dark,4,0.25,all,655,0.1969465648854962
+logreg_L2|clean,Logistic regression (L2),dark,4,0.25,banana,407,0.22113022113022113
+logreg_L2|clean,Logistic regression (L2),dark,4,0.25,mango,75,0.36
+logreg_L2|clean,Logistic regression (L2),dark,4,0.25,tomato,173,0.06936416184971098
+logreg_L1|clean,Logistic regression (L1),dark,4,0.25,all,655,0.25190839694656486
+logreg_L1|clean,Logistic regression (L1),dark,4,0.25,banana,407,0.26044226044226043
+logreg_L1|clean,Logistic regression (L1),dark,4,0.25,mango,75,0.6266666666666667
+logreg_L1|clean,Logistic regression (L1),dark,4,0.25,tomato,173,0.06936416184971098
+svm_rbf|clean,SVM (RBF kernel),dark,4,0.25,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),dark,4,0.25,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),dark,4,0.25,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),dark,4,0.25,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,dark,4,0.25,all,655,0.41374045801526715
+knn|clean,k-nearest neighbours,dark,4,0.25,banana,407,0.2972972972972973
+knn|clean,k-nearest neighbours,dark,4,0.25,mango,75,0.48
+knn|clean,k-nearest neighbours,dark,4,0.25,tomato,173,0.6589595375722543
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,4,0.25,all,655,0.2595419847328244
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,4,0.25,banana,407,0.2113022113022113
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,4,0.25,mango,75,0.36
+logreg_L2|aug,"Logistic regression (L2), with augmentation",dark,4,0.25,tomato,173,0.32947976878612717
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,4,0.25,all,655,0.250381679389313
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,4,0.25,banana,407,0.2113022113022113
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,4,0.25,mango,75,0.28
+logreg_L1|aug,"Logistic regression (L1), with augmentation",dark,4,0.25,tomato,173,0.32947976878612717
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,4,0.25,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,4,0.25,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,4,0.25,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",dark,4,0.25,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",dark,4,0.25,all,655,0.35572519083969467
+knn|aug,"k-nearest neighbours, with augmentation",dark,4,0.25,banana,407,0.21621621621621623
+knn|aug,"k-nearest neighbours, with augmentation",dark,4,0.25,mango,75,0.48
+knn|aug,"k-nearest neighbours, with augmentation",dark,4,0.25,tomato,173,0.630057803468208
+logreg_L2|clean,Logistic regression (L2),bright,1,1.25,all,655,0.6412213740458015
+logreg_L2|clean,Logistic regression (L2),bright,1,1.25,banana,407,0.5798525798525799
+logreg_L2|clean,Logistic regression (L2),bright,1,1.25,mango,75,0.7733333333333333
+logreg_L2|clean,Logistic regression (L2),bright,1,1.25,tomato,173,0.7283236994219653
+logreg_L1|clean,Logistic regression (L1),bright,1,1.25,all,655,0.6229007633587786
+logreg_L1|clean,Logistic regression (L1),bright,1,1.25,banana,407,0.5184275184275184
+logreg_L1|clean,Logistic regression (L1),bright,1,1.25,mango,75,0.8666666666666667
+logreg_L1|clean,Logistic regression (L1),bright,1,1.25,tomato,173,0.7630057803468208
+svm_rbf|clean,SVM (RBF kernel),bright,1,1.25,all,655,0.5129770992366413
+svm_rbf|clean,SVM (RBF kernel),bright,1,1.25,banana,407,0.538083538083538
+svm_rbf|clean,SVM (RBF kernel),bright,1,1.25,mango,75,0.6933333333333334
+svm_rbf|clean,SVM (RBF kernel),bright,1,1.25,tomato,173,0.37572254335260113
+knn|clean,k-nearest neighbours,bright,1,1.25,all,655,0.4717557251908397
+knn|clean,k-nearest neighbours,bright,1,1.25,banana,407,0.45454545454545453
+knn|clean,k-nearest neighbours,bright,1,1.25,mango,75,0.7333333333333333
+knn|clean,k-nearest neighbours,bright,1,1.25,tomato,173,0.3988439306358382
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,1,1.25,all,655,0.7404580152671756
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,1,1.25,banana,407,0.6977886977886978
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,1,1.25,mango,75,0.8933333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,1,1.25,tomato,173,0.7745664739884393
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,1,1.25,all,655,0.7358778625954199
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,1,1.25,banana,407,0.687960687960688
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,1,1.25,mango,75,0.8933333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,1,1.25,tomato,173,0.7803468208092486
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,1,1.25,all,655,0.7083969465648855
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,1,1.25,banana,407,0.7100737100737101
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,1,1.25,mango,75,0.8933333333333333
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,1,1.25,tomato,173,0.6242774566473989
+knn|aug,"k-nearest neighbours, with augmentation",bright,1,1.25,all,655,0.6931297709923664
+knn|aug,"k-nearest neighbours, with augmentation",bright,1,1.25,banana,407,0.6707616707616708
+knn|aug,"k-nearest neighbours, with augmentation",bright,1,1.25,mango,75,0.8933333333333333
+knn|aug,"k-nearest neighbours, with augmentation",bright,1,1.25,tomato,173,0.6589595375722543
+logreg_L2|clean,Logistic regression (L2),bright,2,1.5,all,655,0.601526717557252
+logreg_L2|clean,Logistic regression (L2),bright,2,1.5,banana,407,0.5626535626535627
+logreg_L2|clean,Logistic regression (L2),bright,2,1.5,mango,75,0.7333333333333333
+logreg_L2|clean,Logistic regression (L2),bright,2,1.5,tomato,173,0.6358381502890174
+logreg_L1|clean,Logistic regression (L1),bright,2,1.5,all,655,0.549618320610687
+logreg_L1|clean,Logistic regression (L1),bright,2,1.5,banana,407,0.4348894348894349
+logreg_L1|clean,Logistic regression (L1),bright,2,1.5,mango,75,0.7066666666666667
+logreg_L1|clean,Logistic regression (L1),bright,2,1.5,tomato,173,0.7514450867052023
+svm_rbf|clean,SVM (RBF kernel),bright,2,1.5,all,655,0.48854961832061067
+svm_rbf|clean,SVM (RBF kernel),bright,2,1.5,banana,407,0.3931203931203931
+svm_rbf|clean,SVM (RBF kernel),bright,2,1.5,mango,75,0.68
+svm_rbf|clean,SVM (RBF kernel),bright,2,1.5,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,bright,2,1.5,all,655,0.45038167938931295
+knn|clean,k-nearest neighbours,bright,2,1.5,banana,407,0.4201474201474201
+knn|clean,k-nearest neighbours,bright,2,1.5,mango,75,0.6933333333333334
+knn|clean,k-nearest neighbours,bright,2,1.5,tomato,173,0.4161849710982659
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,2,1.5,all,655,0.616793893129771
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,2,1.5,banana,407,0.5896805896805897
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,2,1.5,mango,75,0.8933333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,2,1.5,tomato,173,0.5606936416184971
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,2,1.5,all,655,0.6290076335877862
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,2,1.5,banana,407,0.6167076167076168
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,2,1.5,mango,75,0.8533333333333334
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,2,1.5,tomato,173,0.5606936416184971
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,2,1.5,all,655,0.5389312977099237
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,2,1.5,banana,407,0.538083538083538
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,2,1.5,mango,75,0.9066666666666666
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,2,1.5,tomato,173,0.3815028901734104
+knn|aug,"k-nearest neighbours, with augmentation",bright,2,1.5,all,655,0.45648854961832064
+knn|aug,"k-nearest neighbours, with augmentation",bright,2,1.5,banana,407,0.4348894348894349
+knn|aug,"k-nearest neighbours, with augmentation",bright,2,1.5,mango,75,0.7333333333333333
+knn|aug,"k-nearest neighbours, with augmentation",bright,2,1.5,tomato,173,0.3872832369942196
+logreg_L2|clean,Logistic regression (L2),bright,3,1.8,all,655,0.5786259541984733
+logreg_L2|clean,Logistic regression (L2),bright,3,1.8,banana,407,0.5651105651105651
+logreg_L2|clean,Logistic regression (L2),bright,3,1.8,mango,75,0.7066666666666667
+logreg_L2|clean,Logistic regression (L2),bright,3,1.8,tomato,173,0.5549132947976878
+logreg_L1|clean,Logistic regression (L1),bright,3,1.8,all,655,0.5053435114503817
+logreg_L1|clean,Logistic regression (L1),bright,3,1.8,banana,407,0.4201474201474201
+logreg_L1|clean,Logistic regression (L1),bright,3,1.8,mango,75,0.6
+logreg_L1|clean,Logistic regression (L1),bright,3,1.8,tomato,173,0.6647398843930635
+svm_rbf|clean,SVM (RBF kernel),bright,3,1.8,all,655,0.46564885496183206
+svm_rbf|clean,SVM (RBF kernel),bright,3,1.8,banana,407,0.37346437346437344
+svm_rbf|clean,SVM (RBF kernel),bright,3,1.8,mango,75,0.5866666666666667
+svm_rbf|clean,SVM (RBF kernel),bright,3,1.8,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,bright,3,1.8,all,655,0.4122137404580153
+knn|clean,k-nearest neighbours,bright,3,1.8,banana,407,0.40786240786240785
+knn|clean,k-nearest neighbours,bright,3,1.8,mango,75,0.6266666666666667
+knn|clean,k-nearest neighbours,bright,3,1.8,tomato,173,0.32947976878612717
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,3,1.8,all,655,0.5618320610687023
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,3,1.8,banana,407,0.5110565110565111
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,3,1.8,mango,75,0.8266666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,3,1.8,tomato,173,0.5664739884393064
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,3,1.8,all,655,0.5740458015267176
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,3,1.8,banana,407,0.5405405405405406
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,3,1.8,mango,75,0.7733333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,3,1.8,tomato,173,0.5664739884393064
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,3,1.8,all,655,0.5435114503816794
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,3,1.8,banana,407,0.5331695331695332
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,3,1.8,mango,75,0.7466666666666667
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,3,1.8,tomato,173,0.4797687861271676
+knn|aug,"k-nearest neighbours, with augmentation",bright,3,1.8,all,655,0.4183206106870229
+knn|aug,"k-nearest neighbours, with augmentation",bright,3,1.8,banana,407,0.40540540540540543
+knn|aug,"k-nearest neighbours, with augmentation",bright,3,1.8,mango,75,0.68
+knn|aug,"k-nearest neighbours, with augmentation",bright,3,1.8,tomato,173,0.3352601156069364
+logreg_L2|clean,Logistic regression (L2),bright,4,2.2,all,655,0.5465648854961832
+logreg_L2|clean,Logistic regression (L2),bright,4,2.2,banana,407,0.5331695331695332
+logreg_L2|clean,Logistic regression (L2),bright,4,2.2,mango,75,0.6
+logreg_L2|clean,Logistic regression (L2),bright,4,2.2,tomato,173,0.5549132947976878
+logreg_L1|clean,Logistic regression (L1),bright,4,2.2,all,655,0.3984732824427481
+logreg_L1|clean,Logistic regression (L1),bright,4,2.2,banana,407,0.4004914004914005
+logreg_L1|clean,Logistic regression (L1),bright,4,2.2,mango,75,0.37333333333333335
+logreg_L1|clean,Logistic regression (L1),bright,4,2.2,tomato,173,0.4046242774566474
+svm_rbf|clean,SVM (RBF kernel),bright,4,2.2,all,655,0.44580152671755724
+svm_rbf|clean,SVM (RBF kernel),bright,4,2.2,banana,407,0.35872235872235875
+svm_rbf|clean,SVM (RBF kernel),bright,4,2.2,mango,75,0.49333333333333335
+svm_rbf|clean,SVM (RBF kernel),bright,4,2.2,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,bright,4,2.2,all,655,0.3511450381679389
+knn|clean,k-nearest neighbours,bright,4,2.2,banana,407,0.4004914004914005
+knn|clean,k-nearest neighbours,bright,4,2.2,mango,75,0.52
+knn|clean,k-nearest neighbours,bright,4,2.2,tomato,173,0.16184971098265896
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,4,2.2,all,655,0.549618320610687
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,4,2.2,banana,407,0.47174447174447176
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,4,2.2,mango,75,0.64
+logreg_L2|aug,"Logistic regression (L2), with augmentation",bright,4,2.2,tomato,173,0.6936416184971098
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,4,2.2,all,655,0.5618320610687023
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,4,2.2,banana,407,0.48402948402948404
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,4,2.2,mango,75,0.68
+logreg_L1|aug,"Logistic regression (L1), with augmentation",bright,4,2.2,tomato,173,0.6936416184971098
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,4,2.2,all,655,0.5297709923664122
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,4,2.2,banana,407,0.4619164619164619
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,4,2.2,mango,75,0.68
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",bright,4,2.2,tomato,173,0.6242774566473989
+knn|aug,"k-nearest neighbours, with augmentation",bright,4,2.2,all,655,0.4076335877862595
+knn|aug,"k-nearest neighbours, with augmentation",bright,4,2.2,banana,407,0.3955773955773956
+knn|aug,"k-nearest neighbours, with augmentation",bright,4,2.2,mango,75,0.6533333333333333
+knn|aug,"k-nearest neighbours, with augmentation",bright,4,2.2,tomato,173,0.32947976878612717
+logreg_L2|clean,Logistic regression (L2),warm,1,0.1,all,655,0.3251908396946565
+logreg_L2|clean,Logistic regression (L2),warm,1,0.1,banana,407,0.35626535626535627
+logreg_L2|clean,Logistic regression (L2),warm,1,0.1,mango,75,0.7466666666666667
+logreg_L2|clean,Logistic regression (L2),warm,1,0.1,tomato,173,0.06936416184971098
+logreg_L1|clean,Logistic regression (L1),warm,1,0.1,all,655,0.31297709923664124
+logreg_L1|clean,Logistic regression (L1),warm,1,0.1,banana,407,0.35626535626535627
+logreg_L1|clean,Logistic regression (L1),warm,1,0.1,mango,75,0.64
+logreg_L1|clean,Logistic regression (L1),warm,1,0.1,tomato,173,0.06936416184971098
+svm_rbf|clean,SVM (RBF kernel),warm,1,0.1,all,655,0.37709923664122136
+svm_rbf|clean,SVM (RBF kernel),warm,1,0.1,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),warm,1,0.1,mango,75,0.6933333333333334
+svm_rbf|clean,SVM (RBF kernel),warm,1,0.1,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,warm,1,0.1,all,655,0.39083969465648855
+knn|clean,k-nearest neighbours,warm,1,0.1,banana,407,0.22113022113022113
+knn|clean,k-nearest neighbours,warm,1,0.1,mango,75,0.5466666666666666
+knn|clean,k-nearest neighbours,warm,1,0.1,tomato,173,0.7225433526011561
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,1,0.1,all,655,0.3419847328244275
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,1,0.1,banana,407,0.3857493857493858
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,1,0.1,mango,75,0.7066666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,1,0.1,tomato,173,0.08092485549132948
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,1,0.1,all,655,0.34961832061068704
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,1,0.1,banana,407,0.3783783783783784
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,1,0.1,mango,75,0.76
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,1,0.1,tomato,173,0.10404624277456648
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,1,0.1,all,655,0.36335877862595417
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,1,0.1,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,1,0.1,mango,75,0.5733333333333334
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,1,0.1,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",warm,1,0.1,all,655,0.2580152671755725
+knn|aug,"k-nearest neighbours, with augmentation",warm,1,0.1,banana,407,0.22113022113022113
+knn|aug,"k-nearest neighbours, with augmentation",warm,1,0.1,mango,75,0.30666666666666664
+knn|aug,"k-nearest neighbours, with augmentation",warm,1,0.1,tomato,173,0.3236994219653179
+logreg_L2|clean,Logistic regression (L2),warm,2,0.2,all,655,0.22900763358778625
+logreg_L2|clean,Logistic regression (L2),warm,2,0.2,banana,407,0.21867321867321868
+logreg_L2|clean,Logistic regression (L2),warm,2,0.2,mango,75,0.6533333333333333
+logreg_L2|clean,Logistic regression (L2),warm,2,0.2,tomato,173,0.06936416184971098
+logreg_L1|clean,Logistic regression (L1),warm,2,0.2,all,655,0.33435114503816793
+logreg_L1|clean,Logistic regression (L1),warm,2,0.2,banana,407,0.3783783783783784
+logreg_L1|clean,Logistic regression (L1),warm,2,0.2,mango,75,0.7066666666666667
+logreg_L1|clean,Logistic regression (L1),warm,2,0.2,tomato,173,0.06936416184971098
+svm_rbf|clean,SVM (RBF kernel),warm,2,0.2,all,655,0.3603053435114504
+svm_rbf|clean,SVM (RBF kernel),warm,2,0.2,banana,407,0.21375921375921375
+svm_rbf|clean,SVM (RBF kernel),warm,2,0.2,mango,75,0.5333333333333333
+svm_rbf|clean,SVM (RBF kernel),warm,2,0.2,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,warm,2,0.2,all,655,0.433587786259542
+knn|clean,k-nearest neighbours,warm,2,0.2,banana,407,0.3415233415233415
+knn|clean,k-nearest neighbours,warm,2,0.2,mango,75,0.48
+knn|clean,k-nearest neighbours,warm,2,0.2,tomato,173,0.630057803468208
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,2,0.2,all,655,0.37404580152671757
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,2,0.2,banana,407,0.4348894348894349
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,2,0.2,mango,75,0.7466666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,2,0.2,tomato,173,0.06936416184971098
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,2,0.2,all,655,0.3969465648854962
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,2,0.2,banana,407,0.4692874692874693
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,2,0.2,mango,75,0.76
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,2,0.2,tomato,173,0.06936416184971098
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,2,0.2,all,655,0.37251908396946565
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,2,0.2,banana,407,0.21375921375921375
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,2,0.2,mango,75,0.64
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,2,0.2,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",warm,2,0.2,all,655,0.30229007633587784
+knn|aug,"k-nearest neighbours, with augmentation",warm,2,0.2,banana,407,0.25552825552825553
+knn|aug,"k-nearest neighbours, with augmentation",warm,2,0.2,mango,75,0.56
+knn|aug,"k-nearest neighbours, with augmentation",warm,2,0.2,tomato,173,0.30057803468208094
+logreg_L2|clean,Logistic regression (L2),warm,3,0.3,all,655,0.366412213740458
+logreg_L2|clean,Logistic regression (L2),warm,3,0.3,banana,407,0.3538083538083538
+logreg_L2|clean,Logistic regression (L2),warm,3,0.3,mango,75,0.5866666666666667
+logreg_L2|clean,Logistic regression (L2),warm,3,0.3,tomato,173,0.30057803468208094
+logreg_L1|clean,Logistic regression (L1),warm,3,0.3,all,655,0.3618320610687023
+logreg_L1|clean,Logistic regression (L1),warm,3,0.3,banana,407,0.35626535626535627
+logreg_L1|clean,Logistic regression (L1),warm,3,0.3,mango,75,0.5333333333333333
+logreg_L1|clean,Logistic regression (L1),warm,3,0.3,tomato,173,0.30057803468208094
+svm_rbf|clean,SVM (RBF kernel),warm,3,0.3,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),warm,3,0.3,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),warm,3,0.3,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),warm,3,0.3,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,warm,3,0.3,all,655,0.26717557251908397
+knn|clean,k-nearest neighbours,warm,3,0.3,banana,407,0.21375921375921375
+knn|clean,k-nearest neighbours,warm,3,0.3,mango,75,0.48
+knn|clean,k-nearest neighbours,warm,3,0.3,tomato,173,0.30057803468208094
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,3,0.3,all,655,0.416793893129771
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,3,0.3,banana,407,0.36117936117936117
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,3,0.3,mango,75,0.22666666666666666
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,3,0.3,tomato,173,0.630057803468208
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,3,0.3,all,655,0.4381679389312977
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,3,0.3,banana,407,0.3955773955773956
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,3,0.3,mango,75,0.22666666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,3,0.3,tomato,173,0.630057803468208
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,3,0.3,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,3,0.3,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,3,0.3,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,3,0.3,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",warm,3,0.3,all,655,0.26717557251908397
+knn|aug,"k-nearest neighbours, with augmentation",warm,3,0.3,banana,407,0.21375921375921375
+knn|aug,"k-nearest neighbours, with augmentation",warm,3,0.3,mango,75,0.48
+knn|aug,"k-nearest neighbours, with augmentation",warm,3,0.3,tomato,173,0.30057803468208094
+logreg_L2|clean,Logistic regression (L2),warm,4,0.4,all,655,0.28396946564885495
+logreg_L2|clean,Logistic regression (L2),warm,4,0.4,banana,407,0.21621621621621623
+logreg_L2|clean,Logistic regression (L2),warm,4,0.4,mango,75,0.6133333333333333
+logreg_L2|clean,Logistic regression (L2),warm,4,0.4,tomato,173,0.30057803468208094
+logreg_L1|clean,Logistic regression (L1),warm,4,0.4,all,655,0.24580152671755726
+logreg_L1|clean,Logistic regression (L1),warm,4,0.4,banana,407,0.22113022113022113
+logreg_L1|clean,Logistic regression (L1),warm,4,0.4,mango,75,0.25333333333333335
+logreg_L1|clean,Logistic regression (L1),warm,4,0.4,tomato,173,0.30057803468208094
+svm_rbf|clean,SVM (RBF kernel),warm,4,0.4,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),warm,4,0.4,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),warm,4,0.4,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),warm,4,0.4,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,warm,4,0.4,all,655,0.26564885496183205
+knn|clean,k-nearest neighbours,warm,4,0.4,banana,407,0.2113022113022113
+knn|clean,k-nearest neighbours,warm,4,0.4,mango,75,0.48
+knn|clean,k-nearest neighbours,warm,4,0.4,tomato,173,0.30057803468208094
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,4,0.4,all,655,0.3282442748091603
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,4,0.4,banana,407,0.3488943488943489
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,4,0.4,mango,75,0.28
+logreg_L2|aug,"Logistic regression (L2), with augmentation",warm,4,0.4,tomato,173,0.30057803468208094
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,4,0.4,all,655,0.3282442748091603
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,4,0.4,banana,407,0.3464373464373464
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,4,0.4,mango,75,0.29333333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",warm,4,0.4,tomato,173,0.30057803468208094
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,4,0.4,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,4,0.4,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,4,0.4,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",warm,4,0.4,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",warm,4,0.4,all,655,0.24427480916030533
+knn|aug,"k-nearest neighbours, with augmentation",warm,4,0.4,banana,407,0.21375921375921375
+knn|aug,"k-nearest neighbours, with augmentation",warm,4,0.4,mango,75,0.28
+knn|aug,"k-nearest neighbours, with augmentation",warm,4,0.4,tomato,173,0.30057803468208094
+logreg_L2|clean,Logistic regression (L2),cool,1,0.1,all,655,0.40610687022900765
+logreg_L2|clean,Logistic regression (L2),cool,1,0.1,banana,407,0.35626535626535627
+logreg_L2|clean,Logistic regression (L2),cool,1,0.1,mango,75,0.6533333333333333
+logreg_L2|clean,Logistic regression (L2),cool,1,0.1,tomato,173,0.4161849710982659
+logreg_L1|clean,Logistic regression (L1),cool,1,0.1,all,655,0.3816793893129771
+logreg_L1|clean,Logistic regression (L1),cool,1,0.1,banana,407,0.35872235872235875
+logreg_L1|clean,Logistic regression (L1),cool,1,0.1,mango,75,0.7333333333333333
+logreg_L1|clean,Logistic regression (L1),cool,1,0.1,tomato,173,0.2832369942196532
+svm_rbf|clean,SVM (RBF kernel),cool,1,0.1,all,655,0.36946564885496186
+svm_rbf|clean,SVM (RBF kernel),cool,1,0.1,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),cool,1,0.1,mango,75,0.6266666666666667
+svm_rbf|clean,SVM (RBF kernel),cool,1,0.1,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,cool,1,0.1,all,655,0.30229007633587784
+knn|clean,k-nearest neighbours,cool,1,0.1,banana,407,0.21867321867321868
+knn|clean,k-nearest neighbours,cool,1,0.1,mango,75,0.6666666666666666
+knn|clean,k-nearest neighbours,cool,1,0.1,tomato,173,0.34104046242774566
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,1,0.1,all,655,0.3786259541984733
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,1,0.1,banana,407,0.4250614250614251
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,1,0.1,mango,75,0.68
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,1,0.1,tomato,173,0.13872832369942195
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,1,0.1,all,655,0.3511450381679389
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,1,0.1,banana,407,0.3906633906633907
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,1,0.1,mango,75,0.6266666666666667
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,1,0.1,tomato,173,0.13872832369942195
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,1,0.1,all,655,0.37251908396946565
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,1,0.1,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,1,0.1,mango,75,0.6533333333333333
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,1,0.1,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",cool,1,0.1,all,655,0.27022900763358776
+knn|aug,"k-nearest neighbours, with augmentation",cool,1,0.1,banana,407,0.21867321867321868
+knn|aug,"k-nearest neighbours, with augmentation",cool,1,0.1,mango,75,0.6
+knn|aug,"k-nearest neighbours, with augmentation",cool,1,0.1,tomato,173,0.24855491329479767
+logreg_L2|clean,Logistic regression (L2),cool,2,0.2,all,655,0.2778625954198473
+logreg_L2|clean,Logistic regression (L2),cool,2,0.2,banana,407,0.32923832923832924
+logreg_L2|clean,Logistic regression (L2),cool,2,0.2,mango,75,0.48
+logreg_L2|clean,Logistic regression (L2),cool,2,0.2,tomato,173,0.06936416184971098
+logreg_L1|clean,Logistic regression (L1),cool,2,0.2,all,655,0.3419847328244275
+logreg_L1|clean,Logistic regression (L1),cool,2,0.2,banana,407,0.40540540540540543
+logreg_L1|clean,Logistic regression (L1),cool,2,0.2,mango,75,0.6266666666666667
+logreg_L1|clean,Logistic regression (L1),cool,2,0.2,tomato,173,0.06936416184971098
+svm_rbf|clean,SVM (RBF kernel),cool,2,0.2,all,655,0.36335877862595417
+svm_rbf|clean,SVM (RBF kernel),cool,2,0.2,banana,407,0.2285012285012285
+svm_rbf|clean,SVM (RBF kernel),cool,2,0.2,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),cool,2,0.2,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,cool,2,0.2,all,655,0.35725190839694654
+knn|clean,k-nearest neighbours,cool,2,0.2,banana,407,0.21867321867321868
+knn|clean,k-nearest neighbours,cool,2,0.2,mango,75,0.5866666666666667
+knn|clean,k-nearest neighbours,cool,2,0.2,tomato,173,0.5838150289017341
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,2,0.2,all,655,0.26106870229007634
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,2,0.2,banana,407,0.29238329238329236
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,2,0.2,mango,75,0.5333333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,2,0.2,tomato,173,0.06936416184971098
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,2,0.2,all,655,0.27022900763358776
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,2,0.2,banana,407,0.3095823095823096
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,2,0.2,mango,75,0.52
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,2,0.2,tomato,173,0.06936416184971098
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,2,0.2,all,655,0.35877862595419846
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,2,0.2,banana,407,0.22113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,2,0.2,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,2,0.2,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",cool,2,0.2,all,655,0.2748091603053435
+knn|aug,"k-nearest neighbours, with augmentation",cool,2,0.2,banana,407,0.21867321867321868
+knn|aug,"k-nearest neighbours, with augmentation",cool,2,0.2,mango,75,0.5066666666666667
+knn|aug,"k-nearest neighbours, with augmentation",cool,2,0.2,tomato,173,0.3063583815028902
+logreg_L2|clean,Logistic regression (L2),cool,3,0.3,all,655,0.2687022900763359
+logreg_L2|clean,Logistic regression (L2),cool,3,0.3,banana,407,0.21621621621621623
+logreg_L2|clean,Logistic regression (L2),cool,3,0.3,mango,75,0.48
+logreg_L2|clean,Logistic regression (L2),cool,3,0.3,tomato,173,0.30057803468208094
+logreg_L1|clean,Logistic regression (L1),cool,3,0.3,all,655,0.366412213740458
+logreg_L1|clean,Logistic regression (L1),cool,3,0.3,banana,407,0.3538083538083538
+logreg_L1|clean,Logistic regression (L1),cool,3,0.3,mango,75,0.5733333333333334
+logreg_L1|clean,Logistic regression (L1),cool,3,0.3,tomato,173,0.3063583815028902
+svm_rbf|clean,SVM (RBF kernel),cool,3,0.3,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),cool,3,0.3,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),cool,3,0.3,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),cool,3,0.3,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,cool,3,0.3,all,655,0.2748091603053435
+knn|clean,k-nearest neighbours,cool,3,0.3,banana,407,0.20884520884520885
+knn|clean,k-nearest neighbours,cool,3,0.3,mango,75,0.5733333333333334
+knn|clean,k-nearest neighbours,cool,3,0.3,tomato,173,0.30057803468208094
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,3,0.3,all,655,0.3847328244274809
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,3,0.3,banana,407,0.28992628992628994
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,3,0.3,mango,75,0.4266666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,3,0.3,tomato,173,0.5895953757225434
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,3,0.3,all,655,0.366412213740458
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,3,0.3,banana,407,0.2113022113022113
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,3,0.3,mango,75,0.6933333333333334
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,3,0.3,tomato,173,0.5895953757225434
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,3,0.3,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,3,0.3,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,3,0.3,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,3,0.3,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",cool,3,0.3,all,655,0.26717557251908397
+knn|aug,"k-nearest neighbours, with augmentation",cool,3,0.3,banana,407,0.21375921375921375
+knn|aug,"k-nearest neighbours, with augmentation",cool,3,0.3,mango,75,0.48
+knn|aug,"k-nearest neighbours, with augmentation",cool,3,0.3,tomato,173,0.30057803468208094
+logreg_L2|clean,Logistic regression (L2),cool,4,0.4,all,655,0.2732824427480916
+logreg_L2|clean,Logistic regression (L2),cool,4,0.4,banana,407,0.22113022113022113
+logreg_L2|clean,Logistic regression (L2),cool,4,0.4,mango,75,0.49333333333333335
+logreg_L2|clean,Logistic regression (L2),cool,4,0.4,tomato,173,0.30057803468208094
+logreg_L1|clean,Logistic regression (L1),cool,4,0.4,all,655,0.27938931297709924
+logreg_L1|clean,Logistic regression (L1),cool,4,0.4,banana,407,0.21867321867321868
+logreg_L1|clean,Logistic regression (L1),cool,4,0.4,mango,75,0.56
+logreg_L1|clean,Logistic regression (L1),cool,4,0.4,tomato,173,0.30057803468208094
+svm_rbf|clean,SVM (RBF kernel),cool,4,0.4,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),cool,4,0.4,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),cool,4,0.4,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),cool,4,0.4,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,cool,4,0.4,all,655,0.27938931297709924
+knn|clean,k-nearest neighbours,cool,4,0.4,banana,407,0.21375921375921375
+knn|clean,k-nearest neighbours,cool,4,0.4,mango,75,0.5866666666666667
+knn|clean,k-nearest neighbours,cool,4,0.4,tomato,173,0.30057803468208094
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,4,0.4,all,655,0.2152671755725191
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,4,0.4,banana,407,0.25552825552825553
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,4,0.4,mango,75,0.25333333333333335
+logreg_L2|aug,"Logistic regression (L2), with augmentation",cool,4,0.4,tomato,173,0.10404624277456648
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,4,0.4,all,655,0.28091603053435116
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,4,0.4,banana,407,0.21375921375921375
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,4,0.4,mango,75,0.6666666666666666
+logreg_L1|aug,"Logistic regression (L1), with augmentation",cool,4,0.4,tomato,173,0.27167630057803466
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,4,0.4,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,4,0.4,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,4,0.4,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",cool,4,0.4,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",cool,4,0.4,all,655,0.27938931297709924
+knn|aug,"k-nearest neighbours, with augmentation",cool,4,0.4,banana,407,0.21375921375921375
+knn|aug,"k-nearest neighbours, with augmentation",cool,4,0.4,mango,75,0.5866666666666667
+knn|aug,"k-nearest neighbours, with augmentation",cool,4,0.4,tomato,173,0.30057803468208094
+logreg_L2|clean,Logistic regression (L2),noise,1,8.0,all,655,0.6396946564885496
+logreg_L2|clean,Logistic regression (L2),noise,1,8.0,banana,407,0.6265356265356266
+logreg_L2|clean,Logistic regression (L2),noise,1,8.0,mango,75,0.64
+logreg_L2|clean,Logistic regression (L2),noise,1,8.0,tomato,173,0.6705202312138728
+logreg_L1|clean,Logistic regression (L1),noise,1,8.0,all,655,0.6702290076335878
+logreg_L1|clean,Logistic regression (L1),noise,1,8.0,banana,407,0.628992628992629
+logreg_L1|clean,Logistic regression (L1),noise,1,8.0,mango,75,0.8933333333333333
+logreg_L1|clean,Logistic regression (L1),noise,1,8.0,tomato,173,0.6705202312138728
+svm_rbf|clean,SVM (RBF kernel),noise,1,8.0,all,655,0.6641221374045801
+svm_rbf|clean,SVM (RBF kernel),noise,1,8.0,banana,407,0.6707616707616708
+svm_rbf|clean,SVM (RBF kernel),noise,1,8.0,mango,75,0.7066666666666667
+svm_rbf|clean,SVM (RBF kernel),noise,1,8.0,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,noise,1,8.0,all,655,0.648854961832061
+knn|clean,k-nearest neighbours,noise,1,8.0,banana,407,0.6363636363636364
+knn|clean,k-nearest neighbours,noise,1,8.0,mango,75,0.7066666666666667
+knn|clean,k-nearest neighbours,noise,1,8.0,tomato,173,0.653179190751445
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,1,8.0,all,655,0.4870229007633588
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,1,8.0,banana,407,0.4692874692874693
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,1,8.0,mango,75,0.8666666666666667
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,1,8.0,tomato,173,0.36416184971098264
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,1,8.0,all,655,0.5267175572519084
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,1,8.0,banana,407,0.5257985257985258
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,1,8.0,mango,75,0.88
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,1,8.0,tomato,173,0.37572254335260113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,1,8.0,all,655,0.7022900763358778
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,1,8.0,banana,407,0.7027027027027027
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,1,8.0,mango,75,0.8266666666666667
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,1,8.0,tomato,173,0.6473988439306358
+knn|aug,"k-nearest neighbours, with augmentation",noise,1,8.0,all,655,0.6519083969465649
+knn|aug,"k-nearest neighbours, with augmentation",noise,1,8.0,banana,407,0.5921375921375921
+knn|aug,"k-nearest neighbours, with augmentation",noise,1,8.0,mango,75,0.8933333333333333
+knn|aug,"k-nearest neighbours, with augmentation",noise,1,8.0,tomato,173,0.6878612716763006
+logreg_L2|clean,Logistic regression (L2),noise,2,16.0,all,655,0.5190839694656488
+logreg_L2|clean,Logistic regression (L2),noise,2,16.0,banana,407,0.547911547911548
+logreg_L2|clean,Logistic regression (L2),noise,2,16.0,mango,75,0.29333333333333333
+logreg_L2|clean,Logistic regression (L2),noise,2,16.0,tomato,173,0.5491329479768786
+logreg_L1|clean,Logistic regression (L1),noise,2,16.0,all,655,0.5770992366412214
+logreg_L1|clean,Logistic regression (L1),noise,2,16.0,banana,407,0.5749385749385749
+logreg_L1|clean,Logistic regression (L1),noise,2,16.0,mango,75,0.9333333333333333
+logreg_L1|clean,Logistic regression (L1),noise,2,16.0,tomato,173,0.4277456647398844
+svm_rbf|clean,SVM (RBF kernel),noise,2,16.0,all,655,0.5679389312977099
+svm_rbf|clean,SVM (RBF kernel),noise,2,16.0,banana,407,0.5577395577395577
+svm_rbf|clean,SVM (RBF kernel),noise,2,16.0,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),noise,2,16.0,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,noise,2,16.0,all,655,0.516030534351145
+knn|clean,k-nearest neighbours,noise,2,16.0,banana,407,0.4594594594594595
+knn|clean,k-nearest neighbours,noise,2,16.0,mango,75,0.56
+knn|clean,k-nearest neighbours,noise,2,16.0,tomato,173,0.630057803468208
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,2,16.0,all,655,0.4442748091603053
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,2,16.0,banana,407,0.5405405405405406
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,2,16.0,mango,75,0.7733333333333333
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,2,16.0,tomato,173,0.07514450867052024
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,2,16.0,all,655,0.48244274809160304
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,2,16.0,banana,407,0.6117936117936118
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,2,16.0,mango,75,0.7333333333333333
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,2,16.0,tomato,173,0.06936416184971098
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,2,16.0,all,655,0.5603053435114503
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,2,16.0,banana,407,0.542997542997543
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,2,16.0,mango,75,0.49333333333333335
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,2,16.0,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",noise,2,16.0,all,655,0.48396946564885496
+knn|aug,"k-nearest neighbours, with augmentation",noise,2,16.0,banana,407,0.3857493857493858
+knn|aug,"k-nearest neighbours, with augmentation",noise,2,16.0,mango,75,0.68
+knn|aug,"k-nearest neighbours, with augmentation",noise,2,16.0,tomato,173,0.630057803468208
+logreg_L2|clean,Logistic regression (L2),noise,3,32.0,all,655,0.3801526717557252
+logreg_L2|clean,Logistic regression (L2),noise,3,32.0,banana,407,0.26535626535626533
+logreg_L2|clean,Logistic regression (L2),noise,3,32.0,mango,75,0.4266666666666667
+logreg_L2|clean,Logistic regression (L2),noise,3,32.0,tomato,173,0.630057803468208
+logreg_L1|clean,Logistic regression (L1),noise,3,32.0,all,655,0.47938931297709925
+logreg_L1|clean,Logistic regression (L1),noise,3,32.0,banana,407,0.3808353808353808
+logreg_L1|clean,Logistic regression (L1),noise,3,32.0,mango,75,0.6133333333333333
+logreg_L1|clean,Logistic regression (L1),noise,3,32.0,tomato,173,0.653179190751445
+svm_rbf|clean,SVM (RBF kernel),noise,3,32.0,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),noise,3,32.0,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),noise,3,32.0,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),noise,3,32.0,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,noise,3,32.0,all,655,0.4580152671755725
+knn|clean,k-nearest neighbours,noise,3,32.0,banana,407,0.3808353808353808
+knn|clean,k-nearest neighbours,noise,3,32.0,mango,75,0.48
+knn|clean,k-nearest neighbours,noise,3,32.0,tomato,173,0.630057803468208
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,3,32.0,all,655,0.3083969465648855
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,3,32.0,banana,407,0.27764127764127766
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,3,32.0,mango,75,0.49333333333333335
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,3,32.0,tomato,173,0.30057803468208094
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,3,32.0,all,655,0.3786259541984733
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,3,32.0,banana,407,0.4619164619164619
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,3,32.0,mango,75,0.49333333333333335
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,3,32.0,tomato,173,0.1329479768786127
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,3,32.0,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,3,32.0,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,3,32.0,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,3,32.0,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",noise,3,32.0,all,655,0.43206106870229005
+knn|aug,"k-nearest neighbours, with augmentation",noise,3,32.0,banana,407,0.36609336609336607
+knn|aug,"k-nearest neighbours, with augmentation",noise,3,32.0,mango,75,0.3333333333333333
+knn|aug,"k-nearest neighbours, with augmentation",noise,3,32.0,tomato,173,0.630057803468208
+logreg_L2|clean,Logistic regression (L2),noise,4,48.0,all,655,0.3648854961832061
+logreg_L2|clean,Logistic regression (L2),noise,4,48.0,banana,407,0.2285012285012285
+logreg_L2|clean,Logistic regression (L2),noise,4,48.0,mango,75,0.49333333333333335
+logreg_L2|clean,Logistic regression (L2),noise,4,48.0,tomato,173,0.630057803468208
+logreg_L1|clean,Logistic regression (L1),noise,4,48.0,all,655,0.3648854961832061
+logreg_L1|clean,Logistic regression (L1),noise,4,48.0,banana,407,0.23095823095823095
+logreg_L1|clean,Logistic regression (L1),noise,4,48.0,mango,75,0.48
+logreg_L1|clean,Logistic regression (L1),noise,4,48.0,tomato,173,0.630057803468208
+svm_rbf|clean,SVM (RBF kernel),noise,4,48.0,all,655,0.3526717557251908
+svm_rbf|clean,SVM (RBF kernel),noise,4,48.0,banana,407,0.2113022113022113
+svm_rbf|clean,SVM (RBF kernel),noise,4,48.0,mango,75,0.48
+svm_rbf|clean,SVM (RBF kernel),noise,4,48.0,tomato,173,0.630057803468208
+knn|clean,k-nearest neighbours,noise,4,48.0,all,655,0.39541984732824426
+knn|clean,k-nearest neighbours,noise,4,48.0,banana,407,0.2800982800982801
+knn|clean,k-nearest neighbours,noise,4,48.0,mango,75,0.48
+knn|clean,k-nearest neighbours,noise,4,48.0,tomato,173,0.630057803468208
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,4,48.0,all,655,0.3603053435114504
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,4,48.0,banana,407,0.2113022113022113
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,4,48.0,mango,75,0.48
+logreg_L2|aug,"Logistic regression (L2), with augmentation",noise,4,48.0,tomato,173,0.6589595375722543
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,4,48.0,all,655,0.27633587786259545
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,4,48.0,banana,407,0.2113022113022113
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,4,48.0,mango,75,0.48
+logreg_L1|aug,"Logistic regression (L1), with augmentation",noise,4,48.0,tomato,173,0.34104046242774566
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,4,48.0,all,655,0.3526717557251908
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,4,48.0,banana,407,0.2113022113022113
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,4,48.0,mango,75,0.48
+svm_rbf|aug,"SVM (RBF kernel), with augmentation",noise,4,48.0,tomato,173,0.630057803468208
+knn|aug,"k-nearest neighbours, with augmentation",noise,4,48.0,all,655,0.35877862595419846
+knn|aug,"k-nearest neighbours, with augmentation",noise,4,48.0,banana,407,0.25552825552825553
+knn|aug,"k-nearest neighbours, with augmentation",noise,4,48.0,mango,75,0.29333333333333333
+knn|aug,"k-nearest neighbours, with augmentation",noise,4,48.0,tomato,173,0.630057803468208

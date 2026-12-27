@@ -1,0 +1,397 @@
+model,label,seed,damage,level,value,subset,n,accuracy
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,clean,0,,all,1677,0.9266547406082289
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,clean,0,,old4,655,0.8732824427480916
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,clean,0,,new,1022,0.9608610567514677
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,clean,0,,banana,587,0.8875638841567292
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,clean,0,,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,clean,0,,tomato,1015,0.9458128078817734
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,1,40.0,all,1677,0.9218843172331544
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,1,40.0,old4,655,0.8656488549618321
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,1,40.0,new,1022,0.9579256360078278
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,1,40.0,banana,587,0.8824531516183987
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,1,40.0,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,1,40.0,tomato,1015,0.9408866995073891
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,2,20.0,all,1677,0.9075730471079309
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,2,20.0,old4,655,0.8381679389312977
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,2,20.0,new,1022,0.952054794520548
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,2,20.0,banana,587,0.8620102214650767
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,2,20.0,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,2,20.0,tomato,1015,0.9300492610837439
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,3,10.0,all,1677,0.8723911747167561
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,3,10.0,old4,655,0.7725190839694657
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,3,10.0,new,1022,0.9363992172211351
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,3,10.0,banana,587,0.8194207836456558
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,3,10.0,mango,75,0.9333333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,3,10.0,tomato,1015,0.8985221674876848
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,4,5.0,all,1677,0.7906976744186046
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,4,5.0,old4,655,0.6763358778625954
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,4,5.0,new,1022,0.8639921722113503
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,4,5.0,banana,587,0.727427597955707
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,4,5.0,mango,75,0.8533333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,jpeg,4,5.0,tomato,1015,0.8226600985221675
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,1,2.0,all,1677,0.9266547406082289
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,1,2.0,old4,655,0.8702290076335878
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,1,2.0,new,1022,0.9628180039138943
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,1,2.0,banana,587,0.8824531516183987
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,1,2.0,mango,75,0.9866666666666667
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,1,2.0,tomato,1015,0.9477832512315271
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,2,4.0,all,1677,0.8920691711389386
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,2,4.0,old4,655,0.8244274809160306
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,2,4.0,new,1022,0.9354207436399217
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,2,4.0,banana,587,0.8466780238500852
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,2,4.0,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,2,4.0,tomato,1015,0.9133004926108375
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,3,8.0,all,1677,0.6714370900417412
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,3,8.0,old4,655,0.6824427480916031
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,3,8.0,new,1022,0.6643835616438356
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,3,8.0,banana,587,0.58603066439523
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,3,8.0,mango,75,0.9333333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,3,8.0,tomato,1015,0.7014778325123153
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,4,16.0,all,1677,0.6308884913536076
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,4,16.0,old4,655,0.6213740458015267
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,4,16.0,new,1022,0.636986301369863
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,4,16.0,banana,587,0.5161839863713799
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,4,16.0,mango,75,0.8266666666666667
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,pixelate,4,16.0,tomato,1015,0.6827586206896552
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,1,1.0,all,1677,0.9290399522957663
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,1,1.0,old4,655,0.8732824427480916
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,1,1.0,new,1022,0.9647749510763209
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,1,1.0,banana,587,0.8875638841567292
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,1,1.0,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,1,1.0,tomato,1015,0.9507389162561576
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,2,2.0,all,1677,0.9105545617173524
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,2,2.0,old4,655,0.8549618320610687
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,2,2.0,new,1022,0.9461839530332681
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,2,2.0,banana,587,0.8773424190800682
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,2,2.0,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,2,2.0,tomato,1015,0.9261083743842364
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,3,4.0,all,1677,0.83840190816935
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,3,4.0,old4,655,0.751145038167939
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,3,4.0,new,1022,0.8943248532289628
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,3,4.0,banana,587,0.7717206132879046
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,3,4.0,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,3,4.0,tomato,1015,0.8669950738916257
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,4,6.0,all,1677,0.7644603458556947
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,4,6.0,old4,655,0.6885496183206107
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,4,6.0,new,1022,0.8131115459882583
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,4,6.0,banana,587,0.6916524701873935
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,4,6.0,mango,75,0.92
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,blur,4,6.0,tomato,1015,0.7950738916256158
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,1,0.8,all,1677,0.9242695289206917
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,1,0.8,old4,655,0.8687022900763359
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,1,0.8,new,1022,0.9598825831702544
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,1,0.8,banana,587,0.8858603066439523
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,1,0.8,mango,75,0.9466666666666667
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,1,0.8,tomato,1015,0.9448275862068966
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,2,0.6,all,1677,0.9230769230769231
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,2,0.6,old4,655,0.8687022900763359
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,2,0.6,new,1022,0.9579256360078278
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,2,0.6,banana,587,0.8858603066439523
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,2,0.6,mango,75,0.9466666666666667
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,2,0.6,tomato,1015,0.9428571428571428
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,3,0.4,all,1677,0.9224806201550387
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,3,0.4,old4,655,0.8702290076335878
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,3,0.4,new,1022,0.9559686888454012
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,3,0.4,banana,587,0.889267461669506
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,3,0.4,mango,75,0.9333333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,3,0.4,tomato,1015,0.9408866995073891
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,4,0.25,all,1677,0.9117471675611211
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,4,0.25,old4,655,0.8549618320610687
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,4,0.25,new,1022,0.9481409001956947
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,4,0.25,banana,587,0.8841567291311755
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,4,0.25,mango,75,0.8933333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,dark,4,0.25,tomato,1015,0.929064039408867
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,1,1.25,all,1677,0.9242695289206917
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,1,1.25,old4,655,0.8702290076335878
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,1,1.25,new,1022,0.958904109589041
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,1,1.25,banana,587,0.879045996592845
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,1,1.25,mango,75,0.9866666666666667
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,1,1.25,tomato,1015,0.9458128078817734
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,2,1.5,all,1677,0.9183064997018485
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,2,1.5,old4,655,0.8564885496183207
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,2,1.5,new,1022,0.9579256360078278
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,2,1.5,banana,587,0.868824531516184
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,2,1.5,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,2,1.5,tomato,1015,0.9428571428571428
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,3,1.8,all,1677,0.9063804412641622
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,3,1.8,old4,655,0.8412213740458016
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,3,1.8,new,1022,0.9481409001956947
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,3,1.8,banana,587,0.8603066439522998
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,3,1.8,mango,75,0.8933333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,3,1.8,tomato,1015,0.9339901477832512
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,4,2.2,all,1677,0.8682170542635659
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,4,2.2,old4,655,0.7755725190839695
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,4,2.2,new,1022,0.9275929549902152
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,4,2.2,banana,587,0.817717206132879
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,4,2.2,mango,75,0.72
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,bright,4,2.2,tomato,1015,0.9083743842364532
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,1,0.1,all,1677,0.9236732259988074
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,1,0.1,old4,655,0.867175572519084
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,1,0.1,new,1022,0.9598825831702544
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,1,0.1,banana,587,0.879045996592845
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,1,0.1,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,1,0.1,tomato,1015,0.9458128078817734
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,2,0.2,all,1677,0.9218843172331544
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,2,0.2,old4,655,0.8610687022900764
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,2,0.2,new,1022,0.9608610567514677
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,2,0.2,banana,587,0.8739352640545145
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,2,0.2,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,2,0.2,tomato,1015,0.9467980295566503
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,3,0.3,all,1677,0.913536076326774
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,3,0.3,old4,655,0.8458015267175573
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,3,0.3,new,1022,0.9569471624266145
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,3,0.3,banana,587,0.8603066439522998
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,3,0.3,mango,75,0.9333333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,3,0.3,tomato,1015,0.9428571428571428
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,4,0.4,all,1677,0.9045915324985092
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,4,0.4,old4,655,0.8320610687022901
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,4,0.4,new,1022,0.9510763209393346
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,4,0.4,banana,587,0.8568994889267462
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,4,0.4,mango,75,0.84
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,warm,4,0.4,tomato,1015,0.9369458128078818
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,1,0.1,all,1677,0.9272510435301133
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,1,0.1,old4,655,0.8732824427480916
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,1,0.1,new,1022,0.961839530332681
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,1,0.1,banana,587,0.8824531516183987
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,1,0.1,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,1,0.1,tomato,1015,0.9497536945812808
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,2,0.2,all,1677,0.9284436493738819
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,2,0.2,old4,655,0.8732824427480916
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,2,0.2,new,1022,0.9637964774951077
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,2,0.2,banana,587,0.8841567291311755
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,2,0.2,mango,75,0.9866666666666667
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,2,0.2,tomato,1015,0.9497536945812808
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,3,0.3,all,1677,0.9218843172331544
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,3,0.3,old4,655,0.8610687022900764
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,3,0.3,new,1022,0.9608610567514677
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,3,0.3,banana,587,0.8756388415672913
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,3,0.3,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,3,0.3,tomato,1015,0.9448275862068966
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,4,0.4,all,1677,0.9051878354203936
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,4,0.4,old4,655,0.8396946564885496
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,4,0.4,new,1022,0.9471624266144814
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,4,0.4,banana,587,0.8603066439522998
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,4,0.4,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,cool,4,0.4,tomato,1015,0.9270935960591133
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,1,8.0,all,1677,0.9183064997018485
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,1,8.0,old4,655,0.8625954198473282
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,1,8.0,new,1022,0.9540117416829745
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,1,8.0,banana,587,0.8756388415672913
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,1,8.0,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,1,8.0,tomato,1015,0.9389162561576355
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,2,16.0,all,1677,0.9123434704830053
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,2,16.0,old4,655,0.8549618320610687
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,2,16.0,new,1022,0.949119373776908
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,2,16.0,banana,587,0.8773424190800682
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,2,16.0,mango,75,0.9733333333333334
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,2,16.0,tomato,1015,0.9280788177339901
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,3,32.0,all,1677,0.8682170542635659
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,3,32.0,old4,655,0.7816793893129771
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,3,32.0,new,1022,0.923679060665362
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,3,32.0,banana,587,0.8330494037478705
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,3,32.0,mango,75,0.96
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,3,32.0,tomato,1015,0.8817733990147784
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,4,48.0,all,1677,0.840190816935003
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,4,48.0,old4,655,0.7541984732824427
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,4,48.0,new,1022,0.8953033268101761
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,4,48.0,banana,587,0.8211243611584327
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,4,48.0,mango,75,0.9333333333333333
+base_sigmoid,"Unchanged network (as in Run 5), sigmoid",42,noise,4,48.0,tomato,1015,0.8443349753694581
+combo_sigmoid,"Combined configuration, sigmoid",42,clean,0,,all,1677,0.9200954084675015
+combo_sigmoid,"Combined configuration, sigmoid",42,clean,0,,old4,655,0.8641221374045801
+combo_sigmoid,"Combined configuration, sigmoid",42,clean,0,,new,1022,0.9559686888454012
+combo_sigmoid,"Combined configuration, sigmoid",42,clean,0,,banana,587,0.8824531516183987
+combo_sigmoid,"Combined configuration, sigmoid",42,clean,0,,mango,75,0.9866666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,clean,0,,tomato,1015,0.9369458128078818
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,1,40.0,all,1677,0.9117471675611211
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,1,40.0,old4,655,0.8473282442748091
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,1,40.0,new,1022,0.9530332681017613
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,1,40.0,banana,587,0.8739352640545145
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,1,40.0,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,1,40.0,tomato,1015,0.9300492610837439
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,2,20.0,all,1677,0.8980322003577818
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,2,20.0,old4,655,0.8198473282442749
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,2,20.0,new,1022,0.9481409001956947
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,2,20.0,banana,587,0.8551959114139693
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,2,20.0,mango,75,0.9333333333333333
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,2,20.0,tomato,1015,0.9201970443349754
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,3,10.0,all,1677,0.8527131782945736
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,3,10.0,old4,655,0.7374045801526717
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,3,10.0,new,1022,0.9266144814090019
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,3,10.0,banana,587,0.8109028960817717
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,3,10.0,mango,75,0.8666666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,3,10.0,tomato,1015,0.8758620689655172
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,4,5.0,all,1677,0.7257006559332141
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,4,5.0,old4,655,0.6076335877862595
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,4,5.0,new,1022,0.8013698630136986
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,4,5.0,banana,587,0.7308347529812607
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,4,5.0,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,jpeg,4,5.0,tomato,1015,0.7054187192118226
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,1,2.0,all,1677,0.915324985092427
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,1,2.0,old4,655,0.8549618320610687
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,1,2.0,new,1022,0.9540117416829745
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,1,2.0,banana,587,0.8722316865417377
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,1,2.0,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,1,2.0,tomato,1015,0.9359605911330049
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,2,4.0,all,1677,0.8920691711389386
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,2,4.0,old4,655,0.8198473282442749
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,2,4.0,new,1022,0.9383561643835616
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,2,4.0,banana,587,0.8398637137989778
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,2,4.0,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,2,4.0,tomato,1015,0.9172413793103448
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,3,8.0,all,1677,0.8193202146690519
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,3,8.0,old4,655,0.7053435114503817
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,3,8.0,new,1022,0.8923679060665362
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,3,8.0,banana,587,0.7461669505962522
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,3,8.0,mango,75,0.92
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,3,8.0,tomato,1015,0.8541871921182266
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,4,16.0,all,1677,0.6958855098389982
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,4,16.0,old4,655,0.6290076335877862
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,4,16.0,new,1022,0.738747553816047
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,4,16.0,banana,587,0.5911413969335605
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,4,16.0,mango,75,0.9333333333333333
+combo_sigmoid,"Combined configuration, sigmoid",42,pixelate,4,16.0,tomato,1015,0.7389162561576355
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,1,1.0,all,1677,0.9111508646392368
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,1,1.0,old4,655,0.8549618320610687
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,1,1.0,new,1022,0.9471624266144814
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,1,1.0,banana,587,0.8773424190800682
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,1,1.0,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,1,1.0,tomato,1015,0.9261083743842364
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,2,2.0,all,1677,0.8914728682170543
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,2,2.0,old4,655,0.8229007633587786
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,2,2.0,new,1022,0.9354207436399217
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,2,2.0,banana,587,0.8551959114139693
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,2,2.0,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,2,2.0,tomato,1015,0.9064039408866995
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,3,4.0,all,1677,0.8467501490757304
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,3,4.0,old4,655,0.749618320610687
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,3,4.0,new,1022,0.9090019569471625
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,3,4.0,banana,587,0.7802385008517888
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,3,4.0,mango,75,0.92
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,3,4.0,tomato,1015,0.8798029556650246
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,4,6.0,all,1677,0.8133571854502087
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,4,6.0,old4,655,0.6992366412213741
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,4,6.0,new,1022,0.8864970645792564
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,4,6.0,banana,587,0.717206132879046
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,4,6.0,mango,75,0.9066666666666666
+combo_sigmoid,"Combined configuration, sigmoid",42,blur,4,6.0,tomato,1015,0.8620689655172413
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,1,0.8,all,1677,0.9242695289206917
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,1,0.8,old4,655,0.8687022900763359
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,1,0.8,new,1022,0.9598825831702544
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,1,0.8,banana,587,0.8909710391822828
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,1,0.8,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,1,0.8,tomato,1015,0.9399014778325123
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,2,0.6,all,1677,0.9254621347644604
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,2,0.6,old4,655,0.8732824427480916
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,2,0.6,new,1022,0.958904109589041
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,2,0.6,banana,587,0.8926746166950597
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,2,0.6,mango,75,0.9866666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,2,0.6,tomato,1015,0.9399014778325123
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,3,0.4,all,1677,0.9266547406082289
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,3,0.4,old4,655,0.8732824427480916
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,3,0.4,new,1022,0.9608610567514677
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,3,0.4,banana,587,0.8926746166950597
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,3,0.4,mango,75,0.9866666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,3,0.4,tomato,1015,0.941871921182266
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,4,0.25,all,1677,0.9165175909361956
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,4,0.25,old4,655,0.8549618320610687
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,4,0.25,new,1022,0.9559686888454012
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,4,0.25,banana,587,0.8756388415672913
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,4,0.25,mango,75,0.9866666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,dark,4,0.25,tomato,1015,0.9349753694581281
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,1,1.25,all,1677,0.9224806201550387
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,1,1.25,old4,655,0.867175572519084
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,1,1.25,new,1022,0.9579256360078278
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,1,1.25,banana,587,0.8841567291311755
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,1,1.25,mango,75,0.9866666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,1,1.25,tomato,1015,0.9399014778325123
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,2,1.5,all,1677,0.9189028026237328
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,2,1.5,old4,655,0.8610687022900764
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,2,1.5,new,1022,0.9559686888454012
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,2,1.5,banana,587,0.879045996592845
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,2,1.5,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,2,1.5,tomato,1015,0.9389162561576355
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,3,1.8,all,1677,0.9123434704830053
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,3,1.8,old4,655,0.8381679389312977
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,3,1.8,new,1022,0.9598825831702544
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,3,1.8,banana,587,0.8722316865417377
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,3,1.8,mango,75,0.9066666666666666
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,3,1.8,tomato,1015,0.9359605911330049
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,4,2.2,all,1677,0.8843172331544424
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,4,2.2,old4,655,0.7755725190839695
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,4,2.2,new,1022,0.9540117416829745
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,4,2.2,banana,587,0.8262350936967632
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,4,2.2,mango,75,0.7866666666666666
+combo_sigmoid,"Combined configuration, sigmoid",42,bright,4,2.2,tomato,1015,0.9251231527093596
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,1,0.1,all,1677,0.9183064997018485
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,1,0.1,old4,655,0.8625954198473282
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,1,0.1,new,1022,0.9540117416829745
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,1,0.1,banana,587,0.8824531516183987
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,1,0.1,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,1,0.1,tomato,1015,0.9349753694581281
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,2,0.2,all,1677,0.9123434704830053
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,2,0.2,old4,655,0.8534351145038168
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,2,0.2,new,1022,0.9500978473581213
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,2,0.2,banana,587,0.8773424190800682
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,2,0.2,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,2,0.2,tomato,1015,0.929064039408867
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,3,0.3,all,1677,0.9051878354203936
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,3,0.3,old4,655,0.8381679389312977
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,3,0.3,new,1022,0.9481409001956947
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,3,0.3,banana,587,0.8671209540034072
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,3,0.3,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,3,0.3,tomato,1015,0.9231527093596059
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,4,0.4,all,1677,0.9033989266547406
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,4,0.4,old4,655,0.8381679389312977
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,4,0.4,new,1022,0.9452054794520548
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,4,0.4,banana,587,0.868824531516184
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,4,0.4,mango,75,0.9333333333333333
+combo_sigmoid,"Combined configuration, sigmoid",42,warm,4,0.4,tomato,1015,0.9211822660098522
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,1,0.1,all,1677,0.9212880143112702
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,1,0.1,old4,655,0.8625954198473282
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,1,0.1,new,1022,0.958904109589041
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,1,0.1,banana,587,0.8824531516183987
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,1,0.1,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,1,0.1,tomato,1015,0.9399014778325123
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,2,0.2,all,1677,0.9189028026237328
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,2,0.2,old4,655,0.8534351145038168
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,2,0.2,new,1022,0.9608610567514677
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,2,0.2,banana,587,0.8705281090289608
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,2,0.2,mango,75,0.9733333333333334
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,2,0.2,tomato,1015,0.9428571428571428
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,3,0.3,all,1677,0.9129397734048896
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,3,0.3,old4,655,0.8366412213740458
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,3,0.3,new,1022,0.961839530332681
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,3,0.3,banana,587,0.8637137989778535
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,3,0.3,mango,75,0.92
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,3,0.3,tomato,1015,0.9408866995073891
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,4,0.4,all,1677,0.8962432915921288
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,4,0.4,old4,655,0.8045801526717558
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,4,0.4,new,1022,0.9549902152641878
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,4,0.4,banana,587,0.8432708688245315
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,4,0.4,mango,75,0.8666666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,cool,4,0.4,tomato,1015,0.929064039408867
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,1,8.0,all,1677,0.9105545617173524
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,1,8.0,old4,655,0.8488549618320611
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,1,8.0,new,1022,0.9500978473581213
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,1,8.0,banana,587,0.879045996592845
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,1,8.0,mango,75,0.96
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,1,8.0,tomato,1015,0.9251231527093596
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,2,16.0,all,1677,0.8920691711389386
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,2,16.0,old4,655,0.8320610687022901
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,2,16.0,new,1022,0.9305283757338552
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,2,16.0,banana,587,0.8722316865417377
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,2,16.0,mango,75,0.9466666666666667
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,2,16.0,tomato,1015,0.8995073891625616
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,3,32.0,all,1677,0.8282647584973166
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,3,32.0,old4,655,0.7801526717557252
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,3,32.0,new,1022,0.8590998043052838
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,3,32.0,banana,587,0.8534923339011925
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,3,32.0,mango,75,0.92
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,3,32.0,tomato,1015,0.8068965517241379
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,4,48.0,all,1677,0.7543231961836613
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,4,48.0,old4,655,0.7175572519083969
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,4,48.0,new,1022,0.7778864970645792
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,4,48.0,banana,587,0.8211243611584327
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,4,48.0,mango,75,0.88
+combo_sigmoid,"Combined configuration, sigmoid",42,noise,4,48.0,tomato,1015,0.7064039408866996
